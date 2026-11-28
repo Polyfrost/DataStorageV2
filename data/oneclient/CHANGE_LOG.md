@@ -1,3 +1,9 @@
+# 2.13.1
+
+- Fix Microsoft JDK hash mismatch on respins
+- fix: honor bundle java override when picking java
+- Add G1 pause target and concurrent explicit GC flags
+
 # 2.13.0
 
 - fix: upload changelog to the published release instead of latest
