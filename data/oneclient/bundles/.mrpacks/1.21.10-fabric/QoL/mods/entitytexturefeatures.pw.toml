@@ -2,16 +2,16 @@ id = "BVzZfTc1"
 enabled = true
 hidden = false
 name = "[ETF] Entity Texture Features"
-filename = "entity_texture_features-7.2.7-1.21.9-fabric.jar"
+filename = "entity_texture_features-7.2.8-1.21.9-fabric.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/CjQftb2F/entity_texture_features-7.2.7-1.21.9-fabric.jar"
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/doam9ntu/entity_texture_features-7.2.8-1.21.9-fabric.jar"
 hash-format = "sha512"
-hash = "fdb822554467834e154939e5ff194d90fd3947ceb715438382fbce282a19b07ea2efcecea9f8c167d2e7def9d428dcc7d984949526a77178b59601609ed16993"
+hash = "979ef29e67a1bebb2f06dd84d80c2513ca738cb5daddb9d6ea68b189bcb27fd7b0ed2d0df12bdd4b64e5b5064d55df9dca97fa8e03a58025472014716b15048d"
 
 [update]
 [update.modrinth]
 mod-id = "BVzZfTc1"
-version = "CjQftb2F"
+version = "doam9ntu"
