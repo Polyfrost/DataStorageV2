@@ -2,16 +2,16 @@ id = "8LNT47ZH"
 enabled = true
 hidden = false
 name = "ChatTweaks"
-filename = "chattweaks-1.2.4+1.21.10.jar"
+filename = "chattweaks-1.2.5+1.21.10.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/8LNT47ZH/versions/vTUNsMCa/chattweaks-1.2.4%2B1.21.10.jar"
+url = "https://cdn.modrinth.com/data/8LNT47ZH/versions/l5xdq8oG/chattweaks-1.2.5%2B1.21.10.jar"
 hash-format = "sha512"
-hash = "07bf797b4d40a9272575a18ab74b246ec19ff0e4b62f7f281e575752d1709b549f0c91ca1dd6e2a6491c0c679efc2cc0cdb98ec455274f75da73acd3be88b81b"
+hash = "42ef40f316e09ff2e95179572822c03aa0d0170f6ae40d9101dcaed1087e0906267eb5ce77891b9ffda019591e8a27dd438c3cac80aa3fc3ad51e69bd07769ef"
 
 [update]
 [update.modrinth]
 mod-id = "8LNT47ZH"
-version = "vTUNsMCa"
+version = "l5xdq8oG"
