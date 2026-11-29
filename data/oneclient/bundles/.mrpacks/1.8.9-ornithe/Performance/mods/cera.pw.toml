@@ -2,18 +2,16 @@ id = "z4ctq7MO"
 enabled = true
 hidden = false
 name = "Cera"
-filename = "cera-1.0.3-beta.16.jar"
+filename = "cera-1.1.0.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://github.com/Polyfrost/Argentum/releases/download/v1.0.3-beta.16/cera-1.0.3-beta.16.jar"
-hash-format = "sha256"
-hash = "9f153270993814f6147f655cfe763cb0cd851354e26fa5583e7f58c22dabdc46"
+url = "https://cdn.modrinth.com/data/z4ctq7MO/versions/lrgHqAdX/cera-1.1.0.jar"
+hash-format = "sha512"
+hash = "83516f4e3ad7a98ec75fa3bb14d1d4c28d9561b403c6c937d51e586b44aa3c59c9a77c074c6ee1b9d3109de5ff99f9e58dad8be3b8eac5eee026c1d7c380000a"
 
 [update]
-[update.github]
-branch = "main"
-regex = "^cera-.+\\.jar$"
-slug = "Polyfrost/Argentum"
-tag = "v1.0.3-beta.16"
+[update.modrinth]
+mod-id = "z4ctq7MO"
+version = "lrgHqAdX"
