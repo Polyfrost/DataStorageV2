@@ -2,16 +2,16 @@ id = "Eps2maQC"
 enabled = true
 hidden = false
 name = "Custom Block Highlight (Outline / Overlay)"
-filename = "blockhighlight-2.95+26.2.jar"
+filename = "blockhighlight-2.96+26.2.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/Eps2maQC/versions/OzWR8S2b/blockhighlight-2.95%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/Eps2maQC/versions/IyArZ3cO/blockhighlight-2.96%2B26.2.jar"
 hash-format = "sha512"
-hash = "50ccdf88d8244512858c0b9d0b297d181ce341b2a7ddbe7200e3b0e00cc1e173bd8dafdda5e4850b63cd32d78c0b6dfa1754f46ebc96209192d24c3b8cbd2406"
+hash = "f2e82b7ed93695c3216d84e0b12df2f09bf0ee5600ba9fb258e534e422375dda0d7915119c47d46e5bf6124ebaba99d40fc68336cdef008220e0e8578e412b94"
 
 [update]
 [update.modrinth]
 mod-id = "Eps2maQC"
-version = "OzWR8S2b"
+version = "IyArZ3cO"
