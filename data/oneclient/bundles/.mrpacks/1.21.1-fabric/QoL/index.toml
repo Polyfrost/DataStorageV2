@@ -320,6 +320,11 @@ hash = "07a6d88d1bd753690943a476c69b5dc7de559bd48bbb141d7717b54aea0477f0"
 metafile = true
 
 [[files]]
+file = "mods/shield-statuses.pw.toml"
+hash = "d322674612aa0a4dd973bc59ebfb63c5fc07b5a4250a1d906c5dcd028da6d95e"
+metafile = true
+
+[[files]]
 file = "mods/smooth-scrolling-refurbished.pw.toml"
 hash = "e03a7944cac74904cd57c8c1fd23482100d047f4cfae2474271d4b3e32229e4c"
 metafile = true
@@ -362,6 +367,11 @@ metafile = true
 [[files]]
 file = "mods/vignette-tweaks.pw.toml"
 hash = "b10755015d82a917957cbf22ca945179e4c15975cb26e167600bfec0f2ae9e8e"
+metafile = true
+
+[[files]]
+file = "mods/walksylib.pw.toml"
+hash = "ea33eee8289d2573befc8103b10920727f2b0cb6e20ae4d68fc28aac1293b5b8"
 metafile = true
 
 [[files]]

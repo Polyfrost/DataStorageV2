@@ -295,6 +295,11 @@ hash = "0e4720f313e1aa62814e4f23966d898f59e68402339e0d992113e26fd47e07e7"
 metafile = true
 
 [[files]]
+file = "mods/shield-statuses.pw.toml"
+hash = "83e18fd90241aa946a9366dc5e1f499bc98679fcd8921f1909a1703f21103e65"
+metafile = true
+
+[[files]]
 file = "mods/simple-nick-hider.pw.toml"
 hash = "f8e30201bf70ce484b9d17514ad18f9cf5501645f107e93b10fd46df9af8846f"
 metafile = true
@@ -347,6 +352,11 @@ metafile = true
 [[files]]
 file = "mods/vignette-tweaks.pw.toml"
 hash = "c06ed81bcda437a4f695ebabcc84aa22bb3091c7c621c1acca253bae7a29ec84"
+metafile = true
+
+[[files]]
+file = "mods/walksylib.pw.toml"
+hash = "63f68ff6e2a562e7891bdbfed8a655103ad68a912689b77ee9d7d4791c76324b"
 metafile = true
 
 [[files]]
