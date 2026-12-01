@@ -33,8 +33,6 @@ STAGE="$BUCKET/$STAGE_PREFIX"
 
 # Keep the last uploaded Prism instance when Ornithe is down and it could not be generated.
 PRISM_ZIP="oneclient/bundles/generated/oneclient-1.8.9-ornithe-multimc.zip"
-KEEP=()
-[ -f "$SITE_DIR/$PRISM_ZIP" ] || KEEP=(--exclude "$PRISM_ZIP")
 
 retry() {
   local attempt
@@ -73,27 +71,29 @@ promote() {
     | xargs -0 -r -P 8 -n 1 bash -c 'copy_live "$1"' _
 }
 
-plan_cleanup() {
-  aws s3 sync "$SITE_DIR" "$BUCKET/" \
+list_live() {
+  aws s3api list-objects-v2 \
+    --bucket "$R2_BUCKET" \
     --endpoint-url "$ENDPOINT" \
-    --dryrun \
-    --delete \
-    --exclude "_staging/*" ${KEEP[@]+"${KEEP[@]}"}
+    --query 'Contents[].[Key,Size]' \
+    --output text
 }
 
 remove_stale() {
-  local plan missing key
-  plan="$(retry plan_cleanup)" || return 1
-  missing="$(grep '^(dryrun) upload: ' <<<"$plan" || true)"
+  local live site missing key
+  live="$(retry list_live)" || return 1
+  live="$(grep $'\t' <<<"$live" | grep -v '^_staging/' | LC_ALL=C sort || true)"
+  site="$(cd "$SITE_DIR" && find . -type f -printf '%P\t%s\n' | LC_ALL=C sort)"
+  missing="$(LC_ALL=C comm -23 <(printf '%s\n' "$site") <(printf '%s\n' "$live") | sed '/^$/d')"
   if [ -n "$missing" ]; then
-    echo "Error: these files did not reach the live site, so nothing was deleted:" >&2
+    echo "Error: these files are missing or the wrong size on the live site, so nothing was deleted:" >&2
     echo "$missing" >&2
     return 1
   fi
   while IFS= read -r key <&3; do
-    [ -n "$key" ] || continue
-    retry aws s3 rm "$key" --endpoint-url "$ENDPOINT" || return 1
-  done 3< <(sed -n 's/^(dryrun) delete: //p' <<<"$plan")
+    [ -n "$key" ] && [ "$key" != "$PRISM_ZIP" ] || continue
+    retry aws s3 rm "$BUCKET/$key" --endpoint-url "$ENDPOINT" || return 1
+  done 3< <(LC_ALL=C comm -13 <(cut -f1 <<<"$site") <(cut -f1 <<<"$live"))
 }
 
 clear_staging
