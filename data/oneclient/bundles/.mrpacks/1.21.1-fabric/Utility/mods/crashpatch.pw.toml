@@ -2,16 +2,16 @@ id = "nZ3E8WQz"
 enabled = true
 hidden = false
 name = "CrashPatch"
-filename = "CrashPatch-2.3.0+1.21.1.jar"
+filename = "CrashPatch-2.3.1+1.21.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/nZ3E8WQz/versions/JAcQS8Bt/CrashPatch-2.3.0%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/nZ3E8WQz/versions/Rr7qqW3q/CrashPatch-2.3.1%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "bdbbb43019791745b4c6b8917fe913e88e5bf054c4df2fb593546c4fde6b13508f549110804c895e55738175c4a5e82088551bd617452007c4552c03575fa735"
+hash = "7559ce570db18b07c0d97172d1e45b82b0686e214d02d1eea400f447996930ed8ef606d22e6b7c697bc3bde44ab1147360c7b4126641cd56ea3061ed7c82d439"
 
 [update]
 [update.modrinth]
 mod-id = "nZ3E8WQz"
-version = "JAcQS8Bt"
+version = "Rr7qqW3q"
