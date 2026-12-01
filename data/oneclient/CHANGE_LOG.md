@@ -1,3 +1,48 @@
+# 2.14.0
+
+- chore: update plusrenderer to v1.3.1
+- fix: show pets alone and draw missing emote covers
+- feat: support new plus cosmetics and custom colors
+- fix: stop dropped mod installs from crashing the launcher
+- Clear Fabric's processed mods on verify
+- Retain the show hidden packages choice
+- Let the locale translate duration units
+- Translate the Discord presence
+- Translate the Microsoft sign-in pages
+- feat: settings and search shortcuts
+- feat(chat): add emoji search to the chat picker
+- fix: keep a launch link inside the clusters directory
+- fix: keep the access token out of the launch log
+- fix: make the credentials file readable only by its owner
+- fix: keep focus when clearing a search bar
+- ci: pin sentry-cli instead of piping the install script to bash
+- fix: only open links that parse as a url with an allowed scheme
+- feat: X button to clear search bars
+- Let built-in versions be edited like instances
+- fix: censor a shell-quoted access token
+- Match Poly+'s core criteria before picking ZGC
+- fix: resolve the OneConfig container id in the missing-dep install
+- Let translations order the date range picker's month heading
+- test: stop the bisect tests from denying each other the ops mutex
+- fix(cluster): let empty instance args override inherited global value
+- fix: keep the versions page in place while a popup is open
+- Translate the account added notification
+- Depend on libdecor cairo plugin in the .deb
+- chore: fix test tooling and harden shared locks
+- Ship the AUR desktop entry under the app id
+- ci: fix Rust cache being partially deleted and poisoned by cancelled runs
+- chore: don't restrict freya_winit to just windows
+- fix: follow the desktop's dark mode on Linux
+- feat: added multiple lines handling in social
+- fix: better handling of the input and a11y
+- Use native Java on Windows ARM for 1.21.2 and newer
+- Move emulated Windows x64 installs to the ARM64 build
+- Add Windows ARM64 support
+- Don't animate switches when they mount
+- Adopt packs and shaders added while the launcher is open
+- Remember Don't show again on Cancel and close in update popup
+- Skip Java 25 builds below 25.0.5
+
 # 2.13.1
 
 - Fix Microsoft JDK hash mismatch on respins
