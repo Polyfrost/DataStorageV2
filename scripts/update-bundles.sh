@@ -22,7 +22,6 @@ BETA_MODS=(
   c2me-fabric
   catharsis
   gnetum
-  irenehotwire
   nuit
   simple-voice-chat
   skyblock-item-list
