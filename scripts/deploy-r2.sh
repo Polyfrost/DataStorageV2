@@ -28,7 +28,8 @@ export AWS_MAX_ATTEMPTS="10"
 ENDPOINT="https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com"
 BUCKET="s3://$R2_BUCKET"
 STAGING="$BUCKET/_staging/"
-STAGE="$STAGING${GITHUB_RUN_ID:-local}-${GITHUB_RUN_ATTEMPT:-1}/"
+STAGE_PREFIX="_staging/${GITHUB_RUN_ID:-local}-${GITHUB_RUN_ATTEMPT:-1}/"
+STAGE="$BUCKET/$STAGE_PREFIX"
 
 # Keep the last uploaded Prism instance when Ornithe is down and it could not be generated.
 PRISM_ZIP="oneclient/bundles/generated/oneclient-1.8.9-ornithe-multimc.zip"
@@ -58,12 +59,18 @@ stage() {
     "$@"
 }
 
+copy_live() {
+  retry aws s3api copy-object \
+    --bucket "$R2_BUCKET" \
+    --key "$1" \
+    --copy-source "$R2_BUCKET/$STAGE_PREFIX$1" \
+    --endpoint-url "$ENDPOINT" >/dev/null \
+    && echo "live: $1"
+}
+
 promote() {
-  aws s3 sync "$STAGE" "$BUCKET/" \
-    --endpoint-url "$ENDPOINT" \
-    --no-progress \
-    --copy-props metadata-directive \
-    "$@"
+  (cd "$SITE_DIR" && find . -type f "$@" -printf '%P\0') \
+    | xargs -0 -r -P 8 -n 1 bash -c 'copy_live "$1"' _
 }
 
 plan_cleanup() {
@@ -91,6 +98,8 @@ remove_stale() {
 
 clear_staging
 trap clear_staging EXIT
+export -f retry copy_live
+export R2_BUCKET STAGE_PREFIX ENDPOINT
 
 if ! { retry stage --exclude "*.json" --exclude "*.md" --exclude "*.txt" \
   && retry stage --exclude "*" --include "*.txt" --content-type "text/plain; charset=utf-8" \
@@ -102,9 +111,11 @@ fi
 
 echo "Staged $SITE_DIR at $STAGE, going live"
 
-if ! { retry promote --exclude "*.json" \
-  && retry promote --exclude "*" --include "*.json"; }; then
-  echo "Error: going live failed partway, the live site may be out of sync. Run Force Deploy again." >&2
+live_ok=1
+promote ! -name "*.json" || live_ok=0
+promote -name "*.json" || live_ok=0
+if [ "$live_ok" = 0 ]; then
+  echo "Error: some files failed to go live, see above. Old files were kept. Run Force Deploy again." >&2
   exit 1
 fi
 
