@@ -40,6 +40,11 @@ hash = "bd5158c4009e94dc99eac8e907e66c22ca6d9ceec5dd79cb70ffdd1ce653d54b"
 metafile = true
 
 [[files]]
+file = "mods/nickroller.pw.toml"
+hash = "b898b49ffe3f4a26f18484017ccd1582203814601212273c1712499b6eb13633"
+metafile = true
+
+[[files]]
 file = "mods/oneconfig.pw.toml"
 hash = "d4e7b3ef3493b91a32a8fa292211b63c57842ccc64825c780f847a4ac45184ef"
 metafile = true

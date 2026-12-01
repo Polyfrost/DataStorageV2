@@ -1,0 +1,25 @@
+id = "nickroller"
+enabled = true
+hidden = false
+name = "Nick Roller"
+filename = "NickRoller-0.4.0-1.8.9_ornithe.jar"
+side = "client"
+type = "normal"
+
+[overrides]
+name = "Nick Roller"
+description = "Rolls Hypixel's random nick until you get a name you like."
+authors = ["vossis"]
+icon = "https://raw.githubusercontent.com/realvossis/NickRoller/main/src/main/resources/assets/nickroller/icon.png"
+
+[download]
+url = "https://github.com/realvossis/NickRoller/releases/download/v0.4.0/NickRoller-0.4.0-1.8.9_ornithe.jar"
+hash-format = "sha256"
+hash = "fb0a695426b1967ce6a34e2fd8422ebd7785a8fca946c0d7650f4b48df9633b3"
+
+[update]
+[update.github]
+branch = "main"
+regex = "^NickRoller-.+-1\\.8\\.9_ornithe\\.jar$"
+slug = "realvossis/NickRoller"
+tag = "v0.4.0"
