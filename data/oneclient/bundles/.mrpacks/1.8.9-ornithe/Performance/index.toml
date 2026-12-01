@@ -35,6 +35,11 @@ hash = "475aee3d954645ff83abc5dc3211da56e3cfda9d8c8bc32b069913d154e0d9bd"
 metafile = true
 
 [[files]]
+file = "mods/gla.pw.toml"
+hash = "71208a95b2475decbc408bbbb29573c1c641f0a5e346e99fbf51e463bd079cfc"
+metafile = true
+
+[[files]]
 file = "mods/legacydynamicfps.pw.toml"
 hash = "23fafd6bf2eb43ba2bd03782d0b905ef33853de62818294fe8963aaaaaba5000"
 metafile = true

@@ -12,11 +12,11 @@ java-version-override = 25
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5ff10da741b83f14baf228545a2e91355294b4cc2501099b9d4b0bb53acd06ce"
+hash = "36767c5dbf73d11bb490daaaf63723bf158d3f094725f23e725d51989137d422"
 
 [versions]
 fabric = "0.20.1"
 minecraft = "1.8.9"
 
 [options]
-acceptable-game-versions = []
+acceptable-game-versions = ["1.17"]

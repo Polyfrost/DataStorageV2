@@ -65,6 +65,11 @@ hash = "7e8a5b8be93ba90af8c4ef6c1f725c986e65f3fec054c8b86cee6ef056c339ba"
 metafile = true
 
 [[files]]
+file = "mods/gla.pw.toml"
+hash = "a4bc30fe4588183cdb0c233c0a55bd2f8109c1c48b1d6d411cff11024df3e10c"
+metafile = true
+
+[[files]]
 file = "mods/gnetum.pw.toml"
 hash = "8a8273135aef1f052e15e8f8d9df6d4be5136a27ddc766be3383554a6bcb87de"
 metafile = true

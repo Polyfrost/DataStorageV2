@@ -1,0 +1,17 @@
+id = "I8Eiesvj"
+enabled = true
+hidden = false
+name = "GLA"
+filename = "gla-1.1.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/I8Eiesvj/versions/e45e2XXg/gla-1.1.1.jar"
+hash-format = "sha512"
+hash = "f71c77a971d017f714fc2dc089eee30ce8f2c3633d62a239e9c56b68488cbebf274a9840e0dadfc69393b2e813850f7063e6e90f8958106aa904d6556edf1d2c"
+
+[update]
+[update.modrinth]
+mod-id = "I8Eiesvj"
+version = "e45e2XXg"
