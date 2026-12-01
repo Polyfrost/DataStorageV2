@@ -175,6 +175,11 @@ hash = "f008ac82dc6baa76d507c56274ab726c22f2a95714cf8f7d17200b18ac7d3611"
 metafile = true
 
 [[files]]
+file = "mods/lootbeams-manorrahamim.pw.toml"
+hash = "8838d3af673443f4f29e097b9304ecadd7f328d31e13bbc720e4b29257ed0b10"
+metafile = true
+
+[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "4b1a28bbe19abdf0a4602fe137aeb792cb8ed36cbcee892f7c29f82bf3766be8"
 metafile = true
@@ -216,7 +221,7 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "c483b00a6ad681d89cd02ede388056db26c54bb0266420e1c53b9db7fdc25806"
+hash = "fd69b011b6ad7e2c7678e73a329ee5d380d071afe4bf78ce49f6dbf0898cafa3"
 metafile = true
 
 [[files]]
@@ -246,7 +251,7 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "d28effc3a96e9405f8f6f9ce1c8f16099be2962fad2ba9c8246c64c87df7b6b7"
+hash = "4bf4eb5f3d831fd5df8892121aee9e4a1d12e0508085c1a118933793b24db317"
 metafile = true
 
 [[files]]
@@ -256,7 +261,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "bc349e3f9a4ab075664e40a739a291d3ba634b8a0222956cf07dbb3978575a88"
+hash = "6778905a8eff1323143ec0e5d15958aad2d39304922656a5c185d3cbf84042d5"
 metafile = true
 
 [[files]]

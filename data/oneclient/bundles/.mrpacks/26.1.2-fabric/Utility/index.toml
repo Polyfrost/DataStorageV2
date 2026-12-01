@@ -95,6 +95,11 @@ hash = "2b458c67d63c6166dc1e259ecd44c6abe31949ca00a6f37ae288d8bb7141adbd"
 metafile = true
 
 [[files]]
+file = "mods/irenehotwire.pw.toml"
+hash = "846d550d2bcf51373795f10d94212e1af10712460ed730ca92e65c30c5d8d62d"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "e1d4d2f9bf12347fc850b9dbc25e19038f20611531feca38baaeee30901c2f63"
 metafile = true
@@ -121,17 +126,17 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "755406c1adbbb03b8f8ce493abbbb5dd9e6bde387752d3420ee9b5750a1b4dd4"
+hash = "5522dc8f8bc58d8dcd2f43b77ef4ce71937bc78b66d9a66a4bcde7afa9808666"
 metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "659d34b656746419146d8de4f66cc9f72a1803ecca4230daaeb07ddd7a627a32"
+hash = "c11d3e0f65e5ee0558b2691114da09bc28d10aceca9404367951f6047444517f"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "3057c613427a9495d2fdee9abb855553f4a29f6c888e4fd04873f03ad77e57f0"
+hash = "27868c7e15183c3029188b67e714c9cc9dd62d4a2ba8c6045fcd39d2fb761bb3"
 metafile = true
 
 [[files]]

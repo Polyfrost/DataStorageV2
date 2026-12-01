@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "bfb95a5614a5fe47aa5a0ed490607e68d45b758d302c9d0d48ef3a94b9a77c56"
+hash = "baba97876e547a360a90e25913a6d7819ee1b83a86a79861cb088e297546b0e3"
 
 [[files]]
 file = "mods/animations.pw.toml"
@@ -90,6 +90,11 @@ hash = "4b2a69b6c5ada40a3714bd760a4d1e1cd6e1dd0f26178ce782fde265f848afc7"
 metafile = true
 
 [[files]]
+file = "mods/irenehotwire.pw.toml"
+hash = "613e0f35d79e00c2cc1f564f3a65cd09dfcc30d14edc136cab35ea0c19afc848"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "5e5dc3bd5fd05e2a9c40b74236f4f8135613f8aae3252e1a73d0d483f130b043"
 metafile = true
@@ -116,17 +121,17 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "7bcf03a47ab6c9443eaba3f90adf82789ff5b05786e9c5ee586c8a061b7a4e4c"
+hash = "65be78f4ae252c6111bf2cbd74bc7f35a4826cbd602724fdacc4a554efb574f6"
 metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "cb5398f5f7a0125cd9203f10e103c6cc1c9074c9cf3cfa315d0285c9f1755a86"
+hash = "02f06aaf3e849a9dc48393f0a24ef91766abfad71868dd2e927973d676c589b5"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "983dae8a11ce933c342d774a119a372bf58f960bf40bbfd4b6b3c3da548fc850"
+hash = "f011966a55198a329cff18b856394efe18f299f4eccdd0b74fef49c0806faf43"
 metafile = true
 
 [[files]]
