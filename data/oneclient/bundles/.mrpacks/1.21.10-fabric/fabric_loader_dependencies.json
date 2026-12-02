@@ -53,7 +53,7 @@
     },
     "vulkanmod": {
       "+breaks": {
-        "cwb":" *",
+        "cwb": "*",
         "flashback": "*"
       }
     },
