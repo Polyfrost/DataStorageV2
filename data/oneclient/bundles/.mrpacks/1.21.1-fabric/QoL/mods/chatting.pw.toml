@@ -2,16 +2,16 @@ id = "8pJYUDNi"
 enabled = true
 hidden = false
 name = "Chatting"
-filename = "chatting-3.2.7+1.21.1.jar"
+filename = "chatting-3.2.8+1.21.1.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/8pJYUDNi/versions/IR7ik5Qd/chatting-3.2.7%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/8pJYUDNi/versions/nwHSnowX/chatting-3.2.8%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "c72681b89293b2b3e2374c76d7fac386d484adfd26709104d3e0d4acf99e92c3960453418b96d90d327b70bbffa0d9133f946aa44e273a621f528afb77458521"
+hash = "bbd3a857f3c10d78b8bf2e8184f5002b182d133e0dcabb313f6502f17b0c386470cf60af566ca42a09a4872463fa7f5d773ecc57e89c73b702c2dc7e6d5c74af"
 
 [update]
 [update.modrinth]
 mod-id = "8pJYUDNi"
-version = "IR7ik5Qd"
+version = "nwHSnowX"
