@@ -2,16 +2,16 @@ id = "AibBIVmj"
 enabled = true
 hidden = true
 name = "OneConfig"
-filename = "OneConfig-26.2-fabric-1.10.1.jar"
+filename = "OneConfig-26.2-fabric-1.10.2.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/AibBIVmj/versions/xQNX7Ysv/OneConfig-26.2-fabric-1.10.1.jar"
+url = "https://cdn.modrinth.com/data/AibBIVmj/versions/4VMf1yMV/OneConfig-26.2-fabric-1.10.2.jar"
 hash-format = "sha512"
-hash = "ade9dd9ed50c1603144990e6cfc44dfaeaed777fd0d9028f75a31f9c10314659ff1b0a6734f86778ec48f071efa5a5c2bf521b21fd119db73937b1e8e10c0f78"
+hash = "c94d8e0db7b2c7c818259f8495ba1b2ea426630ad8fa022a625e9cf458e8f34ede05808a327fe388d4ec2ba3879c4392e7ecc15de70c7966a8b913bd2865a570"
 
 [update]
 [update.modrinth]
 mod-id = "AibBIVmj"
-version = "xQNX7Ysv"
+version = "4VMf1yMV"
