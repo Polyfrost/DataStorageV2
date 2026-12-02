@@ -2,15 +2,15 @@ id = "SevsTfWN"
 enabled = true
 hidden = false
 name = "GlintColorizer"
-filename = "glintcolorizer-3.0.4+1.8.9.jar"
+filename = "glintcolorizer-3.0.5+1.8.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/SevsTfWN/versions/UpXvKHG4/glintcolorizer-3.0.4%2B1.8.9.jar"
+url = "https://cdn.modrinth.com/data/SevsTfWN/versions/lNClbgsO/glintcolorizer-3.0.5%2B1.8.9.jar"
 hash-format = "sha512"
-hash = "4f33cf031b8c34f37eb982897519f0622ec0562777a6516f33464470b60d0c4cd83527bac3d0e5a16d691fff21b919f62046b27a37b2d1b94398f3735ca84c2c"
+hash = "c83fe93977bc852176ee3ccd4ef5eefc268a34516158109d0b7e4cf4797144bf6d92a71d1a7552066f919a6b372b04a22137dbc6000e2b59528da620a34c977c"
 
 [update]
 [update.modrinth]
 mod-id = "SevsTfWN"
-version = "UpXvKHG4"
+version = "lNClbgsO"

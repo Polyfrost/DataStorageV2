@@ -2,16 +2,16 @@ id = "pWXJaKrX"
 enabled = true
 hidden = false
 name = "VanillaHUD"
-filename = "vanillahud-3.5.21+26.3.jar"
+filename = "vanillahud-3.5.22+26.3.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/pWXJaKrX/versions/diMJzN2N/vanillahud-3.5.21%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/pWXJaKrX/versions/oYBijrNC/vanillahud-3.5.22%2B26.3.jar"
 hash-format = "sha512"
-hash = "fbba9c54c170c3ff4b82235d5e41cc8ceadacdac90552feb14e47dce58b54faa1eecbcacdd125ca79bb64d7c6374c5ef312652025cd7499635367456260469ee"
+hash = "7e46a1d7fd2ad9d71f1234380f6e476dae95188102476659fb853e5905853edeed4d2da62b8602270d1689e106403e8534b3837360c8d79e2661236af2535546"
 
 [update]
 [update.modrinth]
 mod-id = "pWXJaKrX"
-version = "diMJzN2N"
+version = "oYBijrNC"
