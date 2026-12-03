@@ -2,16 +2,16 @@ id = "Ni3Wk7yd"
 enabled = true
 hidden = false
 name = "Legacy SkinLayers"
-filename = "LegacySkinLayers-1.0.1.jar"
+filename = "LegacySkinLayers-1.0.2.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/FtcyuO6E/LegacySkinLayers-1.0.1.jar"
+url = "https://cdn.modrinth.com/data/Ni3Wk7yd/versions/41fJ1MLQ/LegacySkinLayers-1.0.2.jar"
 hash-format = "sha512"
-hash = "f0d07fedce756f70f0d6a7ab160a7839bb9336f1a1c749e12dad7a71dc0160df8a430fc507a3680ec4040743ac291ee1b8735cdb35177e781de42bed85def78b"
+hash = "85e4b1fcfc5719b43f0e7a32fce4abbb429ac3cf5c94bae46e3632689963fe0b0aafadac05673177793fb207c23532be4f937c0bd56358c20d7be100d59740f2"
 
 [update]
 [update.modrinth]
 mod-id = "Ni3Wk7yd"
-version = "FtcyuO6E"
+version = "41fJ1MLQ"

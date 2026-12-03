@@ -2,15 +2,15 @@ id = "eyD1lgpB"
 enabled = true
 hidden = false
 name = "HyLobby"
-filename = "HyLobby-1.0.5-1.8.9_ornithe.jar"
+filename = "HyLobby-1.0.6-1.8.9_ornithe.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/eyD1lgpB/versions/U3qZk7EJ/HyLobby-1.0.5-1.8.9_ornithe.jar"
+url = "https://cdn.modrinth.com/data/eyD1lgpB/versions/4NOhaJES/HyLobby-1.0.6-1.8.9_ornithe.jar"
 hash-format = "sha512"
-hash = "e76dd767317a99f2afa56d22965b5c59a122aa23401e1c92ce33f1f7798b0bca1713928543c1513b405d0c5be14cd31a0360a1fe3929ab8236632fdb96485cf2"
+hash = "f7727ff8871472ec02cdd24f44c7d92e8c251c639452db40c397b6b9d2efd78af77ec171889dc0851561972c699bcba26f6bf1943f6c08e1eed8dc7459851dc5"
 
 [update]
 [update.modrinth]
 mod-id = "eyD1lgpB"
-version = "U3qZk7EJ"
+version = "4NOhaJES"
