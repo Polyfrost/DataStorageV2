@@ -2,15 +2,15 @@ id = "aMcWnMHI"
 enabled = true
 hidden = false
 name = "Chat Block"
-filename = "ChatBlock-1.8.1-1.8.9_ornithe.jar"
+filename = "ChatBlock-1.8.2-1.8.9_ornithe.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/aMcWnMHI/versions/oSFvPp02/ChatBlock-1.8.1-1.8.9_ornithe.jar"
+url = "https://cdn.modrinth.com/data/aMcWnMHI/versions/eJ4OTi4T/ChatBlock-1.8.2-1.8.9_ornithe.jar"
 hash-format = "sha512"
-hash = "191a7e94cb87f59e6471deaef0c37ab42e190a05a05c6429482e75f452c8754562e2d534722685c50a669ceb6d9e6bad7161f70d1b3cdc07d8105742510aaaf7"
+hash = "0739744f4f97235c053db0f4d9313ae5dcda619c50d17dd8b8b32834bba7414404a740763628cb7ea84b5effe44aa9911e507cf70331b488c024e2b5dc09f563"
 
 [update]
 [update.modrinth]
 mod-id = "aMcWnMHI"
-version = "oSFvPp02"
+version = "eJ4OTi4T"

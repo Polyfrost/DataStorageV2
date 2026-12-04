@@ -2,7 +2,7 @@ id = "Blur"
 enabled = true
 hidden = false
 name = "Blur"
-filename = "LegacyGuiBlur-6.3.5+mc1.8.9-fabric.jar"
+filename = "LegacyGuiBlur-6.3.7+mc1.8.9-fabric.jar"
 side = "client"
 type = "normal"
 
@@ -13,11 +13,11 @@ authors = ["Motschen", "amiralimollaei", "tterrag1098", "Pyrofab"]
 description = "Configurable blur, gradients, and fade animations behind Minecraft GUIs."
 
 [download]
-url = "https://cdn.modrinth.com/data/DAQQfcTq/versions/bHRuBgnb/LegacyGuiBlur-6.3.5%2Bmc1.8.9-fabric.jar"
+url = "https://cdn.modrinth.com/data/DAQQfcTq/versions/pxmV1mh9/LegacyGuiBlur-6.3.7%2Bmc1.8.9-fabric.jar"
 hash-format = "sha512"
-hash = "3c43416a64710933dc23bf133f3e3fecaa35935a3a904dd20fda052e0e366775869bab98d862ec0f9be882f5decb255abbb89d1fbcc7970d290082ecd04ceb25"
+hash = "b3fa52f8ca52af2c5c75959556db7a8a871da985a25910dfc5bb75db5822c76e00f55f5182bcf5df8cb911d3cfee0c4ed87d56a84b68815b9862275ea24840d6"
 
 [update]
 [update.modrinth]
 mod-id = "DAQQfcTq"
-version = "bHRuBgnb"
+version = "pxmV1mh9"

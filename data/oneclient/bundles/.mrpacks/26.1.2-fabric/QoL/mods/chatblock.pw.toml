@@ -2,16 +2,16 @@ id = "aMcWnMHI"
 enabled = true
 hidden = false
 name = "Chat Block"
-filename = "ChatBlock-1.8.1-26.1+_fabric.jar"
+filename = "ChatBlock-1.8.2-26.1+_fabric.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/aMcWnMHI/versions/KUiZbOZe/ChatBlock-1.8.1-26.1%2B_fabric.jar"
+url = "https://cdn.modrinth.com/data/aMcWnMHI/versions/zBqmQUJ1/ChatBlock-1.8.2-26.1%2B_fabric.jar"
 hash-format = "sha512"
-hash = "ac909a0ceaea25ebf14473fc084f32ddb7cc5528c18f7eb86d5257ab38225a4dd6349ba17cc9e8debb1960e588da171755e144fee6d2304f36a831aaa9011a86"
+hash = "edabce13acb8d2406e8e5de1d89e9a328b08712a7375e75d68ffd593cc7359aebc6747769320426a75cc1adef435ec1753e72663e2b70ca39d46255596a0b9f4"
 
 [update]
 [update.modrinth]
 mod-id = "aMcWnMHI"
-version = "KUiZbOZe"
+version = "zBqmQUJ1"
