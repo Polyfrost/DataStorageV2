@@ -205,6 +205,11 @@ hash = "c8bc7329579bd736d2d0aa950e66125536ef0c90f008ffa782a8a4b5fef0fd4e"
 metafile = true
 
 [[files]]
+file = "mods/tekst.pw.toml"
+hash = "6e22aeffe0d99db267fd3833b7d043166b7e7ec67203c0e1ee33b80cee0de64f"
+metafile = true
+
+[[files]]
 file = "mods/vmp-fabric.pw.toml"
 hash = "f3d22a145963764f029e86f26dff4ee125038f3a84935ff9b6637957ba506a63"
 metafile = true
