@@ -1,0 +1,16 @@
+id = "FpA7WWnj"
+enabled = true
+hidden = false
+name = "Tekst"
+filename = "tekst-2.0.0+1.21.10.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FpA7WWnj/versions/nWzcBrhW/tekst-2.0.0%2B1.21.10.jar"
+hash-format = "sha512"
+hash = "6801a58ddc20a3eb0ae93dd108054843791fb39c454d0fd14f2ca17f7df9793f4c5f4d5ce991ad758ad3f10826c089ef4035713d818d8f14bdb26dc1200211a2"
+
+[update]
+[update.modrinth]
+mod-id = "FpA7WWnj"
+version = "nWzcBrhW"
