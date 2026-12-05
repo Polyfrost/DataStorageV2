@@ -1,0 +1,16 @@
+id = "XAsoD2HO"
+enabled = false
+hidden = false
+name = "PolyReflex (Reflex / Anti-Lag / Hit-Reg)"
+filename = "polyreflex-0.2.2+26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XAsoD2HO/versions/Pi2crc7l/polyreflex-0.2.2%2B26.1.2.jar"
+hash-format = "sha512"
+hash = "6f17699d7e0e5ded93ae10a62f86639c28c90f477ed5312f009cb693e6b5dd0e210a66f6920ec73d6c26438b983a0a7e64b3f9096495e36ebfc02e63758d782a"
+
+[update]
+[update.modrinth]
+mod-id = "XAsoD2HO"
+version = "Pi2crc7l"
