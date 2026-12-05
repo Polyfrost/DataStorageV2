@@ -1,0 +1,16 @@
+id = "y6DuFGwJ"
+enabled = true
+hidden = false
+name = "Skyblocker • Hypixel Skyblock"
+filename = "skyblocker-6.12.0-beta.1+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/y6DuFGwJ/versions/omC5JaVp/skyblocker-6.12.0-beta.1%2B26.3.jar"
+hash-format = "sha512"
+hash = "364da0bf729ea792980a12ba46d44376865da64c475d9286deda2bf36116aca967af4725936c9def8abb77699a436163f44ef8a01f514cd9785296b0a6a7e639"
+
+[update]
+[update.modrinth]
+mod-id = "y6DuFGwJ"
+version = "omC5JaVp"

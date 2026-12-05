@@ -30,6 +30,11 @@ hash = "47d946d80b3cf3c66d7b971ac4bdbc84a212a4c67f95745d159f4e57dc10ecfe"
 metafile = true
 
 [[files]]
+file = "mods/iconographic.pw.toml"
+hash = "d7932045ddbb96ec69eeffd94687d8250c035711dcb0ba296b6ed46d759df72b"
+metafile = true
+
+[[files]]
 file = "mods/legacyskyblock.pw.toml"
 hash = "a83f722ced725e36f30a5eaaa8ee3cf446638f21e42e746ce727c98da7e2b86f"
 metafile = true
@@ -50,6 +55,11 @@ hash = "c1a79a96b3f7477ed866a90584eebd2f8d9d1bb09a1e6d568f63bc7e1a7f8d18"
 metafile = true
 
 [[files]]
+file = "mods/skyblock-custom-scoreboard.pw.toml"
+hash = "9f42dce966a1f2d904422a8c92cdbd894c38ae401f7203d613110d00f93b1703"
+metafile = true
+
+[[files]]
 file = "mods/skyblock-item-list.pw.toml"
 hash = "676fe85833f18808aa101a50435f485a04ca4dd21737b0358bcbf1d0e2ea0674"
 metafile = true
@@ -60,8 +70,18 @@ hash = "1c00923ee553420d107b1b0a31bc737eee53e8a2fedd4f66f19cb0cae3a16274"
 metafile = true
 
 [[files]]
+file = "mods/skyblocker-liap.pw.toml"
+hash = "c44429b77b04223e5d717f6f326b46ce1a381d5cef958eb80a46e6e8433a9bf7"
+metafile = true
+
+[[files]]
 file = "mods/skycubed.pw.toml"
 hash = "ee9ab60b3c9f00d23658f2deddb6b0a08d68d060963e359836aaf5a8a3524817"
+metafile = true
+
+[[files]]
+file = "mods/skyhanni.pw.toml"
+hash = "e2892cb44fe1035683475f3ca40420cbf0f7eb4e5edf45171f22f7b83c5f916d"
 metafile = true
 
 [[files]]
