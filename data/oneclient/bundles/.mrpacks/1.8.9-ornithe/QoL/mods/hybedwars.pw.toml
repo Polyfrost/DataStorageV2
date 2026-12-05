@@ -2,15 +2,15 @@ id = "PpCuCnXh"
 enabled = true
 hidden = false
 name = "HyBedWars"
-filename = "HyBedWars-1.2.2-1.8.9_ornithe.jar"
+filename = "HyBedWars-1.2.3-1.8.9_ornithe.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/PpCuCnXh/versions/PjRjTMxH/HyBedWars-1.2.2-1.8.9_ornithe.jar"
+url = "https://cdn.modrinth.com/data/PpCuCnXh/versions/eoLUgreR/HyBedWars-1.2.3-1.8.9_ornithe.jar"
 hash-format = "sha512"
-hash = "385a2b39b680adb14700e3c19216070aefe4b867601b09d28d0a94c4c67e71197a4a5f6c2b3a12444a7d7508041e3e918245e9c707e09a87e9ab7da126de1cf3"
+hash = "21ea3f382e6059d4d0ecaaa6a4c2befc5aac10c651ff7ec52f6678700ade5b737255fbcab527b6fea5b0360c1394aea77ab800c31397e43c1b17319c5433746c"
 
 [update]
 [update.modrinth]
 mod-id = "PpCuCnXh"
-version = "PjRjTMxH"
+version = "eoLUgreR"

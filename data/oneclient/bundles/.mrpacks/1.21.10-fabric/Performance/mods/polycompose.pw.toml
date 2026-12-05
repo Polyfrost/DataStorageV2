@@ -2,16 +2,16 @@ id = "eHe8QhtD"
 enabled = true
 hidden = true
 name = "PolyCompose"
-filename = "polycompose-1.21.10-fabric-3.1.2.jar"
+filename = "polycompose-1.21.10-fabric-3.1.3.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/eHe8QhtD/versions/uWln1w8Z/polycompose-1.21.10-fabric-3.1.2.jar"
+url = "https://cdn.modrinth.com/data/eHe8QhtD/versions/VMuwXm16/polycompose-1.21.10-fabric-3.1.3.jar"
 hash-format = "sha512"
-hash = "4c61b521bba09f8b97ed7b4e7ab25d8431a316af50e708d873a0f50f3424091fd2e0a0adbfac552219040228090df62bdff5e56263ee8e09b190af397c082817"
+hash = "5f00dc73637b6431c9e8d60f9c57cf37f182c918e38d308ec66735a86cfc306fd93e161b31271199ecb16a0304f7b63602787666d7c6b51655116b74c9bc8c04"
 
 [update]
 [update.modrinth]
 mod-id = "eHe8QhtD"
-version = "uWln1w8Z"
+version = "VMuwXm16"
