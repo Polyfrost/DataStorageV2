@@ -2,15 +2,15 @@ id = "fLNnSWgM"
 enabled = true
 hidden = false
 name = "ColorSaturation"
-filename = "colorsaturation-1.3.4+1.8.9.jar"
+filename = "colorsaturation-1.3.5+1.8.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/fLNnSWgM/versions/Viiz7SOR/colorsaturation-1.3.4%2B1.8.9.jar"
+url = "https://cdn.modrinth.com/data/fLNnSWgM/versions/9tNnsbor/colorsaturation-1.3.5%2B1.8.9.jar"
 hash-format = "sha512"
-hash = "660aaf9757edf88818cb923df7fe30b3a87607e0d9daf93c004ca045ef67ff2b9ab43b642f8b482fac63dea4a8236f66f961d3f96a47e8a58754df57e938bf8e"
+hash = "ed22b301c9cf99de8f6c9bf7691ff188afb3fa60c2de27037f2734147ca02a164f7fd84526411772671d0964656440695eec66e1948923ba3d869cbffd6be3a7"
 
 [update]
 [update.modrinth]
 mod-id = "fLNnSWgM"
-version = "Viiz7SOR"
+version = "9tNnsbor"
