@@ -2,15 +2,15 @@ id = "XAsoD2HO"
 enabled = false
 hidden = false
 name = "PolyReflex (Reflex / Anti-Lag / Hit-Reg)"
-filename = "polyreflex-0.2.2+26.2.jar"
+filename = "polyreflex-0.2.3+26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/XAsoD2HO/versions/D99ljfCp/polyreflex-0.2.2%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/XAsoD2HO/versions/6Geju89r/polyreflex-0.2.3%2B26.2.jar"
 hash-format = "sha512"
-hash = "904b629e1113c6cf21498f36c0b7db4bca5c8e77e95e1d770f3fa691e4c31c10fa344a9f4e25b910064d5ca27ea4faf792f85f633c7e3df1cfd2f69445f40c3d"
+hash = "7601649c251af0124785391be6909a3f9df521bbd0698aecf1b7bef53f3afb1288d2c78e06350017bab13a887d4aff6ab91ed6882cfb9613e17acf876d1d5fee"
 
 [update]
 [update.modrinth]
 mod-id = "XAsoD2HO"
-version = "D99ljfCp"
+version = "6Geju89r"
