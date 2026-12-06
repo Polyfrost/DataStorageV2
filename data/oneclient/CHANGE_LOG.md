@@ -1,3 +1,37 @@
+# 2.14.1
+
+- ci: pre-seed AppRun as 0755 for appimagetool permission check
+- Keep the vendor of a pinned Java when replacing a buggy Java 25 build
+- fix: width of import from other launchers modal
+- feat: let custom instances use the shared resource packs
+- fix: stop the launcher crashing when the update installer is blocked
+- Fix crash after the migrate and invite-join create flows
+- Repair damaged mod jars before launch
+- Repair missing asset objects before launch
+- feat: added refresh token logic to the launcher
+- feat: added gift codes in wardrobe
+- chore: drop custom JVM flags newer than the running Java
+- Retry incomplete bundle catalog sync
+- Fix sounds and game dir for pre-1.6 versions
+- Show newest game versions first in package sidebar
+- Reload auth.json when the game changes it
+- feat: show launcher-disabled mods to in-game mod managers
+- Make Discord detect the game
+- chore: prefer releases for "Install latest"
+- fix: ellipsize long mod names on cards
+- fix: use Vulkan for the launcher UI on Windows on ARM
+- Let the global memory default follow machine RAM
+- fix: make cluster profiles follow the global GPU setting
+- fix: tests fix
+- chore: restore hidden bundle libraries that go missing from disk
+- fix: keep identical packs saved under different names
+- chore: treat any reachable probe host as online
+- feat: added account memory to clusters
+- feat: modpack overrides
+- feat: added litematica support
+- Add changeset
+- Treat any reachable probe host as online
+
 # 2.14.0
 
 - chore: update plusrenderer to v1.3.1
