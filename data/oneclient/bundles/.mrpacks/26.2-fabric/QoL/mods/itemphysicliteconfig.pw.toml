@@ -2,16 +2,16 @@ id = "BngtDh26"
 enabled = true
 hidden = false
 name = "ItemPhysic Lite Config"
-filename = "itemphysicliteconfig-1.2.0+26.2-fabric.jar"
+filename = "itemphysicliteconfig-1.2.1+26.2-fabric.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/BngtDh26/versions/DIvIgsZt/itemphysicliteconfig-1.2.0%2B26.2-fabric.jar"
+url = "https://cdn.modrinth.com/data/BngtDh26/versions/awcLcFFX/itemphysicliteconfig-1.2.1%2B26.2-fabric.jar"
 hash-format = "sha512"
-hash = "66e6ce214f8c12826d165ed20eff5e693f2d0e17195e546298011fe3a2c178c67b99cd672817b0bc2f0afafede26371a29f90ebf1855a9aab93a0c02a34740ee"
+hash = "e504fa5dd7b8df463f5de8a7ff96a301093ec56dadf0a29c9a24b742c3e1cefb8da7878f76c83567f821b5fc63a8d51223b4b6b7ce0c56b2f49ebf2ea855ac22"
 
 [update]
 [update.modrinth]
 mod-id = "BngtDh26"
-version = "DIvIgsZt"
+version = "awcLcFFX"
