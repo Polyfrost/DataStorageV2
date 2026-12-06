@@ -2,15 +2,15 @@ id = "FpA7WWnj"
 enabled = true
 hidden = false
 name = "Tekst"
-filename = "tekst-2.1.0+1.21.10.jar"
+filename = "tekst-2.2.0+1.21.10.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/FpA7WWnj/versions/RBaexpr3/tekst-2.1.0%2B1.21.10.jar"
+url = "https://cdn.modrinth.com/data/FpA7WWnj/versions/rsmg6hfP/tekst-2.2.0%2B1.21.10.jar"
 hash-format = "sha512"
-hash = "2f39cfa5150a0003793ab58d0e7aac3e074bf1512a9c9ce56d1a7b032e79af586eff7bf51af89c323a0609830c6e22957374fcad47e9cb0d4c6c3ce8bf108772"
+hash = "8c6661426ab35ff586ea86064041db1ec87b87c1909bb07079c65ffe40e0532b4550a27891a288af3dec18962814c85a23ce1db8674617eeda76c25edbf78a94"
 
 [update]
 [update.modrinth]
 mod-id = "FpA7WWnj"
-version = "RBaexpr3"
+version = "rsmg6hfP"
