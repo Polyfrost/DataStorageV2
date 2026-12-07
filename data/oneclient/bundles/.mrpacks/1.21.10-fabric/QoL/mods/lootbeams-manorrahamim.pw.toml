@@ -7,11 +7,11 @@ side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/9hBcHk2a/versions/2O1mQglZ/lootbeams-1.21.10-fabric.jar"
+url = "https://cdn.modrinth.com/data/9hBcHk2a/versions/qrQdNMRs/lootbeams-1.21.10-fabric.jar"
 hash-format = "sha512"
-hash = "dac71c86de23d71b8b72cefbbd201e34f2e5e2804ceb05e9c47adee168ad21bf07a97a5acaface4c296fdce1095c7b9fb05f8afec6cc6221bcb1b021fde7f257"
+hash = "97a9154ca886c7ccac94f2c653fc8bd058cf80a5463f23d1eb446a49b04d92917c1927ea1c5c9d9f0614ae9bb1d81c6fb8e637babcfdc36f9d0275c8fb6aa15d"
 
 [update]
 [update.modrinth]
 mod-id = "9hBcHk2a"
-version = "2O1mQglZ"
+version = "qrQdNMRs"

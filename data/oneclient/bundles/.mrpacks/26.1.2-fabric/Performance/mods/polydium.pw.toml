@@ -2,15 +2,15 @@ id = "hbSfT032"
 enabled = true
 hidden = false
 name = "Polydium"
-filename = "polydium-1.4.33+26.1.jar"
+filename = "polydium-1.4.34+26.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/hbSfT032/versions/EvRIslR6/polydium-1.4.33%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/hbSfT032/versions/pE332YcK/polydium-1.4.34%2B26.1.jar"
 hash-format = "sha512"
-hash = "1a717e4495b1c8ead60737d931c764680bd4c9fade7739a4b3f6141ffd4011d0bed7eeba34b207124d43a1a1b95131dfbab2f165ffc04fa1e77f8bab3bd2fb17"
+hash = "237b6b6f53ed165729d03528dd59781a77b0dca79664f9f6b4402e3a5358fb6982187556344f3cc3a2cfede91774398ead79d96616529e28c4ef0e1d72456efb"
 
 [update]
 [update.modrinth]
 mod-id = "hbSfT032"
-version = "EvRIslR6"
+version = "pE332YcK"

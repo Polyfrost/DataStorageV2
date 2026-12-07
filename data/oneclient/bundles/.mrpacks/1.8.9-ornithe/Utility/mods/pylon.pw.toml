@@ -2,16 +2,16 @@ id = "wx17t6U9"
 enabled = true
 hidden = true
 name = "Pylon"
-filename = "pylon-0.3.0.jar"
+filename = "pylon-0.3.2.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/wx17t6U9/versions/pnIcE2ML/pylon-0.3.0.jar"
+url = "https://cdn.modrinth.com/data/wx17t6U9/versions/wNiVAzF4/pylon-0.3.2.jar"
 hash-format = "sha512"
-hash = "9cc12f8bf36e35b1fb58ea90c298ae9adb75b29e51417e45044cbab40b9aed0b8d824e17060a005f51c402419120120d2d70cc3e4b24f6f888022cf3d47738ef"
+hash = "811d71ba0e444acf7f4d534b9686303f96c3e1f0e5c8525c17e91d303d42a5f64fd4260ac45b9474f01b85456241f6e21baafa6a39db68632247504b0782e450"
 
 [update]
 [update.modrinth]
 mod-id = "wx17t6U9"
-version = "pnIcE2ML"
+version = "wNiVAzF4"
