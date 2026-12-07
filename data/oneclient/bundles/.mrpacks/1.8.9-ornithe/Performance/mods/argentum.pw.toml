@@ -2,16 +2,16 @@ id = "QRMV06RW"
 enabled = true
 hidden = false
 name = "Argentum"
-filename = "argentum-1.1.1.jar"
+filename = "argentum-1.1.2.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/QRMV06RW/versions/n5n13QsR/argentum-1.1.1.jar"
+url = "https://cdn.modrinth.com/data/QRMV06RW/versions/H3ai4KE8/argentum-1.1.2.jar"
 hash-format = "sha512"
-hash = "4a89e1c6134bacfb5e817c9d04226f85ce24133ca12127ee103c06b36a723a1d2fb57ae56539a3da58cba19a1ec46d212e4d259dd8e131c53bff9f4101c315e5"
+hash = "dba6f9a2d2d5fda8451f7c0c67398129686583a97ac0ed31a4325e86319af459babcecfd9ea1c9216b1531c55dad1a121277355543674de9b88312449cc48918"
 
 [update]
 [update.modrinth]
 mod-id = "QRMV06RW"
-version = "n5n13QsR"
+version = "H3ai4KE8"
