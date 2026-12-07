@@ -2,16 +2,16 @@ id = "z4ctq7MO"
 enabled = true
 hidden = false
 name = "Cera"
-filename = "cera-1.1.1.jar"
+filename = "cera-1.1.2.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/z4ctq7MO/versions/p94WvXQP/cera-1.1.1.jar"
+url = "https://cdn.modrinth.com/data/z4ctq7MO/versions/TQFMDjSH/cera-1.1.2.jar"
 hash-format = "sha512"
-hash = "ef4419021ae87461fa87b0645f43061936c478fe115e8ec564559fb4370a04b81596f4ada952e1886ba9b46e1c7f4249c4ba48d34cd5ed7d911eee8dedb62c2c"
+hash = "9f9181e4e2d5f3669dcbb0b0e04ac7dbdefe8403cfe77596241b54908dc506fd30c75f1d75981d7bcb49178264566a03279a98cff43f118e4ab26d66db01dbb6"
 
 [update]
 [update.modrinth]
 mod-id = "z4ctq7MO"
-version = "p94WvXQP"
+version = "TQFMDjSH"
