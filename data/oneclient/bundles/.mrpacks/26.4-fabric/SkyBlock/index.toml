@@ -1,0 +1,15 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
+
+[[files]]
+file = "resourcepacks/obe-x-hypixel-skyblock.pw.toml"
+hash = "bd600a6af78a7c3f31bf007e02fb42c634fe23b5e014f79676df8e077f9ce703"
+metafile = true
+
+[[files]]
+file = "resourcepacks/skyblock-dark-ui.pw.toml"
+hash = "0f5ca8d8c5fb949faafdf684d79abf146892bf78600f9ac1358f7fdb4944151d"
+metafile = true

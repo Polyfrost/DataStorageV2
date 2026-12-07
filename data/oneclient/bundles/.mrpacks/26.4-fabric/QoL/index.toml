@@ -1,0 +1,15 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
+
+[[files]]
+file = "mods/packed-packs.pw.toml"
+hash = "8a2048bc49b819ebccf9164821e20596267094f5adc56782352a6c7828307bc9"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "afc793f89b5966824529af3637815f9706c71b47b0b209a330e9daae846cd80c"
+metafile = true

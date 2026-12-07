@@ -1,0 +1,25 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "0c1f766ca8bb3abaef201345763556af3defd2ac25cda327f79dce1641115b45"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "afc793f89b5966824529af3637815f9706c71b47b0b209a330e9daae846cd80c"
+metafile = true
+
+[[files]]
+file = "mods/resourcify.pw.toml"
+hash = "97594cbe15e48df26db35df79633373fa36dd08a35a8afef1deea1c28c84f3c4"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "874d273cc8a4d80c96208b6578b934f0dbed1502773e933ee05ba3772baaeb78"
+metafile = true

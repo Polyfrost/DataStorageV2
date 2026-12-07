@@ -1,0 +1,22 @@
+name = "OneClient 26.4 Fabric [QoL]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "QoL"
+id = "qol-26.4-fabric"
+update-url = "oneclient/generated/qol-26.4-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5b8697847ed9ea98ca7fd3716d06c390ec4494c54789d87957301008baaa4df9"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4"
+
+[options]
+acceptable-game-versions = []

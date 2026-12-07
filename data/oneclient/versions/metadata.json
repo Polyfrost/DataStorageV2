@@ -72,6 +72,12 @@
                     "art": "/oneclient/versions/art/Wilderness_Bound.webp",
                     "loader": "fabric",
                     "tags": ["PvP", "SkyBlock", "Survival"]
+                },
+                {
+                    "minor_version": 4,
+                    "name": "Deep Freeze",
+                    "loader": "fabric",
+                    "tags": ["PvP", "SkyBlock", "Survival"]
                 }
             ]
         }
