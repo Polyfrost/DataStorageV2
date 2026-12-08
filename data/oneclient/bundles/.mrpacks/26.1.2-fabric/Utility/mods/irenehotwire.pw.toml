@@ -2,16 +2,16 @@ id = "6CCeZxnF"
 enabled = true
 hidden = false
 name = "Hotwire"
-filename = "hotwire-0.9.7.4-beta+mc26.1-26.3.jar"
+filename = "hotwire-0.9.7.5-beta+mc26.1-26.4.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/6CCeZxnF/versions/IGtCAMme/hotwire-0.9.7.4-beta%2Bmc26.1-26.3.jar"
+url = "https://cdn.modrinth.com/data/6CCeZxnF/versions/paAs3M7m/hotwire-0.9.7.5-beta%2Bmc26.1-26.4.jar"
 hash-format = "sha512"
-hash = "e57c72835d1ad80598627cffb2fc5caa04dc5f8c6a31f0915ba30b57902abdf9b6eb0536938a8c55e05a383dd53df4138a09227d6cdc782cb6d6dc4c756b3d74"
+hash = "049449b145c5d48738e21ca6aeddfc348b109f42e2f4164380eb992485adca9e95517296854c4e1d0cf53a401e8f4712d3b208f2e33beb33fd1ee081d142a2dc"
 
 [update]
 [update.modrinth]
 mod-id = "6CCeZxnF"
-version = "IGtCAMme"
+version = "paAs3M7m"
