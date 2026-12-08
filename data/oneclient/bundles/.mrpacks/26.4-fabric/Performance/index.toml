@@ -6,7 +6,12 @@ hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "7fcd5e408d584b92e5f82ae7513f87da4f31decfc493c2232591def8de33134c"
+hash = "49a2c70b99af6f42729d5932d662b57ceccd88f1ff7e11fb0a56f3b3ace80419"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "9b243f407a9736520bc0394fee3b4e8d9210b9cf43ee7f899ef0d1aa6f7a3fe0"
 metafile = true
 
 [[files]]

@@ -5,6 +5,16 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "9b243f407a9736520bc0394fee3b4e8d9210b9cf43ee7f899ef0d1aa6f7a3fe0"
+metafile = true
+
+[[files]]
+file = "mods/irenehotwire.pw.toml"
+hash = "78713b89c72dcf8c47474380b6cd288ca11a014c90eb97a14ce74724bd646bc8"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "0c1f766ca8bb3abaef201345763556af3defd2ac25cda327f79dce1641115b45"
 metafile = true
@@ -21,5 +31,5 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "874d273cc8a4d80c96208b6578b934f0dbed1502773e933ee05ba3772baaeb78"
+hash = "9e88cface34d7b3e7e19a9f5d67e933db264260aab04840e7bf886066f349b5a"
 metafile = true

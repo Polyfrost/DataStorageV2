@@ -5,6 +5,11 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "9b243f407a9736520bc0394fee3b4e8d9210b9cf43ee7f899ef0d1aa6f7a3fe0"
+metafile = true
+
+[[files]]
 file = "resourcepacks/obe-x-hypixel-skyblock.pw.toml"
 hash = "bd600a6af78a7c3f31bf007e02fb42c634fe23b5e014f79676df8e077f9ce703"
 metafile = true
