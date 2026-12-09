@@ -15,6 +15,11 @@ hash = "8631614527ab78225e7a4dec37a17866a3c8aa639ccd4deef92ed56374ff898d"
 metafile = true
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "4d9380386bfe39a59208601af6519d2f64548a23ef69297d132f78e1b9278ffb"
+metafile = true
+
+[[files]]
 file = "mods/colorsaturation.pw.toml"
 hash = "c3ea1d93b752448a99f44decf6fc49825fcca10aec5337d05fdca70790612dad"
 metafile = true
