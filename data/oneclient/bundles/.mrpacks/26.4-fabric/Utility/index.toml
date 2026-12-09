@@ -45,11 +45,6 @@ hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
 metafile = true
 
 [[files]]
-file = "mods/gamma-utils.pw.toml"
-hash = "6442c8e70fbd3167e49dccc887af779888b70bd5ba8de911a40b98b8a652a833"
-metafile = true
-
-[[files]]
 file = "mods/hitbox.pw.toml"
 hash = "8a85a56447db42ec24072daafaa95f194bfd59af114a7240ba37875870c21ee9"
 metafile = true
@@ -67,6 +62,11 @@ metafile = true
 [[files]]
 file = "mods/libjf.pw.toml"
 hash = "5cdd5e40da199f46075aee8cf3b7e7bd764347a600515d8f3b80336adf266706"
+metafile = true
+
+[[files]]
+file = "mods/notenoughcrashes.pw.toml"
+hash = "ccb637ff770fac3b63fc771e572178e9da2a3adfe89b769199baa0cc254aef2f"
 metafile = true
 
 [[files]]
