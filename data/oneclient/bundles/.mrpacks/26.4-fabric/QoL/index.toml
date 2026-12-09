@@ -5,6 +5,11 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/chatblock.pw.toml"
+hash = "083babe142225909059e5e99973011500768cf350022a237aa16fb83923b8828"
+metafile = true
+
+[[files]]
 file = "mods/chatting.pw.toml"
 hash = "04b8ece1e7b0a37ca9c617805a410e29092795cde6f2cb3c4b7bfbe9fe1e8d55"
 metafile = true
@@ -152,6 +157,11 @@ metafile = true
 [[files]]
 file = "mods/rendertweaks.pw.toml"
 hash = "fdba2078be38344ebd48ae65c23875164e0717ce60b16f980c63c9e601ac51e4"
+metafile = true
+
+[[files]]
+file = "mods/screencapper.pw.toml"
+hash = "b3b2dbf6778d723a491acc471559562cacde958bd674e84e6b954440484bafe9"
 metafile = true
 
 [[files]]

@@ -1,0 +1,16 @@
+id = "yzNFLSqx"
+enabled = true
+hidden = false
+name = "Screencapper"
+filename = "screencapper-2.4.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yzNFLSqx/versions/CSXBysNT/screencapper-2.4.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "85d41b7552934bb2bc7fa30b4b1c7c8afc1ee7308ade5c250291d104360a9656c2f21f29602785115d14cd184943c21a354767d486e0d9b0f0d55752414695cc"
+
+[update]
+[update.modrinth]
+mod-id = "yzNFLSqx"
+version = "CSXBysNT"
