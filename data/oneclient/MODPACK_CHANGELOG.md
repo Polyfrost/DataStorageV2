@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - Updated Screencapper from 2.4.0 to 2.4.1 on 26.4. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/Ut8kD1JA))
+- Updated Screencapper from 2.3.0 to 2.4.1 on 1.8.9, 1.21.1, 1.21.10, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/BxCYNzA7))
 
 ## [2.0.641] - 2026-12-09
 

@@ -2,16 +2,15 @@ id = "yzNFLSqx"
 enabled = true
 hidden = false
 name = "Screencapper"
-filename = "screencapper-2.3.0+1.21.11.jar"
+filename = "screencapper-2.4.1+1.21.11.jar"
 side = "client"
-type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/yzNFLSqx/versions/14buSIvi/screencapper-2.3.0%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/yzNFLSqx/versions/DvClDfpt/screencapper-2.4.1%2B1.21.11.jar"
 hash-format = "sha512"
-hash = "d6ca98cdec1ffe1afd6f2f92a14d32e0f0dff1d567bdd5ecfcbb43f6bd6a3488fdad0870fa47ed468a92f2298c481c5b4a677ccc66336a92df9ace0fbcf4bf33"
+hash = "5b339aaa16400cb7f80e124055c76cb212b9e6f1410327eec16d6078d4ace01333c61621afe7d0d00945caf820d98f40acc1366fd23dede61758f3c1f3db3fe8"
 
 [update]
 [update.modrinth]
 mod-id = "yzNFLSqx"
-version = "14buSIvi"
+version = "DvClDfpt"
