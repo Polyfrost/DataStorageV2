@@ -83,7 +83,7 @@ jobs:
         run: pipx install portablemc==4.4.1
 
       - name: Install headless OpenGL
-        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xvfb libgl1-mesa-dri mesa-vulkan-drivers
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xvfb libgl1-mesa-dri libegl-mesa0 mesa-vulkan-drivers
 
       - name: Cache Minecraft install
         uses: actions/cache@v4
