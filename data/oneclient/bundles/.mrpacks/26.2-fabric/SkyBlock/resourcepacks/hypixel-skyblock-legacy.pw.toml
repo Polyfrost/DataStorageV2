@@ -7,11 +7,11 @@ side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/eiWiefXD/versions/ihPd4oZU/SkyBlock%20Legacy.zip"
+url = "https://cdn.modrinth.com/data/eiWiefXD/versions/62hIAVwR/SkyBlock%20Legacy.zip"
 hash-format = "sha512"
-hash = "8412bb16efa8b2725da78eaf2d3ebf55dad57d1aa673f03f9111295bf02d8ba63eb13874b5ff8241db6588926a2d3fc6cfddd35330c2fa3ef60e92100296e9ea"
+hash = "d2aa7e44dec95afc36df50ca8b21223d64b39a5702d56c98387629ad053350d3e045d2cd09dc2151d1c71da7ef613da09444e07fe96232d90162bd3e6add0d8f"
 
 [update]
 [update.modrinth]
 mod-id = "eiWiefXD"
-version = "ihPd4oZU"
+version = "62hIAVwR"

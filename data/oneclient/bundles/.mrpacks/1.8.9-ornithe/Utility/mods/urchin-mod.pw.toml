@@ -2,24 +2,24 @@ id = "urchin-mod"
 enabled = true
 hidden = false
 name = "Urchin"
-filename = "urchin-1.0.1+1.8.9.jar"
+filename = "urchin-1.0.2+1.8.9.jar"
 side = "client"
 type = "normal"
 
 [overrides]
-name = "Urchin"
-description = "Urchin blacklist tags for Hypixel."
-authors = ["Hexze"]
 icon = "https://raw.githubusercontent.com/Hexze/urchin-mod/master/src/main/resources/assets/urchin/icon.png"
+name = "Urchin"
+authors = ["Hexze"]
+description = "Urchin blacklist tags for Hypixel."
 
 [download]
-url = "https://github.com/Hexze/urchin-mod/releases/download/v1.0.1/urchin-1.0.1%2B1.8.9.jar"
+url = "https://github.com/Hexze/urchin-mod/releases/download/v1.0.2/urchin-1.0.2%2B1.8.9.jar"
 hash-format = "sha256"
-hash = "d9bcbfb3113a9151f8dbd6421eec7113361b407b8c42b3de74f4900b583b917d"
+hash = "0233b25f4d45b3e61c41b71a8ade6027403cfcf5969adeb0749ef75712f15f8e"
 
 [update]
 [update.github]
 branch = "master"
 regex = "^urchin-.+\\+1\\.8\\.9\\.jar$"
 slug = "Hexze/urchin-mod"
-tag = "v1.0.1"
+tag = "v1.0.2"

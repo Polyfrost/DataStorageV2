@@ -2,16 +2,16 @@ id = "wdLuzzEP"
 enabled = true
 hidden = false
 name = "Gamma Utils (Fullbright)"
-filename = "Gamma-Utils-Fabric-3.2.2+mc26.3.jar"
+filename = "Gamma-Utils-Fabric-3.2.3+mc26.4.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/wdLuzzEP/versions/k6ywOirE/Gamma-Utils-Fabric-3.2.2%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/wdLuzzEP/versions/23ioFWTR/Gamma-Utils-Fabric-3.2.3%2Bmc26.4.jar"
 hash-format = "sha512"
-hash = "6cc6029537b7741af1c7b36a9f44e22bf379c4851c4d44918acc24d2d74009d4739eb1a1296078ac2b8d3d9430083b9452a168059d3ca090394656adbad02575"
+hash = "7be011d7dc04f1851f486027b76d3d9468179d553bcd00ad36c5cfb3b63a0fd60f6f02b16144b42ea5e4beadfa51e540d3e8dfea7f830b6a023ebb6016cc6c02"
 
 [update]
 [update.modrinth]
 mod-id = "wdLuzzEP"
-version = "k6ywOirE"
+version = "23ioFWTR"

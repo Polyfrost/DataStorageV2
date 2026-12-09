@@ -2,15 +2,15 @@ id = "eHe8QhtD"
 enabled = true
 hidden = true
 name = "PolyCompose"
-filename = "polycompose-1.8.9-ornithe-3.1.4.jar"
+filename = "polycompose-1.8.9-ornithe-3.1.5.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/eHe8QhtD/versions/9syNxiHm/polycompose-1.8.9-ornithe-3.1.4.jar"
+url = "https://cdn.modrinth.com/data/eHe8QhtD/versions/3wrhxnNl/polycompose-1.8.9-ornithe-3.1.5.jar"
 hash-format = "sha512"
-hash = "ba0a899b0b53e3958a6eec52968fcf96296805897d9f6d938a613f9ded6eb2ddbae9f503dddd9df83698a5937380c06656464b3af171dadd2d60320dbbf91ee7"
+hash = "5e618c402b2211457329308a6f1e6624484d511ba916abc0faa5214df13af0a7e8c3093466fb00adcc8ee1f0018fe57983a232631183d767b526eea4e0a6faa8"
 
 [update]
 [update.modrinth]
 mod-id = "eHe8QhtD"
-version = "9syNxiHm"
+version = "3wrhxnNl"
