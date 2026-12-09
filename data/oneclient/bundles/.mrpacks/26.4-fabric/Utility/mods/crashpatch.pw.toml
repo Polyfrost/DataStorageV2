@@ -1,0 +1,17 @@
+id = "nZ3E8WQz"
+enabled = true
+hidden = false
+name = "CrashPatch"
+filename = "CrashPatch-2.3.2+26.4.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/nZ3E8WQz/versions/MszbgT90/CrashPatch-2.3.2%2B26.4.jar"
+hash-format = "sha512"
+hash = "c1b1e7f10ee4f0417e1b0b5104abc90c55aef1dc08c250d83abe40c36e7ad42b7d96671c4dfc7a6ddec9fa46001495cf655f721136e32776c83e365b316ec672"
+
+[update]
+[update.modrinth]
+mod-id = "nZ3E8WQz"
+version = "MszbgT90"

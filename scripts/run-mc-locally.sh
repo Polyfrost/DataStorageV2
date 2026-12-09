@@ -160,7 +160,8 @@ attempt() {
   local offset=$(( $(wc -c < "$WORK_DIR/server.log") + 1 ))
   REASON=""
 
-  setsid xvfb-run -a -s "-screen 0 1280x720x24" \
+  # SDL-based clients (26.4+) find no matching GLX visual on Xvfb; EGL works
+  SDL_VIDEO_FORCE_EGL=1 setsid xvfb-run -a -s "-screen 0 1280x720x24" \
     portablemc --main-dir "$SHARED_DIR" --work-dir "$WORK_DIR" \
     start "fabric:$MC_VERSION:$LOADER_VERSION" \
     -u "$USERNAME" -s 127.0.0.1 -p 25565 \

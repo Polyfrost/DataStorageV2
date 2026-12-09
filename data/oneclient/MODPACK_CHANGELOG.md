@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Minecraft 26.4 (Deep Freeze) on Fabric. Mods are added as their authors publish 26.4 builds.
+
 ## [2.0.618] - 2026-12-04
 
 ### Added

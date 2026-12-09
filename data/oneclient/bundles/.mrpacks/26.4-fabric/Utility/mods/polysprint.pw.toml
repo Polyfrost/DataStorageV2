@@ -1,0 +1,17 @@
+id = "i9xRThb3"
+enabled = true
+hidden = false
+name = "PolySprint"
+filename = "polysprint-1.3.7+26.4.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/i9xRThb3/versions/8LeocphT/polysprint-1.3.7%2B26.4.jar"
+hash-format = "sha512"
+hash = "afb5125a5f9425b999357736147e3dc40a578317229e95347d1d980f86a670491a5a6b98bc1e198c9a6c37dcc1bee6275859b30b847aff710e504b6182661ab6"
+
+[update]
+[update.modrinth]
+mod-id = "i9xRThb3"
+version = "8LeocphT"

@@ -1,0 +1,17 @@
+id = "8sg2XRWF"
+enabled = true
+hidden = false
+name = "Dropped Item Tweaks"
+filename = "droppeditemtweaks-2.0.3+26.3-fabric.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/8sg2XRWF/versions/Mu3aU4th/droppeditemtweaks-2.0.3%2B26.3-fabric.jar"
+hash-format = "sha512"
+hash = "9165d492c9b372086e529190e4fbb3ed6c03efd7279ff974097fe8da7fcc73a384663cddac5e2820814fb77b912cbf648ae635831f5cbc8cf7b8065a4918b518"
+
+[update]
+[update.modrinth]
+mod-id = "8sg2XRWF"
+version = "Mu3aU4th"
