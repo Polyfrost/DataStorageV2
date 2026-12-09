@@ -5,8 +5,23 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/better-stats.pw.toml"
+hash = "a3699bfc6a25c8a7cdd28c16f37c4c48f0a1559841ba49d3c99faba2babd7c48"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "9b243f407a9736520bc0394fee3b4e8d9210b9cf43ee7f899ef0d1aa6f7a3fe0"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
+metafile = true
+
+[[files]]
+file = "mods/gamma-utils.pw.toml"
+hash = "6442c8e70fbd3167e49dccc887af779888b70bd5ba8de911a40b98b8a652a833"
 metafile = true
 
 [[files]]
@@ -16,12 +31,22 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "0c1f766ca8bb3abaef201345763556af3defd2ac25cda327f79dce1641115b45"
+hash = "8473b8bcd13cdb934a1c2e74bc98a15b2218e45e6fa0a5cc4a1eb7da6a929e26"
 metafile = true
 
 [[files]]
-file = "mods/placeholder-api.pw.toml"
-hash = "afc793f89b5966824529af3637815f9706c71b47b0b209a330e9daae846cd80c"
+file = "mods/libjf.pw.toml"
+hash = "5cdd5e40da199f46075aee8cf3b7e7bd764347a600515d8f3b80336adf266706"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "472aae4ed54c3b12cc2f87e9a11ca58cd56f798c2f7fbd3697137d0dbcc79da6"
+metafile = true
+
+[[files]]
+file = "mods/polycompose.pw.toml"
+hash = "7091ca615642867d0785b2eab8f50eb907ce3596c70ffa18c3003ad1b16021c4"
 metafile = true
 
 [[files]]
@@ -30,6 +55,31 @@ hash = "97594cbe15e48df26db35df79633373fa36dd08a35a8afef1deea1c28c84f3c4"
 metafile = true
 
 [[files]]
+file = "mods/respackopts.pw.toml"
+hash = "c1ce9ec32d2c8e23ff5f09530aad75c372f52546ed48ff22570bf7ded88223fe"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "9e88cface34d7b3e7e19a9f5d67e933db264260aab04840e7bf886066f349b5a"
+hash = "04475ad7762d676f9923dd4a36aa25bf5db8b0fd4aaf71b6d035051b583730b7"
+metafile = true
+
+[[files]]
+file = "mods/smartsearch.pw.toml"
+hash = "85b4fae74d6fead2a6e2ce88d67e11b2ed003be19393313704f4a8d18b30839b"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "14bb5bb4b05d3237391637b3a3b827d8cd9420a62dab97cf76c09e5b21482b02"
+metafile = true
+
+[[files]]
+file = "mods/tcdcommons.pw.toml"
+hash = "279134ec9bc42ddfcb6ef2ef7bc150fa59f11ddf5b7f7adf0ede4e4f0b6726a0"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "f2bc62e3f461e949831c7b0ffa15deaf20db7c13964f1f48e552612bb7dcc130"
 metafile = true

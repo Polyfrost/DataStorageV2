@@ -1,0 +1,17 @@
+id = "PtjYWJkn"
+enabled = true
+hidden = false
+name = "Sodium Extra"
+filename = "sodium-extra-fabric-0.9.8+mc26.4.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/GJbZiJmM/sodium-extra-fabric-0.9.8%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "f9f99cddf5f304477f48244c9f2a5393a87d42c1821677ddab73d84e1a04d486f47da6bdce04fd4e663a37774c5a852b714adb85432b8fa00c4b617250d4c77f"
+
+[update]
+[update.modrinth]
+mod-id = "PtjYWJkn"
+version = "GJbZiJmM"

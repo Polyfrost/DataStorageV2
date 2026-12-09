@@ -5,8 +5,48 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "7774bc114e9bbc4c41e12f55cdf629f6c4580ed1378d0d4d42d56cea04c56bf5"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "649d09072f5dbca0f1239d42a7090c22f3357015290adde3d37d36f0cd5b67c3"
+metafile = true
+
+[[files]]
+file = "mods/esf.pw.toml"
+hash = "7063d90c5d894e2f3d3d79ec7c4f560faa11e2af8af5fa4cb1c0e4c826bb77c1"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "9b243f407a9736520bc0394fee3b4e8d9210b9cf43ee7f899ef0d1aa6f7a3fe0"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
+metafile = true
+
+[[files]]
+file = "mods/flashback.pw.toml"
+hash = "1ed524a206c4c60aee473c051380913dd6d1cd3040c802296e7aa6e8bdb4c81b"
+metafile = true
+
+[[files]]
+file = "mods/lambdabettergrass.pw.toml"
+hash = "5242fd2f85de21d916eb21e31458397b806c06d6a1c296e8b232199d7624505d"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "cb676666072a399dd6b874322a2ced48c6ed2b94a88688c6c04119c06c2c8302"
+metafile = true
+
+[[files]]
+file = "mods/oneconfig.pw.toml"
+hash = "472aae4ed54c3b12cc2f87e9a11ca58cd56f798c2f7fbd3697137d0dbcc79da6"
 metafile = true
 
 [[files]]
@@ -15,6 +55,26 @@ hash = "8a2048bc49b819ebccf9164821e20596267094f5adc56782352a6c7828307bc9"
 metafile = true
 
 [[files]]
-file = "mods/placeholder-api.pw.toml"
-hash = "afc793f89b5966824529af3637815f9706c71b47b0b209a330e9daae846cd80c"
+file = "mods/polycompose.pw.toml"
+hash = "7091ca615642867d0785b2eab8f50eb907ce3596c70ffa18c3003ad1b16021c4"
+metafile = true
+
+[[files]]
+file = "mods/status-effect-bars.pw.toml"
+hash = "4eba82985056d248f7eb7c80f803376ea91066223d0c0a5f4d3f1462de063891"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "f2bc62e3f461e949831c7b0ffa15deaf20db7c13964f1f48e552612bb7dcc130"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "0f0a62c95d190791af5071498ca0392d5909bbba825c1e2406f7d8372597db39"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "ab3af2ab251f9405d01eceb4157e06d0f0fe14c8cd5db6b2b7fb20d64ce2c7b1"
 metafile = true
