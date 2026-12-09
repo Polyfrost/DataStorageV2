@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.641] - 2026-12-09
+
 ### Added
 
 - Added Chat Block, Screencapper and Windows Priority Boost to the 26.4 bundles now that they have 26.4 builds.
@@ -1840,7 +1842,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/e0e2293b121e372e630fa113df3533b31029f94e...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/b12816382a0821438373893eb04f0446ce32a025...HEAD
+[2.0.641]: https://github.com/Polyfrost/DataStorageV2/compare/e0e2293b121e372e630fa113df3533b31029f94e...b12816382a0821438373893eb04f0446ce32a025
 [2.0.639]: https://github.com/Polyfrost/DataStorageV2/compare/ebfa0ac7feb72b1dd2e343af79e874dbaba11500...e0e2293b121e372e630fa113df3533b31029f94e
 [2.0.638]: https://github.com/Polyfrost/DataStorageV2/compare/ccc3afef848ac43902de0b342e3058508f861a8c...ebfa0ac7feb72b1dd2e343af79e874dbaba11500
 [2.0.618]: https://github.com/Polyfrost/DataStorageV2/compare/7a50fc665da2d1d2acaccef7ab3b9bb09d7a7371...ccc3afef848ac43902de0b342e3058508f861a8c
