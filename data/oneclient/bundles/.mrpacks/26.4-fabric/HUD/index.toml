@@ -20,6 +20,11 @@ hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "bbc6536528ceef7165632aecedb7430c8656574ba01401c09b5e5621f60b85be"
+metafile = true
+
+[[files]]
 file = "mods/oneconfig.pw.toml"
 hash = "472aae4ed54c3b12cc2f87e9a11ca58cd56f798c2f7fbd3697137d0dbcc79da6"
 metafile = true

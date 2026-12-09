@@ -10,6 +10,11 @@ hash = "d309704833647064a83997e95012abeb30b93ef66a9f14f817407fe200dfa0cb"
 metafile = true
 
 [[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "0699c83cf47770611c50ba1e148531102610ef2253dad601736183e512e80386"
+metafile = true
+
+[[files]]
 file = "mods/behindyou.pw.toml"
 hash = "8232b5b158c9ccc0cfcc0a209907fb61ecdfaacacfa3a228f309ae24d9f57939"
 metafile = true
@@ -20,8 +25,18 @@ hash = "a3699bfc6a25c8a7cdd28c16f37c4c48f0a1559841ba49d3c99faba2babd7c48"
 metafile = true
 
 [[files]]
+file = "mods/bettercommandblockui.pw.toml"
+hash = "0fcac392171ec65b2e4411c0f7b64c336f46cb6365ec01617725def2a37bb319"
+metafile = true
+
+[[files]]
 file = "mods/betternightvision.pw.toml"
 hash = "4600a9760cdc93981ea338fcbb4b49cd9c6130d6e0d1d96ccfd4d8e087805622"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "6fef1f3a52a5a7b516371fba03e41ee2efaa55b1659d380a8d77334bd39f4b8d"
 metafile = true
 
 [[files]]
@@ -45,6 +60,11 @@ hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
 metafile = true
 
 [[files]]
+file = "mods/gamma-utils.pw.toml"
+hash = "6442c8e70fbd3167e49dccc887af779888b70bd5ba8de911a40b98b8a652a833"
+metafile = true
+
+[[files]]
 file = "mods/hitbox.pw.toml"
 hash = "8a85a56447db42ec24072daafaa95f194bfd59af114a7240ba37875870c21ee9"
 metafile = true
@@ -62,6 +82,11 @@ metafile = true
 [[files]]
 file = "mods/libjf.pw.toml"
 hash = "5cdd5e40da199f46075aee8cf3b7e7bd764347a600515d8f3b80336adf266706"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "bbc6536528ceef7165632aecedb7430c8656574ba01401c09b5e5621f60b85be"
 metafile = true
 
 [[files]]
@@ -127,4 +152,9 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "f2bc62e3f461e949831c7b0ffa15deaf20db7c13964f1f48e552612bb7dcc130"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "a7ee3b63f0a3d3dfe1272767df61a9494cc59dae2c691a7897468795717b90d9"
 metafile = true

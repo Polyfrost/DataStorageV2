@@ -40,6 +40,11 @@ hash = "031903e57b571aed2fe66ffa12b40bebbc0ccd82b42d9e0bc95ce46e530b35f6"
 metafile = true
 
 [[files]]
+file = "mods/effecttimerplus.pw.toml"
+hash = "8e72929c0f106f8d57c6c9e483e175f97cdf6e6e08b701533b0551929fae2f99"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "7774bc114e9bbc4c41e12f55cdf629f6c4580ed1378d0d4d42d56cea04c56bf5"
 metafile = true
@@ -80,6 +85,11 @@ hash = "cb676666072a399dd6b874322a2ced48c6ed2b94a88688c6c04119c06c2c8302"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "bbc6536528ceef7165632aecedb7430c8656574ba01401c09b5e5621f60b85be"
+metafile = true
+
+[[files]]
 file = "mods/numerical-enchantments.pw.toml"
 hash = "14df383e2335fd44fd8646f1c5330ecd4b119aa47dd72934186115dcf004c696"
 metafile = true
@@ -96,7 +106,7 @@ metafile = true
 
 [[files]]
 file = "mods/packed-packs.pw.toml"
-hash = "8a2048bc49b819ebccf9164821e20596267094f5adc56782352a6c7828307bc9"
+hash = "db8cd25876a5a7852f03cfb4c87bb4aa5a92e31be4df69adea8b17695f64ed22"
 metafile = true
 
 [[files]]
@@ -135,6 +145,11 @@ hash = "cf762d0c88c11b14accff34eb1f74129db3ac3bab2bf7baf6efad8ec42f37e0a"
 metafile = true
 
 [[files]]
+file = "mods/rendertweaks.pw.toml"
+hash = "fdba2078be38344ebd48ae65c23875164e0717ce60b16f980c63c9e601ac51e4"
+metafile = true
+
+[[files]]
 file = "mods/scrolltweaks.pw.toml"
 hash = "20f02d17dd3ad2da1450bb746c1b1eea7dc6f33c4e257c05d396dc538ed84e1e"
 metafile = true
@@ -152,6 +167,11 @@ metafile = true
 [[files]]
 file = "mods/simple-nick-hider.pw.toml"
 hash = "f8e30201bf70ce484b9d17514ad18f9cf5501645f107e93b10fd46df9af8846f"
+metafile = true
+
+[[files]]
+file = "mods/status-effect-bars.pw.toml"
+hash = "4eba82985056d248f7eb7c80f803376ea91066223d0c0a5f4d3f1462de063891"
 metafile = true
 
 [[files]]

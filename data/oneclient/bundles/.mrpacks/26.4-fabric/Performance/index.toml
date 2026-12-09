@@ -15,6 +15,11 @@ hash = "c12754a9b95214f622aea27c53160e963cdf1e9868bd45844f8d7d6192eccd2d"
 metafile = true
 
 [[files]]
+file = "mods/debugify.pw.toml"
+hash = "007b0397bc8eb5ac970f77b0d3a1d829fc720c301914114d20d097c91eb53784"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "4d93c5fbb75ce39b0c6aadddcf6d6add910468cf7a81e4235d33a7db805bd337"
 metafile = true
@@ -50,6 +55,11 @@ hash = "8fa06426c7943f83bd52c8fb411bc6c7458c096f86b7d52e3f9686a7b276008d"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "bbc6536528ceef7165632aecedb7430c8656574ba01401c09b5e5621f60b85be"
+metafile = true
+
+[[files]]
 file = "mods/obe.pw.toml"
 hash = "c5d2b15f9a956c7103168acca411d93b0cecb9f246b0127123315b6e4038de89"
 metafile = true
@@ -82,6 +92,11 @@ metafile = true
 [[files]]
 file = "mods/quick-pack.pw.toml"
 hash = "37cce5a1314b38ffcfe204b9fb7253f3df059d2baedb789d4555697b5ab03239"
+metafile = true
+
+[[files]]
+file = "mods/scalablelux.pw.toml"
+hash = "1dfbc06e42abba7a2e2b50d904eeef97d3844b3dd7f64da9a8efafe9a163d721"
 metafile = true
 
 [[files]]
