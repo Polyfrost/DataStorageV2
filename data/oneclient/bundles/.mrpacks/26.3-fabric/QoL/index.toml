@@ -200,6 +200,11 @@ hash = "d295b300ca4c84d68c786dd18b713b8845f723471003b14026ccc92f32ec1d76"
 metafile = true
 
 [[files]]
+file = "mods/no-double-sneak.pw.toml"
+hash = "717a1f0929ffd821423787add18f68e2fb5214ac1868ba4af4486105ad834c24"
+metafile = true
+
+[[files]]
 file = "mods/numerical-enchantments.pw.toml"
 hash = "14df383e2335fd44fd8646f1c5330ecd4b119aa47dd72934186115dcf004c696"
 metafile = true

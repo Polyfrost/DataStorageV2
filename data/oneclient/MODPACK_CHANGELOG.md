@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added No Double Sneak to the QoL bundle on 1.21.1, 1.21.10, 1.21.11, 26.1.2, 26.2 and 26.3.
+
 ## [2.0.638] - 2026-12-09
 
 ### Added

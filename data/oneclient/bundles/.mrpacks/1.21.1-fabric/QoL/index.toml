@@ -215,6 +215,11 @@ hash = "b762ca9d8738437a22ca09ec7cb6ecef94c2c6637ba457d721dbca4f3d5c82f0"
 metafile = true
 
 [[files]]
+file = "mods/no-double-sneak.pw.toml"
+hash = "56e974c217718af1a08a7cb59d50db41faadb515f3639fd9bce327fe66d120e8"
+metafile = true
+
+[[files]]
 file = "mods/nuit-interop.pw.toml"
 hash = "14cfe931dcfba11c9f45d9cccaeb57712a58a8e0c207eeb93f9ed0c7a02896c0"
 metafile = true
