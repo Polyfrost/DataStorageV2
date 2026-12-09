@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.642] - 2026-12-09
+
 ### Changed
 
 - Updated Screencapper from 2.4.0 to 2.4.1 on 26.4. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/Ut8kD1JA))
@@ -1847,7 +1849,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/b12816382a0821438373893eb04f0446ce32a025...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2...HEAD
+[2.0.642]: https://github.com/Polyfrost/DataStorageV2/compare/b12816382a0821438373893eb04f0446ce32a025...0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2
 [2.0.641]: https://github.com/Polyfrost/DataStorageV2/compare/e0e2293b121e372e630fa113df3533b31029f94e...b12816382a0821438373893eb04f0446ce32a025
 [2.0.639]: https://github.com/Polyfrost/DataStorageV2/compare/ebfa0ac7feb72b1dd2e343af79e874dbaba11500...e0e2293b121e372e630fa113df3533b31029f94e
 [2.0.638]: https://github.com/Polyfrost/DataStorageV2/compare/ccc3afef848ac43902de0b342e3058508f861a8c...ebfa0ac7feb72b1dd2e343af79e874dbaba11500
