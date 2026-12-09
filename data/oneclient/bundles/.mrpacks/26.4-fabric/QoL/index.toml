@@ -5,6 +5,11 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/autotext.pw.toml"
+hash = "384d080a6699f67aa01c0ca60fa97d40fd41169b085a00cf06b3d0af33e37fb4"
+metafile = true
+
+[[files]]
 file = "mods/chatblock.pw.toml"
 hash = "083babe142225909059e5e99973011500768cf350022a237aa16fb83923b8828"
 metafile = true
