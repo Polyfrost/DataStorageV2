@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.639] - 2026-12-09
+
+### Added
+
+- Added Cloth Config, Debugify, Gamma Utils, Render Tweaks, Status Effect Bars and Zoomify to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated Packed Packs from 2.5.0 to 2.5.1. ([Changelog](https://modrinth.com/project/8Pq6Exn2/version/ZZ3BTQw6))
+
 ## [2.0.638] - 2026-12-09
 
 ### Added
@@ -1826,7 +1836,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/ebfa0ac7feb72b1dd2e343af79e874dbaba11500...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/e0e2293b121e372e630fa113df3533b31029f94e...HEAD
+[2.0.639]: https://github.com/Polyfrost/DataStorageV2/compare/ebfa0ac7feb72b1dd2e343af79e874dbaba11500...e0e2293b121e372e630fa113df3533b31029f94e
 [2.0.638]: https://github.com/Polyfrost/DataStorageV2/compare/ccc3afef848ac43902de0b342e3058508f861a8c...ebfa0ac7feb72b1dd2e343af79e874dbaba11500
 [2.0.618]: https://github.com/Polyfrost/DataStorageV2/compare/7a50fc665da2d1d2acaccef7ab3b9bb09d7a7371...ccc3afef848ac43902de0b342e3058508f861a8c
 [2.0.557]: https://github.com/Polyfrost/DataStorageV2/compare/5db7fb6e8373fcdd50a7d1bbc64f7dc8ff168f4e...7a50fc665da2d1d2acaccef7ab3b9bb09d7a7371

@@ -5,6 +5,11 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "4d9380386bfe39a59208601af6519d2f64548a23ef69297d132f78e1b9278ffb"
+metafile = true
+
+[[files]]
 file = "mods/evergreenhud.pw.toml"
 hash = "6412583301b2e661a0525740ba98035968701c0556efa6acaccb38d127b18553"
 metafile = true
