@@ -45,6 +45,11 @@ hash = "8d22074b36a3d79db064f8ae9dd839a10b23754ec271def1aff7201febb463cd"
 metafile = true
 
 [[files]]
+file = "mods/gla.pw.toml"
+hash = "1cd9daf81b17e1b22ff2732e0b036a3646d2bd809605b870e1d36c0062b5fe70"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "db2f8767689a722ca5964df4497114452edbb2894ccef061a3c432cdc1862763"
 metafile = true
