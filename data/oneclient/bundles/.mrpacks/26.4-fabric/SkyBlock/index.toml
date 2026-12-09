@@ -25,6 +25,11 @@ hash = "7091ca615642867d0785b2eab8f50eb907ce3596c70ffa18c3003ad1b16021c4"
 metafile = true
 
 [[files]]
+file = "mods/polyplus.pw.toml"
+hash = "7d314b5553a32bb650613fb819066d1630c5a2bfe3d2724862a63a9d737497f4"
+metafile = true
+
+[[files]]
 file = "mods/yacl.pw.toml"
 hash = "f2bc62e3f461e949831c7b0ffa15deaf20db7c13964f1f48e552612bb7dcc130"
 metafile = true

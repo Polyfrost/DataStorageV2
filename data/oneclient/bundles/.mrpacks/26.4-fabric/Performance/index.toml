@@ -10,6 +10,11 @@ hash = "cc89ca42854b1d0f90c088e38ff18e2af580e0a65d1fa3fb2c3832874d9bc9b5"
 metafile = true
 
 [[files]]
+file = "mods/cull-fewer-leaves.pw.toml"
+hash = "c12754a9b95214f622aea27c53160e963cdf1e9868bd45844f8d7d6192eccd2d"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "4d93c5fbb75ce39b0c6aadddcf6d6add910468cf7a81e4235d33a7db805bd337"
 metafile = true
@@ -65,8 +70,23 @@ hash = "7091ca615642867d0785b2eab8f50eb907ce3596c70ffa18c3003ad1b16021c4"
 metafile = true
 
 [[files]]
+file = "mods/polydium.pw.toml"
+hash = "6f01410e0b0e0bc48d48c7e09e0dcbc490d7ea7bedaadbf0c0c18d60b5a30103"
+metafile = true
+
+[[files]]
+file = "mods/polyplus.pw.toml"
+hash = "7d314b5553a32bb650613fb819066d1630c5a2bfe3d2724862a63a9d737497f4"
+metafile = true
+
+[[files]]
 file = "mods/quick-pack.pw.toml"
 hash = "37cce5a1314b38ffcfe204b9fb7253f3df059d2baedb789d4555697b5ab03239"
+metafile = true
+
+[[files]]
+file = "mods/sciophobia.pw.toml"
+hash = "8e33695f71c0e34c3aa0fc142faf63cf6c8bd63c69a00bf7b603bafd6b8462c5"
 metafile = true
 
 [[files]]
@@ -76,7 +96,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "18f6b440e9700b2c0a73dd86e37715f912ee7474c581f253bf9ed9116bba2df3"
+hash = "496bd7ff17a41e53883dbe7648812b4e2e99ac8ca8e8c3f323a9eab86b5c7d81"
 metafile = true
 
 [[files]]

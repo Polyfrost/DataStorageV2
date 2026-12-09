@@ -5,6 +5,11 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/evergreenhud.pw.toml"
+hash = "6412583301b2e661a0525740ba98035968701c0556efa6acaccb38d127b18553"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "9b243f407a9736520bc0394fee3b4e8d9210b9cf43ee7f899ef0d1aa6f7a3fe0"
 metafile = true
@@ -22,6 +27,16 @@ metafile = true
 [[files]]
 file = "mods/polycompose.pw.toml"
 hash = "7091ca615642867d0785b2eab8f50eb907ce3596c70ffa18c3003ad1b16021c4"
+metafile = true
+
+[[files]]
+file = "mods/polyplus.pw.toml"
+hash = "7d314b5553a32bb650613fb819066d1630c5a2bfe3d2724862a63a9d737497f4"
+metafile = true
+
+[[files]]
+file = "mods/vanillahud.pw.toml"
+hash = "38430b143fccfa49fb8fbd84c6c30f37c7c9bcf0b4b12c5dcc42ddd342d4a712"
 metafile = true
 
 [[files]]

@@ -1,0 +1,17 @@
+id = "8pJYUDNi"
+enabled = true
+hidden = false
+name = "Chatting"
+filename = "chatting-3.2.9+26.4.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/8pJYUDNi/versions/ttMsS2Iz/chatting-3.2.9%2B26.4.jar"
+hash-format = "sha512"
+hash = "2e7f71339f949be553565ea0f8a7d16307e289c532b68c141ebc5078783b4e0e787c2924412726fba5d9a1974ea497e3fcc8a2f3ede2997ac7b457b2e841fa67"
+
+[update]
+[update.modrinth]
+mod-id = "8pJYUDNi"
+version = "ttMsS2Iz"
