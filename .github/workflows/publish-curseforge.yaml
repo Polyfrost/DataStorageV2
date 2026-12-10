@@ -114,6 +114,25 @@ jobs:
       - name: Install portablemc
         run: pipx install portablemc==4.4.1
 
+      - name: Restore Ubuntu apt sources
+        run: |
+          if ! grep -qs '^URIs:' /etc/apt/sources.list.d/ubuntu.sources; then
+            . /etc/os-release
+            sudo tee /etc/apt/sources.list.d/ubuntu.sources > /dev/null <<EOF
+          Types: deb
+          URIs: http://archive.ubuntu.com/ubuntu
+          Suites: $VERSION_CODENAME $VERSION_CODENAME-updates $VERSION_CODENAME-backports
+          Components: main restricted universe multiverse
+          Signed-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg
+
+          Types: deb
+          URIs: http://security.ubuntu.com/ubuntu
+          Suites: $VERSION_CODENAME-security
+          Components: main restricted universe multiverse
+          Signed-By: /usr/share/keyrings/ubuntu-archive-keyring.gpg
+          EOF
+          fi
+
       - name: Install headless OpenGL
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xvfb libgl1-mesa-dri mesa-vulkan-drivers
 
