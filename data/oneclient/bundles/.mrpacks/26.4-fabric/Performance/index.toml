@@ -15,6 +15,11 @@ hash = "4d9380386bfe39a59208601af6519d2f64548a23ef69297d132f78e1b9278ffb"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "19d3a9395fbbb609df7cde1c745655ac6156d2475cd91c99519bdd2560716292"
+metafile = true
+
+[[files]]
 file = "mods/cull-fewer-leaves.pw.toml"
 hash = "c12754a9b95214f622aea27c53160e963cdf1e9868bd45844f8d7d6192eccd2d"
 metafile = true
@@ -67,6 +72,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "8fa06426c7943f83bd52c8fb411bc6c7458c096f86b7d52e3f9686a7b276008d"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "d7307fb77dd98ad7f1541ebd799975661355b13842e8c1fe6203d7c545ee13a9"
 metafile = true
 
 [[files]]
@@ -137,6 +147,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "ed2690048e179c39385790a35dcd3ccf3eb4e3519e88424202da75c098536ce3"
+metafile = true
+
+[[files]]
+file = "mods/vmp-fabric.pw.toml"
+hash = "78674dc49c8fb4c06837a964a3634431ed2d513164ff4042395f0a1e33a483af"
 metafile = true
 
 [[files]]

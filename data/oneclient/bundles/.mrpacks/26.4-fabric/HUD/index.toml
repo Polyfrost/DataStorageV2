@@ -10,6 +10,16 @@ hash = "4d9380386bfe39a59208601af6519d2f64548a23ef69297d132f78e1b9278ffb"
 metafile = true
 
 [[files]]
+file = "mods/detail-armor-bar-reconstructed.pw.toml"
+hash = "6a6e1a9708d565276328568de77f170a70ab8b445850c4097e473c872c7acfdc"
+metafile = true
+
+[[files]]
+file = "mods/eclipseui.pw.toml"
+hash = "01f0413aa8cb82e6c24cbbec4f37b499723d99a97933e39ca0ac762c5aee751f"
+metafile = true
+
+[[files]]
 file = "mods/evergreenhud.pw.toml"
 hash = "6412583301b2e661a0525740ba98035968701c0556efa6acaccb38d127b18553"
 metafile = true

@@ -1,0 +1,16 @@
+id = "uvlgIwBD"
+enabled = true
+hidden = false
+name = "Smooth Skies"
+filename = "smoothskies-2.12.3+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/uvlgIwBD/versions/si7xeipf/smoothskies-2.12.3%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "92be4b5d882c72e1ed82fb579f5620100a4c6f4d8a9dd7069fecc9d3d7684343128b94fcd24eebbfe01b224f8061932ff8194213dbe9597a9f4e0b69b067a93e"
+
+[update]
+[update.modrinth]
+mod-id = "uvlgIwBD"
+version = "si7xeipf"

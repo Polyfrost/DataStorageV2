@@ -10,6 +10,11 @@ hash = "9b19c64b6dc91a323d288c140e486f6a7f2d6bd38141066ff121aec71cd7f4de"
 metafile = true
 
 [[files]]
+file = "mods/animaticarefabricated.pw.toml"
+hash = "f1b647b743199abbfaa3a2cfe4f9e47f832fc31a08f5f289b9edb341d138ed96"
+metafile = true
+
+[[files]]
 file = "mods/autotext.pw.toml"
 hash = "d05992f1f92885d221495b53c0bf410b424e61590877bbd7bb0ba02388aa9c0f"
 metafile = true
@@ -220,8 +225,18 @@ hash = "f8e30201bf70ce484b9d17514ad18f9cf5501645f107e93b10fd46df9af8846f"
 metafile = true
 
 [[files]]
+file = "mods/smooth-skies.pw.toml"
+hash = "6e1c21a510840e4ffc832dd25b234244d18142287f16567f01ea652864f5b14b"
+metafile = true
+
+[[files]]
 file = "mods/status-effect-bars.pw.toml"
 hash = "4eba82985056d248f7eb7c80f803376ea91066223d0c0a5f4d3f1462de063891"
+metafile = true
+
+[[files]]
+file = "mods/unilib.pw.toml"
+hash = "b30f52a05a8583337f5f1e8351010927b4ae683f6689503276490acadc1b5114"
 metafile = true
 
 [[files]]

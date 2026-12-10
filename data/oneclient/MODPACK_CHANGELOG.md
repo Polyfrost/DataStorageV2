@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Animatica Refabricated, Collective, Detail Armor Bar Reconstructed, EclipseUI, ModernFix-mVUS, Smooth Skies, UniLib and Very Many Players to the 26.4 bundles now that they have 26.4 builds.
+
 ## [2.0.646] - 2026-12-10
 
 ### Added
