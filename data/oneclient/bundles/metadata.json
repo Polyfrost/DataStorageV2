@@ -20,26 +20,6 @@
                 }
             ]
         },
-        "1.21.10": {
-            "fabric": [
-                {
-                    "path": "/oneclient/bundles/stable/hud-1.21.10-fabric.mrpack",
-                    "sha1": "${sha1(this.path)}"
-                },
-                {
-                    "path": "/oneclient/bundles/stable/performance-1.21.10-fabric.mrpack",
-                    "sha1": "${sha1(this.path)}"
-                },
-                {
-                    "path": "/oneclient/bundles/stable/qol-1.21.10-fabric.mrpack",
-                    "sha1": "${sha1(this.path)}"
-                },
-                {
-                    "path": "/oneclient/bundles/stable/utility-1.21.10-fabric.mrpack",
-                    "sha1": "${sha1(this.path)}"
-                }
-            ]
-        },
         "1.21.11": {
             "fabric": [
                 {
