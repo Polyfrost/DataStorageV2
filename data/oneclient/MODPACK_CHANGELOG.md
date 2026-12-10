@@ -6,9 +6,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.646] - 2026-12-10
+
 ### Added
 
 - Added 3D Skin Layers, Confirm Disconnect, Controlling, Ixeris, Overlay Tweaks, Searchables and Text Placeholder API to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated Controlify (Controller support) from 3.5.3 to 4.0.0. ([Changelog](https://modrinth.com/project/DOUdJVEm/version/aldvcC5X))
+- Updated Zoomify (Zoom) from 2.17.0 to 2.17.2. ([Changelog](https://modrinth.com/project/w7ThoJFB/version/TmQ26dl5))
+- Updated AutoText from 0.1.1 to 0.1.2.
+- Updated Custom Scoreboard from 1.14.0 to 1.14.1. ([Changelog](https://modrinth.com/project/fpb5uaJt/version/M4deti2w))
+- Updated Fabric API from 0.169.2 to 0.169.3. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/QTMtwM7B))
+- Updated GLA from 1.1.3 to 1.2.0. ([Changelog](https://modrinth.com/project/I8Eiesvj/version/3y0lo8dU))
+- Updated Hotwire from 0.9.7.5-beta to 0.9.7.6-beta.2. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/PfbH8Nug))
+- Updated Ixeris from 4.6.11 to 4.7.0. ([Changelog](https://modrinth.com/project/p8RJPJIC/version/ZCwnMaxu))
+- Updated Render Tweaks from 2.4.0 to 2.4.1. ([Changelog](https://modrinth.com/project/1je3wJFn/version/oZMHFXte))
+- Updated Screencapper from 2.3.0 to 2.4.1. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/BxCYNzA7))
 
 ## [2.0.642] - 2026-12-09
 
@@ -1853,7 +1868,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/7a93c04078098e2993e6c32990c9c540ef64dd5f...HEAD
+[2.0.646]: https://github.com/Polyfrost/DataStorageV2/compare/0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2...7a93c04078098e2993e6c32990c9c540ef64dd5f
 [2.0.642]: https://github.com/Polyfrost/DataStorageV2/compare/b12816382a0821438373893eb04f0446ce32a025...0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2
 [2.0.641]: https://github.com/Polyfrost/DataStorageV2/compare/e0e2293b121e372e630fa113df3533b31029f94e...b12816382a0821438373893eb04f0446ce32a025
 [2.0.639]: https://github.com/Polyfrost/DataStorageV2/compare/ebfa0ac7feb72b1dd2e343af79e874dbaba11500...e0e2293b121e372e630fa113df3533b31029f94e
