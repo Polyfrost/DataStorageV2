@@ -6,9 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.648] - 2026-12-10
+
 ### Added
 
 - Added Animatica Refabricated, Collective, Detail Armor Bar Reconstructed, EclipseUI, ModernFix-mVUS, Smooth Skies, UniLib and Very Many Players to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated 3D Skin Layers from 1.11.4 to 1.12.0. ([Changelog](https://modrinth.com/project/zV5r3pPn/version/Dt9uLOmM))
+- Updated Collective from 8.89 to 8.91. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/Nbv2npNd))
+- Updated Confirm Disconnect from 1.1.9 to 1.1.10. ([Changelog](https://modrinth.com/project/qyu2y7wG/version/Y7dH9YN1))
+- Updated Iris Shaders from 1.12.3 to 1.12.4. ([Changelog](https://modrinth.com/project/YL57xq9U/version/ZPKMScvh))
+- Updated Legacy Skyblock from 2.10.1 to 2.10.2. ([Changelog](https://modrinth.com/project/61aTg1r5/version/qSr8V8sr))
+- Updated Overlay Tweaks from 2.0.4-hotfix.1 to 2.0.5 on 1.21.11. ([Changelog](https://modrinth.com/project/wql2D9Gj/version/uDX97HsE))
+- Updated Overlay Tweaks from 2.0.4 to 2.0.5 on 26.3. ([Changelog](https://modrinth.com/project/wql2D9Gj/version/iz6DbwD2))
+- Updated Sarcio from 1.2.0 to 1.2.1. ([Changelog](https://modrinth.com/project/VIiRf1ei/version/hYWAFIpP))
 
 ## [2.0.646] - 2026-12-10
 
@@ -1872,7 +1885,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/7a93c04078098e2993e6c32990c9c540ef64dd5f...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/c34580873ead7dcd2b59ba87a004ec91debc23fd...HEAD
+[2.0.648]: https://github.com/Polyfrost/DataStorageV2/compare/7a93c04078098e2993e6c32990c9c540ef64dd5f...c34580873ead7dcd2b59ba87a004ec91debc23fd
 [2.0.646]: https://github.com/Polyfrost/DataStorageV2/compare/0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2...7a93c04078098e2993e6c32990c9c540ef64dd5f
 [2.0.642]: https://github.com/Polyfrost/DataStorageV2/compare/b12816382a0821438373893eb04f0446ce32a025...0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2
 [2.0.641]: https://github.com/Polyfrost/DataStorageV2/compare/e0e2293b121e372e630fa113df3533b31029f94e...b12816382a0821438373893eb04f0446ce32a025
