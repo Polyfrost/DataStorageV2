@@ -2,16 +2,16 @@ id = "VIiRf1ei"
 enabled = true
 hidden = false
 name = "Sarcio"
-type = "normal"
-filename = "Sarcio-1.2.0.jar"
+filename = "Sarcio-1.2.1.jar"
 side = "both"
+type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/VIiRf1ei/versions/9ORhjcez/Sarcio-1.2.0.jar"
+url = "https://cdn.modrinth.com/data/VIiRf1ei/versions/hYWAFIpP/Sarcio-1.2.1.jar"
 hash-format = "sha512"
-hash = "713d3a16f8b2aed487d0e109f298a635d633beac1582fc242aec4d65b6d07a13d953dbbd56b130acff9f5319ce1bf54d69359e901f12e32ac8cb18af5dbf34a4"
+hash = "27fc39ca7d2187310298d6cfe93d6bb54821475c612a1102ed05c2380c79af6b7d0ae069add0b4f5543823b784371f1deb6abe5e510264e7e11438142ee77054"
 
 [update]
 [update.modrinth]
 mod-id = "VIiRf1ei"
-version = "9ORhjcez"
+version = "hYWAFIpP"
