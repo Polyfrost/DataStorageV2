@@ -1,0 +1,16 @@
+id = "xv94TkTM"
+enabled = true
+hidden = false
+name = "Controlling"
+filename = "Controlling-fabric-26.4-26.4.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xv94TkTM/versions/lHSh7lKA/Controlling-fabric-26.4-26.4.3.jar"
+hash-format = "sha512"
+hash = "31a82f1b5879b6ff1e2bb7efafb575c8d6436b489caf2b8735a975fcc58f81787c0255b6f4f20471f65cf26d1de51abf92fbbd7bb685c864e6c37ee65a1b75cc"
+
+[update]
+[update.modrinth]
+mod-id = "xv94TkTM"
+version = "lHSh7lKA"

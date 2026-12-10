@@ -1,0 +1,16 @@
+id = "wql2D9Gj"
+enabled = true
+hidden = false
+name = "Overlay Tweaks"
+filename = "overlaytweaks-2.0.5+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wql2D9Gj/versions/qGScMXcp/overlaytweaks-2.0.5%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "3fe01a3416a2b8f61d1eb3efd6b630a2b216f8c7f9b39ba12ef498521c0909654d92395c6ace9089570ba8d1cc07ea1105bbe5a598a92ce427b5504ff8664afd"
+
+[update]
+[update.modrinth]
+mod-id = "wql2D9Gj"
+version = "qGScMXcp"

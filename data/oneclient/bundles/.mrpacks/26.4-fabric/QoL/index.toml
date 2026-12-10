@@ -5,6 +5,11 @@ file = "config/fabric_loader_dependencies.json"
 hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "9b19c64b6dc91a323d288c140e486f6a7f2d6bd38141066ff121aec71cd7f4de"
+metafile = true
+
+[[files]]
 file = "mods/autotext.pw.toml"
 hash = "d05992f1f92885d221495b53c0bf410b424e61590877bbd7bb0ba02388aa9c0f"
 metafile = true
@@ -35,8 +40,18 @@ hash = "c3ea1d93b752448a99f44decf6fc49825fcca10aec5337d05fdca70790612dad"
 metafile = true
 
 [[files]]
+file = "mods/confirm-disconnect.pw.toml"
+hash = "9f696b694674e4ff610fb355d494af8f07ee6985dc96366bac07cfae36ce779e"
+metafile = true
+
+[[files]]
 file = "mods/confirmresetkeys.pw.toml"
 hash = "24020d886406a5756880de507ab734570d60deb978b8c5cb9327c047908909b5"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "7191e3591b67c0a04d1b99bc530b99fe81fb2ae7b4838b53dc2ef31b23c64733"
 metafile = true
 
 [[files]]
@@ -120,8 +135,18 @@ hash = "02af1cb070f0d81b8b35274fa6f98e475193661421a0ba712f4643ccc88b1850"
 metafile = true
 
 [[files]]
+file = "mods/overlaytweaks.pw.toml"
+hash = "3e6692bb64c9f3858933e88d6a1bdee5de833c6a52321ad42abe3f88abf36b73"
+metafile = true
+
+[[files]]
 file = "mods/packed-packs.pw.toml"
 hash = "db8cd25876a5a7852f03cfb4c87bb4aa5a92e31be4df69adea8b17695f64ed22"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "03b72aa274030fb234d7ba5992c0f7126c17f6475b71a0195611c96b911f3282"
 metafile = true
 
 [[files]]
@@ -172,6 +197,11 @@ metafile = true
 [[files]]
 file = "mods/scrolltweaks.pw.toml"
 hash = "20f02d17dd3ad2da1450bb746c1b1eea7dc6f33c4e257c05d396dc538ed84e1e"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "7674ebbf0c9d40144dcc163b379527e0fd001ee18203879112ba1578b48b356c"
 metafile = true
 
 [[files]]

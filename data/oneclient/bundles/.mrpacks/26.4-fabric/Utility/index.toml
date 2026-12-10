@@ -100,6 +100,11 @@ hash = "472aae4ed54c3b12cc2f87e9a11ca58cd56f798c2f7fbd3697137d0dbcc79da6"
 metafile = true
 
 [[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "03b72aa274030fb234d7ba5992c0f7126c17f6475b71a0195611c96b911f3282"
+metafile = true
+
+[[files]]
 file = "mods/polycompose.pw.toml"
 hash = "7091ca615642867d0785b2eab8f50eb907ce3596c70ffa18c3003ad1b16021c4"
 metafile = true

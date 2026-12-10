@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added 3D Skin Layers, Confirm Disconnect, Controlling, Ixeris, Overlay Tweaks, Searchables and Text Placeholder API to the 26.4 bundles now that they have 26.4 builds.
+
 ## [2.0.642] - 2026-12-09
 
 ### Changed

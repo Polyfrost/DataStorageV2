@@ -1,0 +1,16 @@
+id = "fuuu3xnx"
+enabled = true
+hidden = true
+name = "Searchables"
+filename = "Searchables-fabric-26.4-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fuuu3xnx/versions/94oAHeMG/Searchables-fabric-26.4-1.0.1.jar"
+hash-format = "sha512"
+hash = "76da654a14e2c81489cd8e2b781bbc0889191d28031c66bed92b50f2c74b56621afceba8250fb1b3cc8867dbc56e37c77aad9d94661856abbb2dd0572704ef88"
+
+[update]
+[update.modrinth]
+mod-id = "fuuu3xnx"
+version = "94oAHeMG"

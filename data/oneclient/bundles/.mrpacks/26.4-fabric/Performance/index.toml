@@ -60,6 +60,11 @@ hash = "2ab83cfa973bc1ce075d57563170bd379ba4c8dc54b6e512d7e5a4d960f0d3a9"
 metafile = true
 
 [[files]]
+file = "mods/ixeris.pw.toml"
+hash = "ad91fc819741fd0c9a2ada0a18d9f738b84c0b8832521efd7be335b32460ad0c"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "8fa06426c7943f83bd52c8fb411bc6c7458c096f86b7d52e3f9686a7b276008d"
 metafile = true
@@ -82,6 +87,11 @@ metafile = true
 [[files]]
 file = "mods/particle-core.pw.toml"
 hash = "c323bbb1f325132616ce2259eea89f2550e53ffe393c22656a0e77be904958f0"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "03b72aa274030fb234d7ba5992c0f7126c17f6475b71a0195611c96b911f3282"
 metafile = true
 
 [[files]]
