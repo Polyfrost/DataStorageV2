@@ -3,6 +3,7 @@ const path = require("path");
 const crypto = require("crypto");
 const { setTimeout: sleep } = require("timers/promises");
 const { unzipSync, zipSync } = require("fflate");
+const { buildCommitOf, releaseNotes } = require("./lib/release-notes.js");
 
 const API = "https://api.modrinth.com/v2";
 const USER_AGENT =
@@ -42,6 +43,7 @@ const PROJECTS = [
     prefix: "oneclient-skyblock-",
     projectId: process.env.MODRINTH_SKYBLOCK_PROJECT_ID,
     displayName: "OneClient (SkyBlock)",
+    includesSkyblock: true,
   },
   {
     prefix: "oneclient-",
@@ -102,15 +104,42 @@ async function projectState(projectId) {
   const res = await api(`/project/${projectId}/version`);
   const versions = await res.json();
   const contentHashes = new Set();
+  const builds = new Map();
   let maxPatch = -1;
-  for (const version of versions) {
+  const newestFirst = [...versions].sort(
+    (a, b) => Date.parse(b.date_published) - Date.parse(a.date_published)
+  );
+  for (const version of newestFirst) {
     for (const match of (version.changelog || "").matchAll(CONTENT_MARKER_RE)) {
       contentHashes.add(match[1]);
     }
     const match = version.version_number?.match(PATCH_RE);
     if (match) maxPatch = Math.max(maxPatch, Number(match[1]));
+    const commit = buildCommitOf(version.changelog);
+    for (const mc of version.game_versions || []) {
+      if (!builds.has(mc)) builds.set(mc, commit);
+    }
   }
-  return { contentHashes, nextPatch: maxPatch + 1 };
+  return { contentHashes, builds, nextPatch: maxPatch + 1 };
+}
+
+async function changelogFor({ project, mc, previousBuild, contentSha1 }) {
+  let notes = "";
+  try {
+    notes = await releaseNotes({
+      base: previousBuild,
+      head: COMMIT || "HEAD",
+      mc,
+      includeSkyblock: project.includesSkyblock === true,
+    });
+  } catch (error) {
+    console.warn(`::warning::Could not build release notes for ${project.displayName} ${mc} (${error.message}); publishing without them.`);
+  }
+  const footer = COMMIT
+    ? `Build \`${COMMIT.slice(0, 12)}\` · ${CONTENT_MARKER(contentSha1)}`
+    : CONTENT_MARKER(contentSha1);
+  const body = notes || `Automated build for Minecraft ${mc}.`;
+  return `${body}\n\n${footer}`;
 }
 
 async function createVersion({
@@ -119,14 +148,12 @@ async function createVersion({
   mc,
   file,
   versionNumber,
-  contentSha1,
+  changelog,
 }) {
   const metadata = {
     name: `${displayName} ${versionNumber} (${mc})`,
     version_number: versionNumber,
-    changelog: `Automated build for Minecraft ${mc}.${
-      COMMIT ? ` (${COMMIT.slice(0, 7)})` : ""
-    }\n\n${CONTENT_MARKER(contentSha1)}`,
+    changelog,
     dependencies: [],
     game_versions: [mc],
     version_type: "release",
@@ -202,7 +229,7 @@ async function main() {
 
   for (const [project, entries] of byProject) {
     console.log(`Project ${project.displayName} (${project.projectId}):`);
-    const { contentHashes, nextPatch } = await projectState(project.projectId);
+    const { contentHashes, builds, nextPatch } = await projectState(project.projectId);
     const versionNumber = `${VERSION_PREFIX}${nextPatch}`;
 
     for (const { filename, mc } of entries) {
@@ -218,7 +245,12 @@ async function main() {
         mc,
         file: { buffer: withVersionId(buffer, versionNumber), name: filename },
         versionNumber,
-        contentSha1,
+        changelog: await changelogFor({
+          project,
+          mc,
+          previousBuild: builds.get(mc),
+          contentSha1,
+        }),
       });
       if (project.releasesChangelog) releasedVersion = versionNumber;
     }
