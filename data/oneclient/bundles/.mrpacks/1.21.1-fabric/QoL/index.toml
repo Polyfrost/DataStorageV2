@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "673653b6dbba21b4ec1479947fd2b9957fdd984771bbb388a58073726c0f161b"
+hash = "b3d5705d03f38765678bca5ccfec95868a33564d34ae3fe9866cb2e5f6f8710d"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -71,7 +71,7 @@ metafile = true
 
 [[files]]
 file = "mods/crosshair.pw.toml"
-hash = "35d00ed4b4518484fa494a4f0fc98784108697bbba019653dae0e1e81a07df3b"
+hash = "75e06b11f91ece58b6428f6636278ec5906950e51bf07ab690491e2989d73b01"
 metafile = true
 
 [[files]]
