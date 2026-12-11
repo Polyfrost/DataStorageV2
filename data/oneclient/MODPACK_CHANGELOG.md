@@ -6,9 +6,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.656] - 2026-12-11
+
 ### Added
 
 - Added Favorita to the QoL bundle on every Minecraft version. It lets you lock inventory slots so you can't drop or move the items in them by accident.
+
+### Changed
+
+- Updated Controlify (Controller support) from 4.0.0 to 4.1.0. ([Changelog](https://modrinth.com/project/DOUdJVEm/version/1u3hz6Zk))
+- Updated Argentum from 1.1.2 to 1.2.0. ([Changelog](https://modrinth.com/project/QRMV06RW/version/qsl3OHJv))
+- Updated Argentum Extras from 1.1.2 to 1.2.0. ([Changelog](https://modrinth.com/project/Tc8Lbsu7/version/DKEqXEmr))
+- Updated Cera from 1.1.2 to 1.2.0. ([Changelog](https://modrinth.com/project/z4ctq7MO/version/rxbChkF8))
+- Updated Collective from 8.92 to 8.93. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/FZqxBTST))
+- Updated Jade 🔍 from 26.1.9 to 26.1.11. ([Changelog](https://modrinth.com/project/nvQzSEkH/version/Yo9xOce3))
+- Updated Mount Opacity from 1.2.8 to 1.2.9. ([Changelog](https://modrinth.com/project/ranjG9Zq/version/NWwLucpK))
+- Updated PolyCrosshair from 2.0.12 to 2.0.14 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/obfJASPU/version/ghsoOGWq))
+- Updated PolyCrosshair from 2.0.13 to 2.0.14 on 26.4. ([Changelog](https://modrinth.com/project/obfJASPU/version/QIYeAUh7))
+- Updated Polydium from 1.4.39 to 1.4.42 on 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/hbSfT032/version/gqCwIaF2))
+- Updated Polydium from 1.4.40 to 1.4.42 on 26.4. ([Changelog](https://modrinth.com/project/hbSfT032/version/LYxIuqyN))
+- Updated Slipstream from 0.1.0 to 0.2.0. ([Changelog](https://modrinth.com/project/XDGYMuZ6/version/lO79NMOH))
 
 ## [2.0.652] - 2026-12-11
 
@@ -1905,7 +1922,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/d114f357ad4cd114e4366ea94155204c816e37a1...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/805a1affe938ba4fe3248f89a8ce0e5d08c28242...HEAD
+[2.0.656]: https://github.com/Polyfrost/DataStorageV2/compare/d114f357ad4cd114e4366ea94155204c816e37a1...805a1affe938ba4fe3248f89a8ce0e5d08c28242
 [2.0.652]: https://github.com/Polyfrost/DataStorageV2/compare/c34580873ead7dcd2b59ba87a004ec91debc23fd...d114f357ad4cd114e4366ea94155204c816e37a1
 [2.0.648]: https://github.com/Polyfrost/DataStorageV2/compare/7a93c04078098e2993e6c32990c9c540ef64dd5f...c34580873ead7dcd2b59ba87a004ec91debc23fd
 [2.0.646]: https://github.com/Polyfrost/DataStorageV2/compare/0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2...7a93c04078098e2993e6c32990c9c540ef64dd5f
