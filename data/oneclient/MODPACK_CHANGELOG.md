@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- Updated Controlify (Controller support) from 4.0.0 to 4.1.0, which now asks before starting Steam's Spacewar on launch. ([Changelog](https://modrinth.com/project/DOUdJVEm/version/akeyAzcM))
+- Updated Controlify (Controller support) from 4.0.0 to 4.1.0, which now asks before making Steam show you playing Spacewar when a controller connects while Steam is open but did not launch the game. ([Changelog](https://modrinth.com/project/DOUdJVEm/version/akeyAzcM))
 
 ## [2.0.648] - 2026-12-10
 
