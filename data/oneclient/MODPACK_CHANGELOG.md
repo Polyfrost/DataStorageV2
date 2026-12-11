@@ -6,9 +6,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.652] - 2026-12-11
+
 ### Added
 
 - Added MidnightLib, Mount Opacity, NBT Autocomplete, Resourceful Config, Structure Layout Optimizer and Tooltip Scroll to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated Mod Menu from 20.0.4 to 20.0.5 on 26.2. ([Changelog](https://modrinth.com/project/mOgUt4GM/version/tYTaNv6M))
+- Updated Mod Menu from 21.0.2 to 21.0.3 on 26.3. ([Changelog](https://modrinth.com/project/mOgUt4GM/version/l3vdx2pJ))
+- Updated Collective from 8.91 to 8.92. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/Cotdrdd2))
+- Updated Hotwire from 0.9.7.6-beta.2 to 0.9.7.6-beta.3. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/a9dFiejU))
+- Updated Iconographic from 1.0.0-beta.2 to 1.0.0-beta.7 on 26.2. ([Changelog](https://modrinth.com/project/jrPpQCNN/version/2ThPuuMa))
+- Updated Iconographic from 1.0.0-beta.6 to 1.0.0-beta.7 on 26.3. ([Changelog](https://modrinth.com/project/jrPpQCNN/version/QGHNqRYz))
+- Updated Tooltip Scroll from 1.5.3 to 1.6.0. ([Changelog](https://modrinth.com/project/wySVd6d8/version/M1CdP6uQ))
 
 ## [2.0.648] - 2026-12-10
 
@@ -1889,7 +1901,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/c34580873ead7dcd2b59ba87a004ec91debc23fd...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/d114f357ad4cd114e4366ea94155204c816e37a1...HEAD
+[2.0.652]: https://github.com/Polyfrost/DataStorageV2/compare/c34580873ead7dcd2b59ba87a004ec91debc23fd...d114f357ad4cd114e4366ea94155204c816e37a1
 [2.0.648]: https://github.com/Polyfrost/DataStorageV2/compare/7a93c04078098e2993e6c32990c9c540ef64dd5f...c34580873ead7dcd2b59ba87a004ec91debc23fd
 [2.0.646]: https://github.com/Polyfrost/DataStorageV2/compare/0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2...7a93c04078098e2993e6c32990c9c540ef64dd5f
 [2.0.642]: https://github.com/Polyfrost/DataStorageV2/compare/b12816382a0821438373893eb04f0446ce32a025...0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2
