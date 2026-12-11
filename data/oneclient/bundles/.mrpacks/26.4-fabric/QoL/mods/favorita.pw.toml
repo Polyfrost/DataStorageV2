@@ -2,15 +2,15 @@ id = "XLpX6IPW"
 enabled = true
 hidden = false
 name = "Favorita"
-filename = "favorita-1.2.0+26.4.jar"
+filename = "favorita-1.2.1+26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/XLpX6IPW/versions/9eTcvBrb/favorita-1.2.0%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/XLpX6IPW/versions/rQKRkNRj/favorita-1.2.1%2B26.4.jar"
 hash-format = "sha512"
-hash = "3e261fafd641497b17657213e4bc7504ab8c31c991d71aa0c838155f97e62cd1cc0840dbf0f32f35e4a2700e2585f176484a33f17ff51132b2373788a7d58d3a"
+hash = "9a12e509b030e5020ebbc7fdef4a4a6b3e5f3477dc00b638bead935a28fc3fa38acfd2ced83b7da145df1a7b12f0b30576af425c8e816cc98971947991d527b9"
 
 [update]
 [update.modrinth]
 mod-id = "XLpX6IPW"
-version = "9eTcvBrb"
+version = "rQKRkNRj"

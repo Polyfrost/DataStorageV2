@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added WalksyLib to the 26.4 bundles now that it has a 26.4 build.
+
 ## [2.0.656] - 2026-12-11
 
 ### Added

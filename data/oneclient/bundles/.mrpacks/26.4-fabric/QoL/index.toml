@@ -106,7 +106,7 @@ metafile = true
 
 [[files]]
 file = "mods/favorita.pw.toml"
-hash = "91feaf9c7786ab508d450000d2e555febb4770258cb1ee6472c857f6fcf12720"
+hash = "31f82723c0c5f93d87e1c55a597d0e8f33f45c8e71f1094ee82ad93649c6d566"
 metafile = true
 
 [[files]]
@@ -262,6 +262,11 @@ metafile = true
 [[files]]
 file = "mods/unilib.pw.toml"
 hash = "b88e32719211e723e4312b347996be983b3e863951fd49034ac748496709a3d4"
+metafile = true
+
+[[files]]
+file = "mods/walksylib.pw.toml"
+hash = "50455390e052d2e6f8d6e9a2df1d6a33863d7dc883f241a4157cdb5ef05b2cde"
 metafile = true
 
 [[files]]
