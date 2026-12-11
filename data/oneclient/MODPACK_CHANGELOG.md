@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.661] - 2026-12-11
+
 ### Changed
 
 - Replaced Gamma Utils and PolyFullBright with BetterGamma on every Minecraft version. Fullbright no longer changes your brightness setting, it also lights up shader packs, and your old fullbright settings carry over the first time you launch.
@@ -1939,7 +1941,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb...HEAD
+[2.0.661]: https://github.com/Polyfrost/DataStorageV2/compare/9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8...414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb
 [2.0.660]: https://github.com/Polyfrost/DataStorageV2/compare/805a1affe938ba4fe3248f89a8ce0e5d08c28242...9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8
 [2.0.656]: https://github.com/Polyfrost/DataStorageV2/compare/d114f357ad4cd114e4366ea94155204c816e37a1...805a1affe938ba4fe3248f89a8ce0e5d08c28242
 [2.0.652]: https://github.com/Polyfrost/DataStorageV2/compare/c34580873ead7dcd2b59ba87a004ec91debc23fd...d114f357ad4cd114e4366ea94155204c816e37a1
