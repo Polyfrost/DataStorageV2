@@ -35,6 +35,11 @@ hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
 metafile = true
 
 [[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "531eb0fe5bd3bdd70900194fb81a8977a9d737990fc6bbcc11069952aba7d65c"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "bbc6536528ceef7165632aecedb7430c8656574ba01401c09b5e5621f60b85be"
 metafile = true

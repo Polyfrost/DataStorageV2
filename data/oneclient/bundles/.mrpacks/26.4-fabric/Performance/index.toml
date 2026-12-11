@@ -125,6 +125,11 @@ hash = "37cce5a1314b38ffcfe204b9fb7253f3df059d2baedb789d4555697b5ab03239"
 metafile = true
 
 [[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "637eee5edddced2c48a4ad410679836488f7d053bfc8311af366e6e3176501ba"
+metafile = true
+
+[[files]]
 file = "mods/scalablelux.pw.toml"
 hash = "1dfbc06e42abba7a2e2b50d904eeef97d3844b3dd7f64da9a8efafe9a163d721"
 metafile = true
@@ -152,6 +157,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "ed2690048e179c39385790a35dcd3ccf3eb4e3519e88424202da75c098536ce3"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "a54d759223c66b7280fe1bad2cfa1db6f94a4cc0ed4df2f0c478fed68ed6b883"
 metafile = true
 
 [[files]]

@@ -1,0 +1,16 @@
+id = "ranjG9Zq"
+enabled = true
+hidden = false
+name = "Mount Opacity"
+filename = "mountopacity-1.2.9+26.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ranjG9Zq/versions/74CcpRI9/mountopacity-1.2.9%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "2581bb21310ce2829fd18c415f427b3c9e7608824ba271a8a1adce87ba74717f1e1b2a486b937a3a2079fa3ab5feb6c25dde0bf72098b6f1c6f14cc4d76d30a0"
+
+[update]
+[update.modrinth]
+mod-id = "ranjG9Zq"
+version = "74CcpRI9"

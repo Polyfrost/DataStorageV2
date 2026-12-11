@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added MidnightLib, Mount Opacity, NBT Autocomplete, Resourceful Config, Structure Layout Optimizer and Tooltip Scroll to the 26.4 bundles now that they have 26.4 builds.
+
 ## [2.0.648] - 2026-12-10
 
 ### Added

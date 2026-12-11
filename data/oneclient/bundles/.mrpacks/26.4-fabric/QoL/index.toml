@@ -120,8 +120,23 @@ hash = "cb676666072a399dd6b874322a2ced48c6ed2b94a88688c6c04119c06c2c8302"
 metafile = true
 
 [[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "531eb0fe5bd3bdd70900194fb81a8977a9d737990fc6bbcc11069952aba7d65c"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "bbc6536528ceef7165632aecedb7430c8656574ba01401c09b5e5621f60b85be"
+metafile = true
+
+[[files]]
+file = "mods/mountopacity.pw.toml"
+hash = "5cb8756fb848e2ea30bde99b011d1ead3da547515387ac15dd6d98550022d847"
+metafile = true
+
+[[files]]
+file = "mods/nbt-autocomplete.pw.toml"
+hash = "adc19141f89780423abb2f2e649b01dfe4622018c5bfd3342e3a462246cb0c1d"
 metafile = true
 
 [[files]]
@@ -232,6 +247,11 @@ metafile = true
 [[files]]
 file = "mods/status-effect-bars.pw.toml"
 hash = "4eba82985056d248f7eb7c80f803376ea91066223d0c0a5f4d3f1462de063891"
+metafile = true
+
+[[files]]
+file = "mods/tooltip-scroll.pw.toml"
+hash = "e5fae3d2c87c79da981a43b20ef5da28db0126510ee9a49c0fa7931a2e2d4063"
 metafile = true
 
 [[files]]
