@@ -80,6 +80,11 @@ hash = "54f7c8060d0a79b235623c558c8bc07c480ab8e2995cc866768e117705da8192"
 metafile = true
 
 [[files]]
+file = "mods/favorita.pw.toml"
+hash = "a55b97da907926c2c07628df55a3a2bb2c81b83f8c20b78794f48fa9ec573897"
+metafile = true
+
+[[files]]
 file = "mods/forgecompat.pw.toml"
 hash = "bcfdf2dc697f59525c9a8d9d72a4eaefca3182154d44d3ef52be619b2136eebf"
 metafile = true

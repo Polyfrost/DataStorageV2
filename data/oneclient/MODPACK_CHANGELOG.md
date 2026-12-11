@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Favorita to the QoL bundle on every Minecraft version. It lets you lock inventory slots so you can't drop or move the items in them by accident.
+
 ## [2.0.652] - 2026-12-11
 
 ### Added

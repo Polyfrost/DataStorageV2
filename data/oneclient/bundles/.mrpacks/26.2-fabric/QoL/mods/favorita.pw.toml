@@ -1,0 +1,16 @@
+id = "XLpX6IPW"
+enabled = true
+hidden = false
+name = "Favorita"
+filename = "favorita-1.2.0+26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XLpX6IPW/versions/Z0Ga5Ghg/favorita-1.2.0%2B26.2.jar"
+hash-format = "sha512"
+hash = "2d1b6cae2d2e50f30fba5cfbad6f8ecf0a51729e51c54940afa05af0ce05fd7e9fdfa8b5e792e441f2a062d5bb3abe9a86ab345c76f4df6b231b36b3640d7593"
+
+[update]
+[update.modrinth]
+mod-id = "XLpX6IPW"
+version = "Z0Ga5Ghg"

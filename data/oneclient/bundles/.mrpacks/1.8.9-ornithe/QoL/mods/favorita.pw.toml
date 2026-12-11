@@ -1,0 +1,16 @@
+id = "XLpX6IPW"
+enabled = true
+hidden = false
+name = "Favorita"
+filename = "favorita-1.2.0+1.8.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XLpX6IPW/versions/PSxNyrgT/favorita-1.2.0%2B1.8.9.jar"
+hash-format = "sha512"
+hash = "d157b2bf427c714acf945eed5b0192582f823b2084dc34105cdd9c5cd7534dad9813cbf2905b5c21280ec9710738c03309ccda1f20fac5c88019631bd41a517b"
+
+[update]
+[update.modrinth]
+mod-id = "XLpX6IPW"
+version = "PSxNyrgT"
