@@ -6,9 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.660] - 2026-12-11
+
 ### Added
 
 - Added WalksyLib to the 26.4 bundles now that it has a 26.4 build.
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.6.2 to 2.6.6 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/nWvpNNRG))
+- Updated Poly+ (PolyPlus) from 2.6.3 to 2.6.6 on 26.4. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/2KhWXmtw))
+- Updated Favorita from 1.2.0 to 1.2.1. ([Changelog](https://modrinth.com/project/XLpX6IPW/version/rQKRkNRj))
+- Updated WalksyLib from 2.0.8 to 2.0.10. ([Changelog](https://modrinth.com/project/7P86n6Vg/version/cwevvH8Y))
 
 ## [2.0.656] - 2026-12-11
 
@@ -1926,7 +1935,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/805a1affe938ba4fe3248f89a8ce0e5d08c28242...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8...HEAD
+[2.0.660]: https://github.com/Polyfrost/DataStorageV2/compare/805a1affe938ba4fe3248f89a8ce0e5d08c28242...9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8
 [2.0.656]: https://github.com/Polyfrost/DataStorageV2/compare/d114f357ad4cd114e4366ea94155204c816e37a1...805a1affe938ba4fe3248f89a8ce0e5d08c28242
 [2.0.652]: https://github.com/Polyfrost/DataStorageV2/compare/c34580873ead7dcd2b59ba87a004ec91debc23fd...d114f357ad4cd114e4366ea94155204c816e37a1
 [2.0.648]: https://github.com/Polyfrost/DataStorageV2/compare/7a93c04078098e2993e6c32990c9c540ef64dd5f...c34580873ead7dcd2b59ba87a004ec91debc23fd
