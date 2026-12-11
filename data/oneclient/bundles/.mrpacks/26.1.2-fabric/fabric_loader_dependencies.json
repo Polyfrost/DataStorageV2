@@ -1,6 +1,11 @@
 {
   "version": 1,
   "overrides": {
+    "autobuild": {
+      "+breaks": {
+        "wwaypoints": "<0.9.2"
+      }
+    },
     "centered-crosshair": {
       "+breaks": {
         "firstt": "*"
