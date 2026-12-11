@@ -30,6 +30,11 @@ hash = "4f8da98461d09326534fed9a8129b774d948f59faf6604835a487e01676504b8"
 metafile = true
 
 [[files]]
+file = "mods/bettergamma.pw.toml"
+hash = "5948ea21d19d9f4a73f25d42ec8afd5dc82e87946b8c29e7d6d7f6e71f6e5aba"
+metafile = true
+
+[[files]]
 file = "mods/betternightvision.pw.toml"
 hash = "6c1783fa867b9acc15d2207b9082a4913c677f75d3da722fbf5c2387bc9c339a"
 metafile = true
@@ -72,11 +77,6 @@ metafile = true
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
 hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
-metafile = true
-
-[[files]]
-file = "mods/gamma-utils.pw.toml"
-hash = "29b4c56f14b80580b6d71b49010312beaa74a2bb3840acbcdcbd14ac3557a84f"
 metafile = true
 
 [[files]]

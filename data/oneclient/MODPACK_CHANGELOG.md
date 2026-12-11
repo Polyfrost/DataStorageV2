@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Replaced Gamma Utils and PolyFullBright with BetterGamma on every Minecraft version. Fullbright no longer changes your brightness setting, it also lights up shader packs, and your old fullbright settings carry over the first time you launch.
+
 ## [2.0.660] - 2026-12-11
 
 ### Added
