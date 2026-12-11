@@ -1,5 +1,11 @@
 {
   "schema_version": 1,
   "servers": [
+    {
+      "id": "europemc",
+      "name": "EuropeMC",
+      "address": "oneclient.europemc.gg",
+      "outline_color": "rainbow"
+    }
   ]
 }
