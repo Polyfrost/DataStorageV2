@@ -5,11 +5,13 @@ on:
       - data/oneclient/bundles/.mrpacks/**
       - data/oneclient/bundles/disable-warnings.json
       - data/oneclient/bundles/disable-warnings/**
+      - scripts/mod-order-check.json
   push:
     paths:
       - data/oneclient/bundles/.mrpacks/**
       - data/oneclient/bundles/disable-warnings.json
       - data/oneclient/bundles/disable-warnings/**
+      - scripts/mod-order-check.json
   workflow_dispatch:
 
 jobs:
@@ -59,3 +61,25 @@ jobs:
 
       - name: Check compatibility
         run: pnpm check:compat
+
+  CheckModOrder:
+    name: Check every mod card is in the PolyPlus mod order
+    runs-on: ubuntu-latest
+    steps:
+      - name: Git checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: "pnpm"
+
+      - name: Install node dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Check mod order
+        run: pnpm check:mod-order
