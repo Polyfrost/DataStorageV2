@@ -4,6 +4,7 @@ hidden = true
 name = "MidnightLib"
 filename = "midnightlib-fabric-1.10.0+26.4.jar"
 side = "both"
+type = "advanced"
 
 [download]
 url = "https://cdn.modrinth.com/data/codAaoxh/versions/yzXU5s3I/midnightlib-fabric-1.10.0%2B26.4.jar"

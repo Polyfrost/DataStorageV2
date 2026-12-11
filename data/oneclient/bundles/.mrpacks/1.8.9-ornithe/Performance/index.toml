@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
+hash = "5c39ce58e69c56e52d52df3db2c16d0730b88486a517107251f912a288a1bfa5"
 
 [[files]]
 file = "mods/argentum-extras.pw.toml"
@@ -86,7 +86,7 @@ metafile = true
 
 [[files]]
 file = "mods/slipstream.pw.toml"
-hash = "c1875ed64d6e5056f296dd0ceac8759c30d296773ae764dba1045c3a85f0be8b"
+hash = "d946c709df8b43b35dbbdbce85f7bb3e152f0b19ede350695be743d2409752b1"
 metafile = true
 
 [[files]]

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "ed2a2c299590ad665de57b0433a4be122722778485799a85f78ef758da6f9921"
+hash = "5c39ce58e69c56e52d52df3db2c16d0730b88486a517107251f912a288a1bfa5"
 
 [[files]]
 file = "mods/asynclogger.pw.toml"
@@ -176,7 +176,7 @@ metafile = true
 
 [[files]]
 file = "mods/slipstream.pw.toml"
-hash = "b9041942f6b6bc7a24225e3ffa159aefca8409d1e88cf4bf70d74827a30534a9"
+hash = "91985fb7a43c362b3b72e3f76675c0a3b0d9499f06377d2e24f238179d42a5c3"
 metafile = true
 
 [[files]]
