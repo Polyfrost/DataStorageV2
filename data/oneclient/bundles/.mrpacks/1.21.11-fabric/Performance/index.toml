@@ -5,11 +5,6 @@ file = "config/fabric_loader_dependencies.json"
 hash = "5c39ce58e69c56e52d52df3db2c16d0730b88486a517107251f912a288a1bfa5"
 
 [[files]]
-file = "mods/asynclogger.pw.toml"
-hash = "3076dfdb7a1fd7e1f315310f4be23a6dc989bce18712bff285c5679958baf670"
-metafile = true
-
-[[files]]
 file = "mods/c2me-fabric.pw.toml"
 hash = "9f82b0c2fbde3c25139b3d505030478dab7f2660f6ed9aed7f40260021bb4a74"
 metafile = true

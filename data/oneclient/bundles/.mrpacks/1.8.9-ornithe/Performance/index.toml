@@ -15,11 +15,6 @@ hash = "8d2aab9ac41c58031c2452df71e9781a48b9d4223f79c68aeefc37098a06e223"
 metafile = true
 
 [[files]]
-file = "mods/asynclogger.pw.toml"
-hash = "f15582dd1529b7f8f429d05b9027770087f27736c3345a5aac5cdde6ede3ea2f"
-metafile = true
-
-[[files]]
 file = "mods/cera.pw.toml"
 hash = "442cdf1b5cc5427f5a4234a5b9626aa8d994fdaf9d6e9f09d7af38a4683b6040"
 metafile = true
