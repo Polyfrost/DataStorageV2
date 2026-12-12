@@ -1,0 +1,16 @@
+id = "GfoMZ9Ly"
+enabled = true
+hidden = false
+name = "Shield Statuses"
+filename = "ShieldStatus-4.2.2+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/GfoMZ9Ly/versions/cjNtvPtS/ShieldStatus-4.2.2%2B26.4.jar"
+hash-format = "sha512"
+hash = "e93d25534e9eb994a00c51910c6f43f00858cc97f2bd824ea5f221b7a4a9de06d55b3d48db6eb322879b6fb0536bc81b034ff259f68ec91ada069d5f12423820"
+
+[update]
+[update.modrinth]
+mod-id = "GfoMZ9Ly"
+version = "cjNtvPtS"

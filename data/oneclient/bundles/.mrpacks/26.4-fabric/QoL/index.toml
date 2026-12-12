@@ -240,8 +240,18 @@ hash = "7f58259a6897479624986e51dd17a7028d77d473add938d5927db2d961e25573"
 metafile = true
 
 [[files]]
+file = "mods/shield-statuses.pw.toml"
+hash = "fbd52c0fd2c298347ec47ac03412c6b42a5f55146ba8aa78b36f43bc8981bb41"
+metafile = true
+
+[[files]]
 file = "mods/simple-nick-hider.pw.toml"
 hash = "f8e30201bf70ce484b9d17514ad18f9cf5501645f107e93b10fd46df9af8846f"
+metafile = true
+
+[[files]]
+file = "mods/smooth-scrolling-refurbished.pw.toml"
+hash = "56847e70bf8635a9268cf02e8cfc962ef80be2bb5f9bf9cd8acf582ae861a075"
 metafile = true
 
 [[files]]

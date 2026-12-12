@@ -130,6 +130,11 @@ hash = "c1ce9ec32d2c8e23ff5f09530aad75c372f52546ed48ff22570bf7ded88223fe"
 metafile = true
 
 [[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "7e2230fab5bcfe51bf9c1af6dbee49b7358486a2c5ea6e62280cbb20900f44cb"
+metafile = true
+
+[[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "04475ad7762d676f9923dd4a36aa25bf5db8b0fd4aaf71b6d035051b583730b7"
 metafile = true
