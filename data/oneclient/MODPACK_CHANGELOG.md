@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added FerriteCore, LootBeams and Skyboxify to the 26.4 bundles now that they have 26.4 builds.
+
 ## [2.0.668] - 2026-12-12
 
 ### Added

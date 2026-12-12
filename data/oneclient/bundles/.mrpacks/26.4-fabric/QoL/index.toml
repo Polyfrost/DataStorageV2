@@ -125,6 +125,11 @@ hash = "cb676666072a399dd6b874322a2ced48c6ed2b94a88688c6c04119c06c2c8302"
 metafile = true
 
 [[files]]
+file = "mods/lootbeams-manorrahamim.pw.toml"
+hash = "26396772f51d0ec783a7f80ef5f1d41338d2f139433c3efdbb10defc349e7aa4"
+metafile = true
+
+[[files]]
 file = "mods/midnightlib.pw.toml"
 hash = "e65343a867f63e5fcb29a36cadba43e253cce5b5783c893899dc42139f67efee"
 metafile = true
@@ -247,6 +252,11 @@ metafile = true
 [[files]]
 file = "mods/simple-nick-hider.pw.toml"
 hash = "f8e30201bf70ce484b9d17514ad18f9cf5501645f107e93b10fd46df9af8846f"
+metafile = true
+
+[[files]]
+file = "mods/skyboxify.pw.toml"
+hash = "f4789b4c98d6c87f266ccd58ab2f3a2faac0396f9538a32b8847fcb3707694c6"
 metafile = true
 
 [[files]]
