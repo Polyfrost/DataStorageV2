@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.669] - 2026-12-12
+
 ### Added
 
 - Added FerriteCore, LootBeams and Skyboxify to the 26.4 bundles now that they have 26.4 builds.
@@ -1965,7 +1967,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/38992e4019cb7be814ed2b709d88a606c16706d2...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122...HEAD
+[2.0.669]: https://github.com/Polyfrost/DataStorageV2/compare/38992e4019cb7be814ed2b709d88a606c16706d2...dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122
 [2.0.668]: https://github.com/Polyfrost/DataStorageV2/compare/414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb...38992e4019cb7be814ed2b709d88a606c16706d2
 [2.0.661]: https://github.com/Polyfrost/DataStorageV2/compare/9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8...414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb
 [2.0.660]: https://github.com/Polyfrost/DataStorageV2/compare/805a1affe938ba4fe3248f89a8ce0e5d08c28242...9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8
