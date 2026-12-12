@@ -6,9 +6,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.668] - 2026-12-12
+
 ### Added
 
 - Added Shield Statuses, Shulker Box Tooltip and Smooth Scrolling Refurbished to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.6.6 to 2.6.7. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/fmleye9U))
+- Updated PolyNametag from 1.3.0 to 1.4.0 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/3JWFP18h))
+- Updated PolyNametag from 1.3.1 to 1.4.0 on 26.4. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/2qbWsMXl))
+- Updated Architectury API from 23.0.1 to 23.1.2. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/dTiVFud0))
+- Updated BetterGamma from 2.3.1 to 2.3.3. ([Changelog](https://modrinth.com/project/GbTwnB48/version/uiMh9OOx))
+- Updated Collective from 8.92 to 8.94 on 1.21.1, 26.1.2 and 26.3. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/37iurq40))
+- Updated Collective from 8.93 to 8.94 on 26.4. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/LzbOVn2Z))
+- Updated ForgeCompat from 1.1.9 to 1.1.10. ([Changelog](https://modrinth.com/project/NKspqYSQ/version/kwowku5d))
+- Updated Hotwire from 0.9.7.6-beta.3 to 0.9.7.6-beta.4. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/LlfNPhi8))
+- Updated PolyCompose from 3.1.5 to 3.1.6. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/IsPyOOVL))
+- Updated Tekst from 2.2.0 to 2.3.0.
 
 ## [2.0.661] - 2026-12-11
 
@@ -1945,7 +1961,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/38992e4019cb7be814ed2b709d88a606c16706d2...HEAD
+[2.0.668]: https://github.com/Polyfrost/DataStorageV2/compare/414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb...38992e4019cb7be814ed2b709d88a606c16706d2
 [2.0.661]: https://github.com/Polyfrost/DataStorageV2/compare/9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8...414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb
 [2.0.660]: https://github.com/Polyfrost/DataStorageV2/compare/805a1affe938ba4fe3248f89a8ce0e5d08c28242...9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8
 [2.0.656]: https://github.com/Polyfrost/DataStorageV2/compare/d114f357ad4cd114e4366ea94155204c816e37a1...805a1affe938ba4fe3248f89a8ce0e5d08c28242
