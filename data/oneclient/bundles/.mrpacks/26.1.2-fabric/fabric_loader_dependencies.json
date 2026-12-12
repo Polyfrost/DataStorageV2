@@ -31,6 +31,11 @@
         "itemphysic": "*"
       }
     },
+    "ixeris": {
+      "+breaks": {
+        "rawinputbuffer": "*"
+      }
+    },
     "nbtac": {
       "+breaks": {
         "nbt_ac": "*"

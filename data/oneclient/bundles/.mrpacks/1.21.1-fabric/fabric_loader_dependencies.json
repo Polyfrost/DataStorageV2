@@ -41,6 +41,11 @@
         "itemphysic": "*"
       }
     },
+    "ixeris": {
+      "+breaks": {
+        "rawinputbuffer": "*"
+      }
+    },
     "naturalmotionblur": {
       "-depends": {
         "java": "IGNORED"
