@@ -2,16 +2,16 @@ id = "8yqXwFLl"
 enabled = true
 hidden = false
 name = "SkyBlock Profile Viewer"
-filename = "SkyBlockPv-1.10.0-26.3.jar"
+filename = "SkyBlockPv-1.10.1-26.3.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/8yqXwFLl/versions/dlqiOvPO/SkyBlockPv-1.10.0-26.3.jar"
+url = "https://cdn.modrinth.com/data/8yqXwFLl/versions/loJ11dCA/SkyBlockPv-1.10.1-26.3.jar"
 hash-format = "sha512"
-hash = "9ac926bc0750e020ee688c8f88d823f6f91a4de9a65e926fcb5a5b5c25e24cda83f38f03c8a0e84dfe14c7840159e3b11b1fb8dfc122f1713db42ef6472facd8"
+hash = "4ab5b9e1e8144be0e80fc683a7c18aa6082ef2da8f40ef2b19cdfeaff3a3637c97ccbbfaf467634394f24e684fc9b1d89605e698592c7b4b715722662713f107"
 
 [update]
 [update.modrinth]
 mod-id = "8yqXwFLl"
-version = "dlqiOvPO"
+version = "loJ11dCA"

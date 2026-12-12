@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "36f18812f1f363f2a6f4fb1820e14d645510c153877e339cee0c241b60d4373e"
+hash = "ab4c077e742b1eba5355253d18f4cac25cf112e3317f1d6899cca59ca473ef31"
 
 [[files]]
 file = "mods/asynclogger.pw.toml"
@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "ef99512895babcd04bf460470557c5211cb3db64e72c33ef3c93e63b98d1130a"
+hash = "35be11d5510e913be814de66dd6c76ce1b819db7f22268837f4a123a33eaca29"
 metafile = true
 
 [[files]]
@@ -146,12 +146,12 @@ metafile = true
 
 [[files]]
 file = "mods/polydium.pw.toml"
-hash = "58c56b30cdafb111f21b1485742f0e87462054829fff5f5e185d6e88e9780708"
+hash = "fa8952a89050ac0649dedf7e04bff2ede611b902f7e01bd840821dbe58140dcf"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "64f214b17a2f600e6491c841bfc06f984bc66516fb108063b013433f890dc69f"
+hash = "c5570949d3dbbf0ecbcd4b91f403704905d06234f5e66f554ec6eb9eef638e94"
 metafile = true
 
 [[files]]
