@@ -55,6 +55,12 @@ function validateFeaturedServers(catalog) {
       errors.push(`${at}.outline_color must be #RRGGBB, rainbow, or none`);
     }
 
+    if (server.minecraft_versions !== undefined) {
+      if (!Array.isArray(server.minecraft_versions) || !server.minecraft_versions.every(nonEmptyString)) {
+        errors.push(`${at}.minecraft_versions must be an array of version predicates when present`);
+      }
+    }
+
     if (server.featured === undefined) return;
     if (!isRecord(server.featured)) {
       errors.push(`${at}.featured must be an object when present`);

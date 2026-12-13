@@ -78,3 +78,10 @@ test("rejects duplicate server and campaign ids", () => {
   assert.ok(errors.some((error) => error.includes("id duplicates")));
   assert.ok(errors.some((error) => error.includes("campaign_id duplicates")));
 });
+
+test("validates minecraft_versions", () => {
+  assert.deepEqual(validateFeaturedServers({ schema_version: 1, servers: [server({ minecraft_versions: [">=1.9"] })] }), []);
+  assert.deepEqual(validateFeaturedServers({ schema_version: 1, servers: [server({ minecraft_versions: ">=1.9" })] }), [
+    "servers[0].minecraft_versions must be an array of version predicates when present",
+  ]);
+});
