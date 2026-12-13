@@ -160,6 +160,11 @@ hash = "496bd7ff17a41e53883dbe7648812b4e2e99ac8ca8e8c3f323a9eab86b5c7d81"
 metafile = true
 
 [[files]]
+file = "mods/sodium-shadowy-path-blocks.pw.toml"
+hash = "dfd13b15a7422ed0a41fec9fe78e51b2630d6dcc0f8ed8024c0ec3ceaaec9334"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "ed2690048e179c39385790a35dcd3ccf3eb4e3519e88424202da75c098536ce3"
 metafile = true

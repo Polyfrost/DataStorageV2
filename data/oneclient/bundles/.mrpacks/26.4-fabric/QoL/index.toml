@@ -20,6 +20,11 @@ hash = "d05992f1f92885d221495b53c0bf410b424e61590877bbd7bb0ba02388aa9c0f"
 metafile = true
 
 [[files]]
+file = "mods/better-screens.pw.toml"
+hash = "b710d6ae312be74e6dc487ec5006adc407a95ebc43f1566a2692e3c20ddbde93"
+metafile = true
+
+[[files]]
 file = "mods/chatblock.pw.toml"
 hash = "083babe142225909059e5e99973011500768cf350022a237aa16fb83923b8828"
 metafile = true
