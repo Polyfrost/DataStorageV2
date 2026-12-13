@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "a7225e07f86b2340b46f17c3aee41fb5f68f2f0f4c2b8ef01d15bbf36d3c66ff"
+hash = "ab4c077e742b1eba5355253d18f4cac25cf112e3317f1d6899cca59ca473ef31"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -271,7 +271,7 @@ metafile = true
 
 [[files]]
 file = "mods/rendertweaks.pw.toml"
-hash = "9ad9f53dfe902b50855c20eee1a25f587b870f82867658e53ea490791e0cdc6f"
+hash = "fdba2078be38344ebd48ae65c23875164e0717ce60b16f980c63c9e601ac51e4"
 metafile = true
 
 [[files]]
