@@ -6,6 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.670] - 2026-12-13
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.6.7 to 2.6.8. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/ll7Wu0qO))
+- Updated PolySprint from 1.3.6 to 1.3.8 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/i9xRThb3/version/Ysrep70N))
+- Updated PolySprint from 1.3.7 to 1.3.8 on 26.4. ([Changelog](https://modrinth.com/project/i9xRThb3/version/Khsykujd))
+- Updated Simple Voice Chat from 2.6.27 to 2.6.28. ([Changelog](https://modrinth.com/project/9eGKb6K1/version/jIagR3Ed))
+- Updated Collective from 8.94 to 8.96. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/wcRs9l06))
+- Updated Polydium from 1.4.42 to 1.4.43. ([Changelog](https://modrinth.com/project/hbSfT032/version/beZ36Qvn))
+- Updated Pylon from 0.3.2 to 0.3.3.
+- Updated Render Tweaks from 2.2.0-hotfix.1 to 2.2.1 on 1.8.9. ([Changelog](https://modrinth.com/project/1je3wJFn/version/37UZgubg))
+- Updated Render Tweaks from 2.4.0 to 2.5.0 on 1.21.11. ([Changelog](https://modrinth.com/project/1je3wJFn/version/g6vJdgfJ))
+- Updated Render Tweaks from 2.4.1 to 2.5.0 on 26.2, 26.3 and 26.4. ([Changelog](https://modrinth.com/project/1je3wJFn/version/vW5ojqf1))
+- Updated SkyBlock Profile Viewer from 1.10.0 to 1.10.1. ([Changelog](https://modrinth.com/project/8yqXwFLl/version/loJ11dCA))
+- Updated Urchin from 1.0.2 to 1.0.3.
+
 ### Removed
 
 - Removed 1.21.10 from the version list for new instances, since it no longer has bundles. Move existing 1.21.10 instances to a supported version.
@@ -1971,7 +1988,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/e70ab190e2d0421b141589ab08f5edc625d7c070...HEAD
+[2.0.670]: https://github.com/Polyfrost/DataStorageV2/compare/dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122...e70ab190e2d0421b141589ab08f5edc625d7c070
 [2.0.669]: https://github.com/Polyfrost/DataStorageV2/compare/38992e4019cb7be814ed2b709d88a606c16706d2...dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122
 [2.0.668]: https://github.com/Polyfrost/DataStorageV2/compare/414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb...38992e4019cb7be814ed2b709d88a606c16706d2
 [2.0.661]: https://github.com/Polyfrost/DataStorageV2/compare/9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8...414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb
