@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Removed
+
+- Removed 1.21.10 from the version list for new instances, since it no longer has bundles. Move existing 1.21.10 instances to a supported version.
+
 ## [2.0.669] - 2026-12-12
 
 ### Added
