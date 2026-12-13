@@ -120,6 +120,11 @@ hash = "d1edb1f234e9a90956e7cde31c116d221114b33702783159543ff4a86e269683"
 metafile = true
 
 [[files]]
+file = "mods/remember-my-txt.pw.toml"
+hash = "7bb276584ddffa80ecff51755e8ac1b0cb4163d24ea7dfdf712d00af122818c7"
+metafile = true
+
+[[files]]
 file = "mods/resourcify.pw.toml"
 hash = "97594cbe15e48df26db35df79633373fa36dd08a35a8afef1deea1c28c84f3c4"
 metafile = true

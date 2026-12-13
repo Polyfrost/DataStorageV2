@@ -1,0 +1,17 @@
+id = "2GLXmVz9"
+enabled = true
+hidden = false
+name = "Remember My Txt"
+filename = "remember-my-txt-1.0.6+MC26.1.2.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/2GLXmVz9/versions/gb8gApcq/remember-my-txt-1.0.6%2BMC26.1.2.jar"
+hash-format = "sha512"
+hash = "5a3a1bd605facba53d60e5e6bfe808e2d9e05fbe9523dcc91990b4e6c66fc6708ff698377d6ba1576a2af7cbc0b95d8c8fd46e9feb64e40efcae692792e3637a"
+
+[update]
+[update.modrinth]
+mod-id = "2GLXmVz9"
+version = "gb8gApcq"
