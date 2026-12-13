@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.674] - 2026-12-13
+
 ### Added
 
 - Added Remember My Txt to the 26.4 bundles now that it supports 26.4.
@@ -2025,7 +2027,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/f5781b6e50205cbffbe244869e2341848cc05173...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/8b4be043028c041d247fb0ca71886e676fb19ca6...HEAD
+[2.0.674]: https://github.com/Polyfrost/DataStorageV2/compare/f5781b6e50205cbffbe244869e2341848cc05173...8b4be043028c041d247fb0ca71886e676fb19ca6
 [2.0.673]: https://github.com/Polyfrost/DataStorageV2/compare/0a60757331aa7d30198d555252d39c87c91f1aaa...f5781b6e50205cbffbe244869e2341848cc05173
 [2.0.671]: https://github.com/Polyfrost/DataStorageV2/compare/e70ab190e2d0421b141589ab08f5edc625d7c070...0a60757331aa7d30198d555252d39c87c91f1aaa
 [2.0.670]: https://github.com/Polyfrost/DataStorageV2/compare/dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122...e70ab190e2d0421b141589ab08f5edc625d7c070
