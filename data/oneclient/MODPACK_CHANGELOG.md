@@ -6,9 +6,32 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.673] - 2026-12-13
+
 ### Added
 
 - Added No Chat Restrictions to the 26.4 bundles now that it has a 26.4 build.
+
+### Changed
+
+- Updated Better Screens from 2.1.1-hotfix.3 to 4.1.0 on 1.8.9. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/edPlqb4l))
+- Updated Better Screens from 4.0.5 to 4.1.0 on 1.21.11. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/i7pWxT3C))
+- Updated Better Screens from 4.0.6 to 4.1.0 on 26.3. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/Q9223fB5))
+- Updated Cloth Config API from 15.0.140 to 15.0.166 on 1.21.1.
+- Updated Cloth Config API from 21.11.153 to 21.11.169 on 1.21.11.
+- Updated Cloth Config API from 26.1.154 to 26.1.170 on 26.1.2.
+- Updated Cloth Config API from 26.2.155 to 26.2.171 on 26.2.
+- Updated Cloth Config API from 26.3.161 to 26.3.172 on 26.3.
+- Updated Cloth Config API from 26.4.162 to 26.4.173 on 26.4.
+- Updated Fabric API from 0.155.4 to 0.155.5 on 26.1.2. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/eWibLX0f))
+- Updated Fabric API from 0.161.1 to 0.161.2 on 26.2. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/DObWGuFb))
+- Updated Fabric API from 0.169.0 to 0.169.4 on 26.3. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/wlxCP3za))
+- Updated ModernFix-mVUS from 5.27.21-build.1 to 5.27.21-build.2 on 26.3.
+- Updated ModernFix-mVUS from 5.27.21-build.2 to 5.27.21-build.3 on 26.4.
+- Changed Render Tweaks from 2.5.0 to 2.4.1. ([Changelog](https://modrinth.com/project/1je3wJFn/version/oZMHFXte))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 6.0.0 to 6.0.1 on 1.21.11. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/1Zp2r6zw))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 7.0.0 to 7.0.1 on 26.1.2 and 26.2. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/RuObFGbA))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 8.0.0 to 8.1.0 on 26.3. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/EQRZPfUE))
 
 ## [2.0.671] - 2026-12-13
 
@@ -1998,7 +2021,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/0a60757331aa7d30198d555252d39c87c91f1aaa...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/f5781b6e50205cbffbe244869e2341848cc05173...HEAD
+[2.0.673]: https://github.com/Polyfrost/DataStorageV2/compare/0a60757331aa7d30198d555252d39c87c91f1aaa...f5781b6e50205cbffbe244869e2341848cc05173
 [2.0.671]: https://github.com/Polyfrost/DataStorageV2/compare/e70ab190e2d0421b141589ab08f5edc625d7c070...0a60757331aa7d30198d555252d39c87c91f1aaa
 [2.0.670]: https://github.com/Polyfrost/DataStorageV2/compare/dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122...e70ab190e2d0421b141589ab08f5edc625d7c070
 [2.0.669]: https://github.com/Polyfrost/DataStorageV2/compare/38992e4019cb7be814ed2b709d88a606c16706d2...dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122
