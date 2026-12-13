@@ -1,3 +1,44 @@
+# 2.15.0
+
+- Change default version type from major to minor
+- fix: allow fabric modpacks on ornithe instances
+- feat: add CLI
+- fix: show icons and plain names for local resource packs
+- feat: copy and open folder buttons on screenshots
+- feat: draw cape glow layers in the wardrobe
+- fix: keep only the tail of the live game log in memory
+- fix: name the file in content update notifications
+- feat: GameMode and MangoHud toggles on Linux
+- feat: Import resource packs and shaders from the Minecraft folder
+- chore: disable cloud sync toggle while the sync service is off
+- Let storage leftovers clear natives folders mods filled
+- feat: sort versions by Minecraft version
+- chore: name the Java flag that stops the game starting
+- Keep the shared logs folder after the game closes
+- fix: say downloading on the launch button during the startup sync
+- fix: scroll long prompt bodies instead of clipping them
+- fix: use the oneclient logo asset in the discord presence
+- feat: environment variables setting, globally and per instance
+- chore: prefer Wayland for the game when DISPLAY is unset
+- fix: say "1 result" instead of "1 results" in Browse
+- chore: Link to Language settings from Appearance
+- chore: Name the mod Mixin blames in crash suspects
+- fix: open the instance folder from the cluster page header
+- fix: ellipsize tag pills that outgrow their row
+- chore: make Client/Server side filters exclusive
+- fix: forget deleted Java installs and deleted instances in Java usage
+- chore: ignore zip errors on skipped packs and loader suspects in crash dialog
+- chore: face the wardrobe preview front until a back item is picked
+- fix: fit onboarding card text without overlap
+- feat: focus the search bar with ctrl k
+- fix: restore syn version in Cargo.lock
+- chore: update plusrenderer to v1.3.2
+- fix: resume dropped downloads and re-ask when a Java install fails
+- fix; keep a bundle update on when the user already runs that file
+- chore: keep the picked loader version on launch
+- Stop the launch when a mod can't be placed
+- chore: added setting to not ask for switching accounts
+
 # 2.14.1
 
 - ci: pre-seed AppRun as 0755 for appimagetool permission check
