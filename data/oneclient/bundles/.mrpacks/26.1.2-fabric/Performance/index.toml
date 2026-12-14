@@ -50,6 +50,11 @@ hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
 metafile = true
 
 [[files]]
+file = "mods/faster-shadow-mapper.pw.toml"
+hash = "75eba985400cbb54efbc2944da2ed6eeac900da709e03094bc6264805a40cfb3"
+metafile = true
+
+[[files]]
 file = "mods/fastquit.pw.toml"
 hash = "8c7fa485d3e3d6187a544af41f4eed9c13b824ca3caf601dbd8f00fad21823cb"
 metafile = true

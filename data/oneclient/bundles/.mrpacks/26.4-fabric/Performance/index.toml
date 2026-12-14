@@ -50,6 +50,11 @@ hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
 metafile = true
 
 [[files]]
+file = "mods/faster-shadow-mapper.pw.toml"
+hash = "c480178f8d95377572b7124c38c38a5e2e127c7898bb76d0717105d15dc6d1aa"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "82052f42f18ac6fba1504f3a1bf68be669c9220228229251383ebeb49be82a67"
 metafile = true

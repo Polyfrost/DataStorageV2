@@ -1,0 +1,16 @@
+id = "OsnvQwPM"
+enabled = true
+hidden = false
+name = "Faster Shadow Mapper [FSM]"
+filename = "fastershadowmapper+26.3-1.0.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OsnvQwPM/versions/6anHEsuT/fastershadowmapper%2B26.3-1.0.2.jar"
+hash-format = "sha512"
+hash = "04ab59ef0e5b338a6fd7987206f1596ab071c07b4e8d44469b607edf8a50c836da33f5e0d2601239b4830b43e45f3089ca5503163857be09140f087d2f16aa1a"
+
+[update]
+[update.modrinth]
+mod-id = "OsnvQwPM"
+version = "6anHEsuT"
