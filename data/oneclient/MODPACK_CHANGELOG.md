@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.677] - 2026-12-14
+
 ### Added
 
 - Added Gnetum to the 26.4 bundles now that it has a 26.4 build.
@@ -2048,7 +2050,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/3cb52f729bbfeba62033263b91fbb6d0f4afa50f...HEAD
+[2.0.677]: https://github.com/Polyfrost/DataStorageV2/compare/c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf...3cb52f729bbfeba62033263b91fbb6d0f4afa50f
 [2.0.676]: https://github.com/Polyfrost/DataStorageV2/compare/8b4be043028c041d247fb0ca71886e676fb19ca6...c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf
 [2.0.674]: https://github.com/Polyfrost/DataStorageV2/compare/f5781b6e50205cbffbe244869e2341848cc05173...8b4be043028c041d247fb0ca71886e676fb19ca6
 [2.0.673]: https://github.com/Polyfrost/DataStorageV2/compare/0a60757331aa7d30198d555252d39c87c91f1aaa...f5781b6e50205cbffbe244869e2341848cc05173
