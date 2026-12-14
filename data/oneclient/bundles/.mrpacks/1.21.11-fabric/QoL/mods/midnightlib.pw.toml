@@ -2,16 +2,16 @@ id = "codAaoxh"
 enabled = true
 hidden = true
 name = "MidnightLib"
-filename = "midnightlib-fabric-1.10.0+1.21.11.jar"
+filename = "midnightlib-fabric-1.10.1+1.21.11.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/codAaoxh/versions/kKsXUOXh/midnightlib-fabric-1.10.0%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/codAaoxh/versions/haUFhRWi/midnightlib-fabric-1.10.1%2B1.21.11.jar"
 hash-format = "sha512"
-hash = "3dfe09d3db18650514422cd70afed14ae97207e37ea9e82a61d6b12ed9fc2c4eeebc0aef010b9dd4b42e4941a71fc2c18a2f3e7fdc6113b3881ad6534762df4f"
+hash = "144ca2be73ade29301a077349c6290070c31dbbdf91af66653fa83b8ffc268d948e5fdb42c68fb4aa3ecdaa4294d7c0cbabcb30d44b482573f93b0f076a2a611"
 
 [update]
 [update.modrinth]
 mod-id = "codAaoxh"
-version = "kKsXUOXh"
+version = "haUFhRWi"
