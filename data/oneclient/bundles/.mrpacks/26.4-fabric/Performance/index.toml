@@ -65,6 +65,11 @@ hash = "1cd9daf81b17e1b22ff2732e0b036a3646d2bd809605b870e1d36c0062b5fe70"
 metafile = true
 
 [[files]]
+file = "mods/gnetum.pw.toml"
+hash = "401551afe2612020380c669631febb37e2499a14b069f83a212c5d2babfe1abe"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "db2f8767689a722ca5964df4497114452edbb2894ccef061a3c432cdc1862763"
 metafile = true
