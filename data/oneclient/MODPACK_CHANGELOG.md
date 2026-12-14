@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Updated MacOS Input Fixes from 1.16 to 1.17, which no longer leaves the Video Settings screen empty on Windows and Linux. ([Changelog](https://modrinth.com/project/x9BrsVME/version/wW5NeSuJ))
+
 ## [2.0.674] - 2026-12-13
 
 ### Added
