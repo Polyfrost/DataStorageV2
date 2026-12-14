@@ -120,6 +120,16 @@ hash = "1ed524a206c4c60aee473c051380913dd6d1cd3040c802296e7aa6e8bdb4c81b"
 metafile = true
 
 [[files]]
+file = "mods/itemphysic-lite.pw.toml"
+hash = "9c75297eca6543aa41b9bd6b696e61725d841972aca96dea331177b062cc4471"
+metafile = true
+
+[[files]]
+file = "mods/itemphysicliteconfig.pw.toml"
+hash = "f4c437867ef0d8857b603263929164a84fe88a90a153f448010ac7bcd01bcf68"
+metafile = true
+
+[[files]]
 file = "mods/lambdabettergrass.pw.toml"
 hash = "5242fd2f85de21d916eb21e31458397b806c06d6a1c296e8b232199d7624505d"
 metafile = true
