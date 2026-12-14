@@ -6,9 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.676] - 2026-12-14
+
 ### Added
 
 - Added Async Logger, ItemPhysic Lite, ItemPhysic Lite Config and MacOS Input Fixes to the 26.4 bundles now that they support 26.4.
+
+### Changed
+
+- Updated EvergreenHUD from 3.10.3 to 3.10.4. ([Changelog](https://modrinth.com/project/1yIQcc2b/version/E0AUgAqe))
+- Updated VanillaHUD from 3.5.22 to 3.5.24 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/PcYbIjF6))
+- Updated VanillaHUD from 3.5.23 to 3.5.24 on 26.4. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/8rY63KDl))
+- Updated Collective from 8.96 to 8.97. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/RHxU1CWH))
+- Updated Fabric API from 0.169.3 to 0.169.4. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/7GNp109z))
+- Updated ForgeCompat from 1.1.10 to 1.1.11. ([Changelog](https://modrinth.com/project/NKspqYSQ/version/5HBTqsUu))
+- Updated LambDynamicLights - Dynamic Lights from 4.14.0 to 4.14.1. ([Changelog](https://modrinth.com/project/yBW8D80W/version/i3VUuG4o))
+- Updated MacOS Input Fixes from 1.16 to 1.17. ([Changelog](https://modrinth.com/project/x9BrsVME/version/wW5NeSuJ))
 
 ## [2.0.674] - 2026-12-13
 
@@ -2031,7 +2044,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/8b4be043028c041d247fb0ca71886e676fb19ca6...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf...HEAD
+[2.0.676]: https://github.com/Polyfrost/DataStorageV2/compare/8b4be043028c041d247fb0ca71886e676fb19ca6...c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf
 [2.0.674]: https://github.com/Polyfrost/DataStorageV2/compare/f5781b6e50205cbffbe244869e2341848cc05173...8b4be043028c041d247fb0ca71886e676fb19ca6
 [2.0.673]: https://github.com/Polyfrost/DataStorageV2/compare/0a60757331aa7d30198d555252d39c87c91f1aaa...f5781b6e50205cbffbe244869e2341848cc05173
 [2.0.671]: https://github.com/Polyfrost/DataStorageV2/compare/e70ab190e2d0421b141589ab08f5edc625d7c070...0a60757331aa7d30198d555252d39c87c91f1aaa
