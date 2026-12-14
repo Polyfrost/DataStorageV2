@@ -169,6 +169,7 @@ function classify(filename) {
 }
 
 async function main() {
+  fs.rmSync(VERSION_IDS_FILE, { force: true });
   if (!TOKEN) {
     console.log("MODRINTH_TOKEN not set; skipping Modrinth publish.");
     return;
