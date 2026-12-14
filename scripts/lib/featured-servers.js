@@ -56,8 +56,9 @@ function validateFeaturedServers(catalog) {
     }
 
     if (server.minecraft_versions !== undefined) {
-      if (!Array.isArray(server.minecraft_versions) || !server.minecraft_versions.every(nonEmptyString)) {
-        errors.push(`${at}.minecraft_versions must be an array of version predicates when present`);
+      const versions = server.minecraft_versions;
+      if (!Array.isArray(versions) || versions.length === 0 || !versions.every((v) => nonEmptyString(v) && v === v.trim())) {
+        errors.push(`${at}.minecraft_versions must be a non-empty array of non-empty trimmed strings when present`);
       }
     }
 
