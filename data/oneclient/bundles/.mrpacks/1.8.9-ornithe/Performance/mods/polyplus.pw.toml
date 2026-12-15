@@ -2,15 +2,15 @@ id = "Iw9mZi4a"
 enabled = true
 hidden = false
 name = "Poly+ (PolyPlus)"
-filename = "polyplus-2.6.9+1.8.9.jar"
+filename = "polyplus-2.7.0+1.8.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Iw9mZi4a/versions/IVcb8ggO/polyplus-2.6.9%2B1.8.9.jar"
+url = "https://cdn.modrinth.com/data/Iw9mZi4a/versions/iJD9y8IU/polyplus-2.7.0%2B1.8.9.jar"
 hash-format = "sha512"
-hash = "77e15d72b843430a19811857bbe7fb589b8acfad72e562c1e7284b3b9474e37d2c8e534eec87454a5af1989f8be1e8efdef74c7273750e202775602f141bc494"
+hash = "b7963dea5c45ad359e5f4161fd2f6f220c2423316240274e1c81481368758892335196eb127a12839aceadf09b382bef6cc410cecbde5ab8a4aaf91d7ee72652"
 
 [update]
 [update.modrinth]
 mod-id = "Iw9mZi4a"
-version = "IVcb8ggO"
+version = "iJD9y8IU"
