@@ -2,6 +2,7 @@ const fs = require("fs");
 const path = require("path");
 
 const toml = require("@iarna/toml");
+const { checkModIndex } = require("./lib/packwiz-index.js");
 
 const errors = [];
 // Modrinth project ids of every bundled mod, for validating disable-warnings.json
@@ -64,6 +65,7 @@ function checkMod(file) {
 function checkBundle(bundlePath, bundle) {
   if (!fs.statSync(bundlePath).isDirectory()) return;
   const mods = fs.readdirSync(`${bundlePath}/mods`);
+  errors.push(...checkModIndex(bundlePath, mods));
   const modIds = [];
   for (const mod of mods) {
     if (!mod.endsWith(".toml")) {
