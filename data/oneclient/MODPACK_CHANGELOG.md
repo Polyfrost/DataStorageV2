@@ -6,9 +6,44 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.685] - 2026-12-16
+
 ### Added
 
 - Added Fast Server Pings and wWaypoints to the 26.4 bundles now that they support 26.4.
+
+### Changed
+
+- Updated OneConfig from 1.11.2 to 1.12.0. ([Changelog](https://modrinth.com/project/AibBIVmj/version/3KEstDUD))
+- Updated CrashPatch from 2.3.1 to 2.3.3 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/nZ3E8WQz/version/O0yf8w59))
+- Updated CrashPatch from 2.3.2 to 2.3.3 on 26.4. ([Changelog](https://modrinth.com/project/nZ3E8WQz/version/VQf27eP8))
+- Updated Poly+ (PolyPlus) from 2.6.8 to 2.7.1. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/MiMbWxLY))
+- Updated VanillaHUD from 3.5.24 to 3.5.25. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/aJJInC68))
+- Updated ImmediatelyFast from 1.14.3 to 1.14.4 on 1.21.11. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/H6kGSQ5g))
+- Updated ImmediatelyFast from 1.15.3 to 1.15.4 on 26.1.2. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/5zROBArX))
+- Updated ImmediatelyFast from 1.16.5 to 1.16.6 on 26.2. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/PzdmDwx6))
+- Updated ImmediatelyFast from 1.17.1 to 1.17.2 on 26.3. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/T5V2fmpY))
+- Updated Architectury API from 23.1.2 to 23.2.3. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/EmS8mkF6))
+- Updated BetterGamma from 2.3.3 to 2.3.4. ([Changelog](https://modrinth.com/project/GbTwnB48/version/nQDG1V6O))
+- Updated Collective from 8.97 to 9.0. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/wwQHFRM6))
+- Updated Gnetum from 4.6.5 to 4.7.0. ([Changelog](https://modrinth.com/project/7MoE34WK/version/oUppEuoU))
+- Updated Hotwire from 0.9.7.6-beta.4 to 0.9.8.1-beta.3. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/4Ae7IIab))
+- Updated ItemPhysic Lite Config from 1.2.2 to 1.2.3. ([Changelog](https://modrinth.com/project/BngtDh26/version/1ZypERbD))
+- Updated Ixeris from 4.7.0 to 4.7.1. ([Changelog](https://modrinth.com/project/p8RJPJIC/version/NUWq00pf))
+- Updated Jade 🔍 from 26.4.1 to 26.4.2. ([Changelog](https://modrinth.com/project/nvQzSEkH/version/kLlEF7fh))
+- Updated Legacy WaveyCapes from 1.0.3 to 1.1.0. ([Changelog](https://modrinth.com/project/Hmd9emlf/version/JxNMEpSC))
+- Updated MidnightLib from 1.10.0 to 1.10.1. ([Changelog](https://modrinth.com/project/codAaoxh/version/n4pHdjGi))
+- Updated Optimized Block Entities from 1.2.17 to 1.2.18. ([Changelog](https://modrinth.com/project/AtOSAunf/version/hSDt36MV))
+- Updated OrnitheItemPhysicLite from 1.1.1 to 1.1.2. ([Changelog](https://modrinth.com/project/hEEywddE/version/hoSq7gXa))
+- Updated PolyCompose from 3.1.6 to 3.2.1. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/r6777ZRq))
+- Updated Polydium from 1.4.43 to 1.4.44. ([Changelog](https://modrinth.com/project/hbSfT032/version/YeW6konW))
+- Updated PolyHitbox from 1.4.5 to 1.4.7 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/LP2J3f9b))
+- Updated PolyHitbox from 1.4.6 to 1.4.7 on 26.4. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/uIjrOFSs))
+- Updated SkyBlock Item List from 0.0.25 to 0.0.26. ([Changelog](https://modrinth.com/project/OaKmV2nB/version/c6RcDXvl))
+- Updated Skyboxify from 3.6 to 3.6.1. ([Changelog](https://modrinth.com/project/DWuwk8aA/version/SMdevAv0))
+- Updated SkyHanni for Hypixel SkyBlock from 9.8.0 to 9.9.0. ([Changelog](https://modrinth.com/project/byNkmv5G/version/dJiF6aUe))
+- Updated Smooth Scrolling Refurbished from 1.11.0 to 1.11.1. ([Changelog](https://modrinth.com/project/trr0scVt/version/f1xAbVsF))
+- Updated wWaypoints from 0.9.1 to 0.9.2. ([Changelog](https://modrinth.com/project/eQke7g17/version/cVN1XEui))
 
 ## [2.0.677] - 2026-12-14
 
@@ -2054,7 +2089,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/3cb52f729bbfeba62033263b91fbb6d0f4afa50f...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/7182af290f2c7a1c0f815ddec16feb68e5d2c400...HEAD
+[2.0.685]: https://github.com/Polyfrost/DataStorageV2/compare/3cb52f729bbfeba62033263b91fbb6d0f4afa50f...7182af290f2c7a1c0f815ddec16feb68e5d2c400
 [2.0.677]: https://github.com/Polyfrost/DataStorageV2/compare/c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf...3cb52f729bbfeba62033263b91fbb6d0f4afa50f
 [2.0.676]: https://github.com/Polyfrost/DataStorageV2/compare/8b4be043028c041d247fb0ca71886e676fb19ca6...c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf
 [2.0.674]: https://github.com/Polyfrost/DataStorageV2/compare/f5781b6e50205cbffbe244869e2341848cc05173...8b4be043028c041d247fb0ca71886e676fb19ca6
