@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Fast Server Pings and wWaypoints to the 26.4 bundles now that they support 26.4.
+
 ## [2.0.677] - 2026-12-14
 
 ### Added
