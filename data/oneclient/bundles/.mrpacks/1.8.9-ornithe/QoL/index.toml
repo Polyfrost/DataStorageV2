@@ -165,6 +165,11 @@ hash = "9dc798f3c91482766b233bc3ba1ca435643ad84dc31deb2b0d23488fe620d712"
 metafile = true
 
 [[files]]
+file = "mods/oofmod.pw.toml"
+hash = "dc1802f65f6d907b9d94910301474d0fbd309a8539a615e548a7d76692292ef4"
+metafile = true
+
+[[files]]
 file = "mods/osl.pw.toml"
 hash = "9c01549b68bf96e100f44d07022afe70f8a0e09ac67430d0695c188a0ac49ef9"
 metafile = true

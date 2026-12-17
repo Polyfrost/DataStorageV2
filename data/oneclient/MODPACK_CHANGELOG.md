@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Oof Mod, which plays a sound when you get a kill, die or win a game.
+
 ## [2.0.700] - 2026-12-17
 
 ### Changed

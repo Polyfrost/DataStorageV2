@@ -230,6 +230,11 @@ hash = "3be614f7e7c4ac136e3db70ee79130d050706f4ecd8be012795cbec9cc60bbf6"
 metafile = true
 
 [[files]]
+file = "mods/oofmod.pw.toml"
+hash = "8dfc7fcc83a82085ba739d90799c53e7f6cec4e80fbb6fe0645cb27a45546218"
+metafile = true
+
+[[files]]
 file = "mods/optigui.pw.toml"
 hash = "712b6b1bb28dc7793fbe66921629979cf2b21a4229d875c4d197bdaad9530dbc"
 metafile = true

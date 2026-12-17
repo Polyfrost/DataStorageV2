@@ -1,0 +1,16 @@
+id = "9TE1LEsK"
+enabled = true
+hidden = false
+name = "Oof Mod"
+filename = "oofmod-5.0.0+1.21.11.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/9TE1LEsK/versions/8M2g9mWf/oofmod-5.0.0%2B1.21.11.jar"
+hash-format = "sha512"
+hash = "752058c936175405261d023a41524065dfaad981b009ddbd66bfe323a135b862d2ad442c1a83ab94a60be72132d5020e04cd04fa936472a9fa323f49ee2b606d"
+
+[update]
+[update.modrinth]
+mod-id = "9TE1LEsK"
+version = "8M2g9mWf"

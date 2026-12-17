@@ -185,6 +185,11 @@ hash = "1b3578e44769807eb20c57d11efb99cf1631c2e4c0e4d2bf62ead50121e5dd15"
 metafile = true
 
 [[files]]
+file = "mods/oofmod.pw.toml"
+hash = "f521927ac5bac98705950934bf3654a87a90f540e7cf8f27d4906bb083695685"
+metafile = true
+
+[[files]]
 file = "mods/overflowparticles.pw.toml"
 hash = "02af1cb070f0d81b8b35274fa6f98e475193661421a0ba712f4643ccc88b1850"
 metafile = true
