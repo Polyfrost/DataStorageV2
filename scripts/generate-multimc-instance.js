@@ -201,6 +201,10 @@ async function main() {
     );
   }
 
+  files[".minecraft/config/fabric_loader_dependencies.json"] = fs.readFileSync(
+    path.join(categories[0], "config", "fabric_loader_dependencies.json")
+  );
+
   fs.mkdirSync(path.dirname(OUTPUT), { recursive: true });
   fs.writeFileSync(OUTPUT, zipSync(files, { level: 0 }));
   console.log(`Wrote ${OUTPUT} (Minecraft ${mc}, Fabric Loader ${loader}, Java ${javaMajors.join("/")})`);
