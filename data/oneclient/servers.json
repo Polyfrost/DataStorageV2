@@ -2,11 +2,16 @@
   "schema_version": 1,
   "servers": [
     {
-      "id": "europemc",
-      "name": "EuropeMC",
-      "address": "oneclient.europemc.gg",
-      "outline_color": "rainbow",
-      "minecraft_versions": [">=1.9"]
+      "id": "mccomplex",
+      "name": "MC Complex",
+      "address": "one.mc-complex.com",
+      "outline_color": "rainbow"
+    },
+    {
+      "id": "talonmc",
+      "name": "TalonMC",
+      "address": "mc.talonmc.net",
+      "outline_color": "rainbow"
     }
   ]
 }
