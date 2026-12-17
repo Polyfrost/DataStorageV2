@@ -2,16 +2,16 @@ id = "P7dR8mSH"
 enabled = true
 hidden = true
 name = "Fabric API"
-filename = "fabric-api-0.169.4+26.4.jar"
+filename = "fabric-api-0.169.5+26.4.1.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/P7dR8mSH/versions/7GNp109z/fabric-api-0.169.4%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/P7dR8mSH/versions/tqkeSlzt/fabric-api-0.169.5%2B26.4.1.jar"
 hash-format = "sha512"
-hash = "2fedf0a73f9cee4470fd84c3e6b39413f0a04d84d7a490ea47670747fb026d42d58fae04dd45113ce86e4f6f22fa52bf850d999af68e4260d3df8bde6ddc7dbb"
+hash = "18d5126a2fa03c64a53cb04f37f30e860a5aab08f90ab6bcae4ed15f3cf93458053cf95f7ea2ee9ea1e43395eff07c14c5b26e45fd353ae151a8e8d608ad5527"
 
 [update]
 [update.modrinth]
 mod-id = "P7dR8mSH"
-version = "7GNp109z"
+version = "tqkeSlzt"
