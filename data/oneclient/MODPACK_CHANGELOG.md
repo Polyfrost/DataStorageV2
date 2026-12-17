@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.700] - 2026-12-17
+
 ### Changed
 
 - Updated Poly+ (PolyPlus) from 2.7.3 to 2.7.4, and from 2.7.2 to 2.7.4 on 26.4.1. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/e1mWEML3))
@@ -2161,7 +2163,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/9f7ce4282fbe297c41649ec495cfad9ae73310ce...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/62e8c26fa944057b2aaacae2e85a7b9ca9247f22...HEAD
+[2.0.700]: https://github.com/Polyfrost/DataStorageV2/compare/9f7ce4282fbe297c41649ec495cfad9ae73310ce...62e8c26fa944057b2aaacae2e85a7b9ca9247f22
 [2.0.699]: https://github.com/Polyfrost/DataStorageV2/compare/f61aa712d5758eb043ee485d231bf39a034a714b...9f7ce4282fbe297c41649ec495cfad9ae73310ce
 [2.0.697]: https://github.com/Polyfrost/DataStorageV2/compare/b19f23bed35defe3d4500b7d53afe51c06386178...f61aa712d5758eb043ee485d231bf39a034a714b
 [2.0.695]: https://github.com/Polyfrost/DataStorageV2/compare/4955158d8a57018d38b687000fc57a727dbfb603...b19f23bed35defe3d4500b7d53afe51c06386178
