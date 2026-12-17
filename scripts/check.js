@@ -148,5 +148,5 @@ errors.push(...checkSkyBlockTags(readCatalog("versions"), readCatalog("bundles")
 
 if (errors.length > 0) {
   errors.forEach((error) => console.log(error));
-  throw new Error("Something wen't wrong");
+  throw new Error("Something went wrong");
 }
