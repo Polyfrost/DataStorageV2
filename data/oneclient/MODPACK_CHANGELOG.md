@@ -6,9 +6,32 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.690] - 2026-12-17
+
 ### Added
 
 - Added Freelook and Custom Block Highlight to the 26.4 bundles now that they support 26.4.
+
+### Changed
+
+- Updated OneConfig from 1.12.0 to 1.12.1. ([Changelog](https://modrinth.com/project/AibBIVmj/version/tkmhal4H))
+- Updated Poly+ (PolyPlus) from 2.7.1 to 2.7.2. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/BhrROkeN))
+- Updated [ETF] Entity Texture Features from 7.2.9 to 7.2.10. ([Changelog](https://modrinth.com/project/BVzZfTc1/version/LHoVj4ck))
+- Updated Argentum from 1.2.0 to 1.3.1. ([Changelog](https://modrinth.com/project/QRMV06RW/version/VJAbZpdz))
+- Updated Argentum Extras from 1.2.0 to 1.3.1. ([Changelog](https://modrinth.com/project/Tc8Lbsu7/version/NVK1yFUh))
+- Updated Better Screens from 4.1.0 to 4.1.1. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/dSC7qnMw))
+- Updated BetterGamma from 2.3.4 to 2.3.5. ([Changelog](https://modrinth.com/project/GbTwnB48/version/GLCkneHr))
+- Updated Cera from 1.2.0 to 1.3.1. ([Changelog](https://modrinth.com/project/z4ctq7MO/version/ud5ZTyZL))
+- Updated Collective from 9.0 to 9.1. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/cSlW8mXC))
+- Updated Custom Block Highlight (Outline / Overlay) from 2.96 to 2.97.
+- Updated Freelook from 2.3.5 to 3.0.0. ([Changelog](https://modrinth.com/project/S1v2ASLQ/version/NCazDuxQ))
+- Updated Optimized Block Entities from 1.2.16 to 1.2.19 on 1.21.11 and 26.1.2. ([Changelog](https://modrinth.com/project/AtOSAunf/version/WgsHBeGM))
+- Updated Optimized Block Entities from 1.2.17 to 1.2.18 on 26.2. ([Changelog](https://modrinth.com/project/AtOSAunf/version/8J3hrxZl))
+- Updated Polydium from 1.4.30 to 1.4.46 on 1.8.9. ([Changelog](https://modrinth.com/project/hbSfT032/version/fc4w5Vxb))
+- Updated Polydium from 1.4.44 to 1.4.46 on 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 and 26.4. ([Changelog](https://modrinth.com/project/hbSfT032/version/feHv9X64))
+- Updated PolyHitbox from 1.4.7 to 1.4.8. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/OVjys8ga))
+- Updated Skyboxify from 3.6.1 to 3.6.2. ([Changelog](https://modrinth.com/project/DWuwk8aA/version/7cI2kJyY))
+- Updated Tekst from 2.3.0 to 2.4.0.
 
 ## [2.0.685] - 2026-12-16
 
@@ -2093,7 +2116,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/7182af290f2c7a1c0f815ddec16feb68e5d2c400...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/156ced65e3101ab6825c26080c0e10461d8fe490...HEAD
+[2.0.690]: https://github.com/Polyfrost/DataStorageV2/compare/7182af290f2c7a1c0f815ddec16feb68e5d2c400...156ced65e3101ab6825c26080c0e10461d8fe490
 [2.0.685]: https://github.com/Polyfrost/DataStorageV2/compare/3cb52f729bbfeba62033263b91fbb6d0f4afa50f...7182af290f2c7a1c0f815ddec16feb68e5d2c400
 [2.0.677]: https://github.com/Polyfrost/DataStorageV2/compare/c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf...3cb52f729bbfeba62033263b91fbb6d0f4afa50f
 [2.0.676]: https://github.com/Polyfrost/DataStorageV2/compare/8b4be043028c041d247fb0ca71886e676fb19ca6...c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf
