@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.701] - 2026-12-17
+
 ### Added
 
 - Added Oof Mod, which plays a sound when you get a kill, die or win a game.
@@ -2167,7 +2169,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/62e8c26fa944057b2aaacae2e85a7b9ca9247f22...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2...HEAD
+[2.0.701]: https://github.com/Polyfrost/DataStorageV2/compare/62e8c26fa944057b2aaacae2e85a7b9ca9247f22...b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2
 [2.0.700]: https://github.com/Polyfrost/DataStorageV2/compare/9f7ce4282fbe297c41649ec495cfad9ae73310ce...62e8c26fa944057b2aaacae2e85a7b9ca9247f22
 [2.0.699]: https://github.com/Polyfrost/DataStorageV2/compare/f61aa712d5758eb043ee485d231bf39a034a714b...9f7ce4282fbe297c41649ec495cfad9ae73310ce
 [2.0.697]: https://github.com/Polyfrost/DataStorageV2/compare/b19f23bed35defe3d4500b7d53afe51c06386178...f61aa712d5758eb043ee485d231bf39a034a714b
