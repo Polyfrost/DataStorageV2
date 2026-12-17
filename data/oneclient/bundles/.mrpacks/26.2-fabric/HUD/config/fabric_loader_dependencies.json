@@ -1,1 +1,70 @@
-../../fabric_loader_dependencies.json
+{
+  "version": 1,
+  "overrides": {
+    "autobuild": {
+      "+breaks": {
+        "wwaypoints": "<0.9.2"
+      }
+    },
+    "centered-crosshair": {
+      "+breaks": {
+        "firstt": "*"
+      }
+    },
+    "cwb": {
+      "+breaks": {
+        "chloride": "*"
+      }
+    },
+    "entityculling": {
+      "+breaks": {
+        "fwa": "<=1.3.6"
+      }
+    },
+    "gnetum": {
+      "+breaks": {
+        "exordium": "*"
+      }
+    },
+    "idontwannascrollagain": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "itemphysiclite": {
+      "+breaks": {
+        "itemphysic": "*"
+      }
+    },
+    "ixeris": {
+      "+breaks": {
+        "rawinputbuffer": "*"
+      }
+    },
+    "nbtac": {
+      "+breaks": {
+        "nbt_ac": "*"
+      }
+    },
+    "packed_packs": {
+      "+breaks": {
+        "async-pack-scan": "<26.2.1"
+      }
+    },
+    "quick-pack": {
+      "+breaks": {
+        "caxton": "*"
+      }
+    },
+    "vmp": {
+      "+breaks": {
+        "voxyworldgenv3": "*"
+      }
+    },
+    "zfastnoise": {
+      "+breaks": {
+        "noisium": "*"
+      }
+    }
+  }
+}
