@@ -55,6 +55,11 @@ hash = "708ebcbf94b9784aaa9522d3d43253c021f2f1457c8e5538d9e7ebafbea40a71"
 metafile = true
 
 [[files]]
+file = "mods/custom-block-highlight.pw.toml"
+hash = "a6db8523b3dd25be45c5fec46f47a10d36c4351eb48520a2a38edaa8c81eec40"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "1fabd4b2a25c62e8bf06d71b7a78a53b09d71b6cdb9696265ba1c5513d9beabd"
 metafile = true

@@ -120,6 +120,11 @@ hash = "1ed524a206c4c60aee473c051380913dd6d1cd3040c802296e7aa6e8bdb4c81b"
 metafile = true
 
 [[files]]
+file = "mods/freelook-oneconfig.pw.toml"
+hash = "ae5e7a08553fcbc6902efcd33361678e379a22bf41bb11d3afb3c119598ff8f0"
+metafile = true
+
+[[files]]
 file = "mods/itemphysic-lite.pw.toml"
 hash = "9c75297eca6543aa41b9bd6b696e61725d841972aca96dea331177b062cc4471"
 metafile = true
@@ -297,6 +302,11 @@ metafile = true
 [[files]]
 file = "mods/tooltip-scroll.pw.toml"
 hash = "e5fae3d2c87c79da981a43b20ef5da28db0126510ee9a49c0fa7931a2e2d4063"
+metafile = true
+
+[[files]]
+file = "mods/ukulib.pw.toml"
+hash = "4fa2ad4d4e0315dca7966bbd480643280e62899fa6a7e8dfb096db51611013ae"
 metafile = true
 
 [[files]]
