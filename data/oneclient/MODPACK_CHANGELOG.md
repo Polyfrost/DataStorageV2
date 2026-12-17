@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.7.2 to 2.7.3. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/khLGQUkc))
+
 ### Removed
 
 - Removed Controlify and Iris from the 26.4.1 pack to prevent a crash while they update.
