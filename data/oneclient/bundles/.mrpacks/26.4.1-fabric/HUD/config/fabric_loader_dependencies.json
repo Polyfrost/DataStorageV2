@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "overrides": {
+    "centered-crosshair": {
+      "+breaks": {
+        "firstt": "*"
+      }
+    },
+    "controlling": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "debugify": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "detailabreconst": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "eclipseui": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "itemphysiclite": {
+      "+breaks": {
+        "itemphysic": "*"
+      }
+    },
+    "overlaytweaks": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "quick-pack": {
+      "+breaks": {
+        "caxton": "*"
+      }
+    },
+    "searchables": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "shieldstatus": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "skyboxify": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "sodium-extra": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "voicechat": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "walksylib": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
+    "wwaypoints": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    }
+  }
+}

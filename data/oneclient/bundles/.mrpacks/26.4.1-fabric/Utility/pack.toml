@@ -1,0 +1,22 @@
+name = "OneClient 26.4.1 Fabric [Utility]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = true
+category = "Utility"
+id = "utility-26.4.1-fabric"
+update-url = "oneclient/generated/utility-26.4.1-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "af94488abea89fedc6d424fb3addac81da0071e61a9b1ab078638142535ed784"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"
+
+[options]
+acceptable-game-versions = ["26.4"]

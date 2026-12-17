@@ -68,6 +68,7 @@
                 },
                 {
                     "minor_version": 4,
+                    "patch_version": 1,
                     "name": "Deep Freeze",
                     "art": "/oneclient/versions/art/Deep_Freeze.webp",
                     "loader": "fabric",
@@ -81,6 +82,11 @@
             "id": "2026-07-15-26.1-to-26.1.2-fabric",
             "from": { "mc_version": "26.1", "loader": "fabric" },
             "to": { "mc_version": "26.1.2" }
+        },
+        {
+            "id": "2026-12-17-26.4-to-26.4.1-fabric",
+            "from": { "mc_version": "26.4", "loader": "fabric" },
+            "to": { "mc_version": "26.4.1" }
         }
     ]
 }
