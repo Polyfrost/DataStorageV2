@@ -2,16 +2,16 @@ id = "S1v2ASLQ"
 enabled = true
 hidden = false
 name = "Freelook"
-filename = "freelook-2.3.5+mc26.1.jar"
+filename = "freelook-fabric-3.0.0+26.1.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/S1v2ASLQ/versions/b3oLF6z0/freelook-2.3.5%2Bmc26.1.jar"
+url = "https://cdn.modrinth.com/data/S1v2ASLQ/versions/pEBzX8YJ/freelook-fabric-3.0.0%2B26.1.jar"
 hash-format = "sha512"
-hash = "79977be33baeaaf7ce36fac7bcfd548a09ad9bb39dec03aadf5ca640cfeee33055ac58031219ec10136c0e1980fe2ee53c112d03768696670f265e13c2fc55fe"
+hash = "f69f48f068fde4dfd27c7188e715804086ecea01c5d30b60817b9b4682c7010c30e2cfb4656da59339dac87c9f54e05b4cc81685bec6cdb3929e602bf772d738"
 
 [update]
 [update.modrinth]
 mod-id = "S1v2ASLQ"
-version = "b3oLF6z0"
+version = "pEBzX8YJ"

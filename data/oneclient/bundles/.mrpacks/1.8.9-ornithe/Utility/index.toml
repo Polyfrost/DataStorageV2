@@ -6,7 +6,12 @@ hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
 
 [[files]]
 file = "mods/behindyou.pw.toml"
-hash = "415db7bd868a262f9c1fad66b40bc048653b5f8eafa9ca73789622de2fb1df30"
+hash = "b36b4aaf09433a79f1c9aaa8a5bda3a3343b4fae3bd2335478faf3d0fa361fed"
+metafile = true
+
+[[files]]
+file = "mods/bettergamma.pw.toml"
+hash = "2d6563ff6ca215ba51d9c5ad7a980da110f5157c2ff41c3430dbaf01db9379ae"
 metafile = true
 
 [[files]]
@@ -16,32 +21,27 @@ metafile = true
 
 [[files]]
 file = "mods/crashpatch.pw.toml"
-hash = "4f84f47645ec6165b70b438dc0a8ab4664bbc282361d28a17c47509bdba3d48e"
+hash = "f07c37e0c4140d235f61150f4caf77d3672b2b18fcd0d587fcb918a64f900317"
 metafile = true
 
 [[files]]
 file = "mods/custom-block-highlight.pw.toml"
-hash = "82390d021af2ef0d4c9e350923cc61ea3f8760a2f6d52b7a42e153e1f90a4445"
+hash = "9942e225ab5dee5a88522633ed40c28a85891d2ceb13e9b94168ad049052d65d"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "475aee3d954645ff83abc5dc3211da56e3cfda9d8c8bc32b069913d154e0d9bd"
-metafile = true
-
-[[files]]
-file = "mods/fullbright.pw.toml"
-hash = "125864fbde4ebcfb88ac036bc947491022783f2f68fac10cd25b17c1d8003611"
+hash = "54f7c8060d0a79b235623c558c8bc07c480ab8e2995cc866768e117705da8192"
 metafile = true
 
 [[files]]
 file = "mods/hitbox.pw.toml"
-hash = "bd5158c4009e94dc99eac8e907e66c22ca6d9ceec5dd79cb70ffdd1ce653d54b"
+hash = "34d0cea2637ded1c54c970deefb86e24eef0daac204714ee23aeda93992fc163"
 metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "d56c3df79f8413a07ae66c3a1e0cf1dff04217f78a678e51a425d900268c65f3"
+hash = "9dc798f3c91482766b233bc3ba1ca435643ad84dc31deb2b0d23488fe620d712"
 metafile = true
 
 [[files]]
@@ -51,22 +51,22 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "02d429534c40a83ce08d114f5897d3b51c7a1793f02e42766182b2380647adee"
+hash = "632c5fb4265e8d48ecec3be3b39942474bc1eb3b25b9c7ab694f3694deb125ff"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "cf5724c8c0b1435a74d5252a00a46eecf2aaac64c56242dee1cedc551d94566d"
+hash = "b693ddd063fd3a01c6d5a6697ab2b8016961ad70fb63a0d68fb94200fbd57dda"
 metafile = true
 
 [[files]]
 file = "mods/polysprint.pw.toml"
-hash = "0a62ca082b0d8c93b0cd17df696d97cfa581f1644eb5714931df8ce241d3f333"
+hash = "f9349271819c487d7cadd19b213daeab9c95bd68ac752c3c87d73d0a125ac588"
 metafile = true
 
 [[files]]
 file = "mods/pylon.pw.toml"
-hash = "a47e00cf91bcc5c561de3fba55081aca19d9c1db4561fe3581fa09090ce35152"
+hash = "d9663faeba424a226dbadfac6a412a6c356e7774ff3de1e8082d73d61c3877b9"
 metafile = true
 
 [[files]]
@@ -82,4 +82,9 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "f7e7b9258147726dd58e45218762a835e7d8310d27c908550b864f0ede395566"
+metafile = true
+
+[[files]]
+file = "mods/urchin-mod.pw.toml"
+hash = "7b2a5c2826245cb72117534817ef08ff069554f92778394f9c4e8c722f821796"
 metafile = true

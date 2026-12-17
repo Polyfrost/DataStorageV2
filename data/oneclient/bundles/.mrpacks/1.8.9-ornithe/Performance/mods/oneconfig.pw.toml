@@ -2,16 +2,16 @@ id = "AibBIVmj"
 enabled = true
 hidden = true
 name = "OneConfig"
-filename = "OneConfig-1.8.9-ornithe-1.9.5.jar"
+filename = "OneConfig-1.8.9-ornithe-1.12.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/AibBIVmj/versions/qX0lsG8i/OneConfig-1.8.9-ornithe-1.9.5.jar"
+url = "https://cdn.modrinth.com/data/AibBIVmj/versions/pAOVQ9ZH/OneConfig-1.8.9-ornithe-1.12.1.jar"
 hash-format = "sha512"
-hash = "54b5e1f14e0f4fe26d6f231ca21220f38379d2eb249d7bec0e20fe080556601d044b3cb38f5401a8adf98a4c5986568b01ea4049f7233ec75938689dfe40ed70"
+hash = "89637a1a17bbb03dbb4d8d0b115dfd59f5769ecb09ac355222f6755d8b1ffeaaac474864aae29d4ff1de32a5fcb34d26a01089db79d60ded533545d3e434a512"
 
 [update]
 [update.modrinth]
 mod-id = "AibBIVmj"
-version = "qX0lsG8i"
+version = "pAOVQ9ZH"

@@ -6,6 +6,467 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.691] - 2026-12-17
+
+### Added
+
+- Added uku's Armor HUD to the 26.4 bundles now that it supports 26.4.
+
+## [2.0.690] - 2026-12-17
+
+### Added
+
+- Added Freelook and Custom Block Highlight to the 26.4 bundles now that they support 26.4.
+
+### Changed
+
+- Updated OneConfig from 1.12.0 to 1.12.1. ([Changelog](https://modrinth.com/project/AibBIVmj/version/tkmhal4H))
+- Updated Poly+ (PolyPlus) from 2.7.1 to 2.7.2. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/BhrROkeN))
+- Updated [ETF] Entity Texture Features from 7.2.9 to 7.2.10. ([Changelog](https://modrinth.com/project/BVzZfTc1/version/LHoVj4ck))
+- Updated Argentum from 1.2.0 to 1.3.1. ([Changelog](https://modrinth.com/project/QRMV06RW/version/VJAbZpdz))
+- Updated Argentum Extras from 1.2.0 to 1.3.1. ([Changelog](https://modrinth.com/project/Tc8Lbsu7/version/NVK1yFUh))
+- Updated Better Screens from 4.1.0 to 4.1.1. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/dSC7qnMw))
+- Updated BetterGamma from 2.3.4 to 2.3.5. ([Changelog](https://modrinth.com/project/GbTwnB48/version/GLCkneHr))
+- Updated Cera from 1.2.0 to 1.3.1. ([Changelog](https://modrinth.com/project/z4ctq7MO/version/ud5ZTyZL))
+- Updated Collective from 9.0 to 9.1. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/cSlW8mXC))
+- Updated Custom Block Highlight (Outline / Overlay) from 2.96 to 2.97.
+- Updated Freelook from 2.3.5 to 3.0.0. ([Changelog](https://modrinth.com/project/S1v2ASLQ/version/NCazDuxQ))
+- Updated Optimized Block Entities from 1.2.16 to 1.2.19 on 1.21.11 and 26.1.2. ([Changelog](https://modrinth.com/project/AtOSAunf/version/WgsHBeGM))
+- Updated Optimized Block Entities from 1.2.17 to 1.2.18 on 26.2. ([Changelog](https://modrinth.com/project/AtOSAunf/version/8J3hrxZl))
+- Updated Polydium from 1.4.30 to 1.4.46 on 1.8.9. ([Changelog](https://modrinth.com/project/hbSfT032/version/fc4w5Vxb))
+- Updated Polydium from 1.4.44 to 1.4.46 on 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 and 26.4. ([Changelog](https://modrinth.com/project/hbSfT032/version/feHv9X64))
+- Updated PolyHitbox from 1.4.7 to 1.4.8. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/OVjys8ga))
+- Updated Skyboxify from 3.6.1 to 3.6.2. ([Changelog](https://modrinth.com/project/DWuwk8aA/version/7cI2kJyY))
+- Updated Tekst from 2.3.0 to 2.4.0.
+
+## [2.0.685] - 2026-12-16
+
+### Added
+
+- Added Fast Server Pings and wWaypoints to the 26.4 bundles now that they support 26.4.
+
+### Changed
+
+- Updated OneConfig from 1.11.2 to 1.12.0. ([Changelog](https://modrinth.com/project/AibBIVmj/version/3KEstDUD))
+- Updated CrashPatch from 2.3.1 to 2.3.3 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/nZ3E8WQz/version/O0yf8w59))
+- Updated CrashPatch from 2.3.2 to 2.3.3 on 26.4. ([Changelog](https://modrinth.com/project/nZ3E8WQz/version/VQf27eP8))
+- Updated Poly+ (PolyPlus) from 2.6.8 to 2.7.1. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/MiMbWxLY))
+- Updated VanillaHUD from 3.5.24 to 3.5.25. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/aJJInC68))
+- Updated ImmediatelyFast from 1.14.3 to 1.14.4 on 1.21.11. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/H6kGSQ5g))
+- Updated ImmediatelyFast from 1.15.3 to 1.15.4 on 26.1.2. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/5zROBArX))
+- Updated ImmediatelyFast from 1.16.5 to 1.16.6 on 26.2. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/PzdmDwx6))
+- Updated ImmediatelyFast from 1.17.1 to 1.17.2 on 26.3. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/T5V2fmpY))
+- Updated Architectury API from 23.1.2 to 23.2.3. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/EmS8mkF6))
+- Updated BetterGamma from 2.3.3 to 2.3.4. ([Changelog](https://modrinth.com/project/GbTwnB48/version/nQDG1V6O))
+- Updated Collective from 8.97 to 9.0. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/wwQHFRM6))
+- Updated Gnetum from 4.6.5 to 4.7.0. ([Changelog](https://modrinth.com/project/7MoE34WK/version/oUppEuoU))
+- Updated Hotwire from 0.9.7.6-beta.4 to 0.9.8.1-beta.3. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/4Ae7IIab))
+- Updated ItemPhysic Lite Config from 1.2.2 to 1.2.3. ([Changelog](https://modrinth.com/project/BngtDh26/version/1ZypERbD))
+- Updated Ixeris from 4.7.0 to 4.7.1. ([Changelog](https://modrinth.com/project/p8RJPJIC/version/NUWq00pf))
+- Updated Jade 🔍 from 26.4.1 to 26.4.2. ([Changelog](https://modrinth.com/project/nvQzSEkH/version/kLlEF7fh))
+- Updated Legacy WaveyCapes from 1.0.3 to 1.1.0. ([Changelog](https://modrinth.com/project/Hmd9emlf/version/JxNMEpSC))
+- Updated MidnightLib from 1.10.0 to 1.10.1. ([Changelog](https://modrinth.com/project/codAaoxh/version/n4pHdjGi))
+- Updated Optimized Block Entities from 1.2.17 to 1.2.18. ([Changelog](https://modrinth.com/project/AtOSAunf/version/hSDt36MV))
+- Updated OrnitheItemPhysicLite from 1.1.1 to 1.1.2. ([Changelog](https://modrinth.com/project/hEEywddE/version/hoSq7gXa))
+- Updated PolyCompose from 3.1.6 to 3.2.1. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/r6777ZRq))
+- Updated Polydium from 1.4.43 to 1.4.44. ([Changelog](https://modrinth.com/project/hbSfT032/version/YeW6konW))
+- Updated PolyHitbox from 1.4.5 to 1.4.7 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/LP2J3f9b))
+- Updated PolyHitbox from 1.4.6 to 1.4.7 on 26.4. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/uIjrOFSs))
+- Updated SkyBlock Item List from 0.0.25 to 0.0.26. ([Changelog](https://modrinth.com/project/OaKmV2nB/version/c6RcDXvl))
+- Updated Skyboxify from 3.6 to 3.6.1. ([Changelog](https://modrinth.com/project/DWuwk8aA/version/SMdevAv0))
+- Updated SkyHanni for Hypixel SkyBlock from 9.8.0 to 9.9.0. ([Changelog](https://modrinth.com/project/byNkmv5G/version/dJiF6aUe))
+- Updated Smooth Scrolling Refurbished from 1.11.0 to 1.11.1. ([Changelog](https://modrinth.com/project/trr0scVt/version/f1xAbVsF))
+- Updated wWaypoints from 0.9.1 to 0.9.2. ([Changelog](https://modrinth.com/project/eQke7g17/version/cVN1XEui))
+
+## [2.0.677] - 2026-12-14
+
+### Added
+
+- Added Gnetum to the 26.4 bundles now that it has a 26.4 build.
+
+## [2.0.676] - 2026-12-14
+
+### Added
+
+- Added Async Logger, ItemPhysic Lite, ItemPhysic Lite Config and MacOS Input Fixes to the 26.4 bundles now that they support 26.4.
+
+### Changed
+
+- Updated EvergreenHUD from 3.10.3 to 3.10.4. ([Changelog](https://modrinth.com/project/1yIQcc2b/version/E0AUgAqe))
+- Updated VanillaHUD from 3.5.22 to 3.5.24 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/PcYbIjF6))
+- Updated VanillaHUD from 3.5.23 to 3.5.24 on 26.4. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/8rY63KDl))
+- Updated Collective from 8.96 to 8.97. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/RHxU1CWH))
+- Updated Fabric API from 0.169.3 to 0.169.4. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/7GNp109z))
+- Updated ForgeCompat from 1.1.10 to 1.1.11. ([Changelog](https://modrinth.com/project/NKspqYSQ/version/5HBTqsUu))
+- Updated LambDynamicLights - Dynamic Lights from 4.14.0 to 4.14.1. ([Changelog](https://modrinth.com/project/yBW8D80W/version/i3VUuG4o))
+- Updated MacOS Input Fixes from 1.16 to 1.17. ([Changelog](https://modrinth.com/project/x9BrsVME/version/wW5NeSuJ))
+
+## [2.0.674] - 2026-12-13
+
+### Added
+
+- Added Remember My Txt to the 26.4 bundles now that it supports 26.4.
+
+## [2.0.673] - 2026-12-13
+
+### Added
+
+- Added No Chat Restrictions to the 26.4 bundles now that it has a 26.4 build.
+
+### Changed
+
+- Updated Better Screens from 2.1.1-hotfix.3 to 4.1.0 on 1.8.9. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/edPlqb4l))
+- Updated Better Screens from 4.0.5 to 4.1.0 on 1.21.11. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/i7pWxT3C))
+- Updated Better Screens from 4.0.6 to 4.1.0 on 26.3. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/Q9223fB5))
+- Updated Cloth Config API from 15.0.140 to 15.0.166 on 1.21.1.
+- Updated Cloth Config API from 21.11.153 to 21.11.169 on 1.21.11.
+- Updated Cloth Config API from 26.1.154 to 26.1.170 on 26.1.2.
+- Updated Cloth Config API from 26.2.155 to 26.2.171 on 26.2.
+- Updated Cloth Config API from 26.3.161 to 26.3.172 on 26.3.
+- Updated Cloth Config API from 26.4.162 to 26.4.173 on 26.4.
+- Updated Fabric API from 0.155.4 to 0.155.5 on 26.1.2. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/eWibLX0f))
+- Updated Fabric API from 0.161.1 to 0.161.2 on 26.2. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/DObWGuFb))
+- Updated Fabric API from 0.169.0 to 0.169.4 on 26.3. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/wlxCP3za))
+- Updated ModernFix-mVUS from 5.27.21-build.1 to 5.27.21-build.2 on 26.3.
+- Updated ModernFix-mVUS from 5.27.21-build.2 to 5.27.21-build.3 on 26.4.
+- Changed Render Tweaks from 2.5.0 to 2.4.1. ([Changelog](https://modrinth.com/project/1je3wJFn/version/oZMHFXte))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 6.0.0 to 6.0.1 on 1.21.11. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/1Zp2r6zw))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 7.0.0 to 7.0.1 on 26.1.2 and 26.2. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/RuObFGbA))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 8.0.0 to 8.1.0 on 26.3. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/EQRZPfUE))
+
+## [2.0.671] - 2026-12-13
+
+### Added
+
+- Added Better Screens and Sodium Shadowy Path Blocks to the 26.4 bundles now that they have 26.4 builds.
+
+## [2.0.670] - 2026-12-13
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.6.7 to 2.6.8. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/ll7Wu0qO))
+- Updated PolySprint from 1.3.6 to 1.3.8 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/i9xRThb3/version/Ysrep70N))
+- Updated PolySprint from 1.3.7 to 1.3.8 on 26.4. ([Changelog](https://modrinth.com/project/i9xRThb3/version/Khsykujd))
+- Updated Simple Voice Chat from 2.6.27 to 2.6.28. ([Changelog](https://modrinth.com/project/9eGKb6K1/version/jIagR3Ed))
+- Updated Collective from 8.94 to 8.96. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/wcRs9l06))
+- Updated Polydium from 1.4.42 to 1.4.43. ([Changelog](https://modrinth.com/project/hbSfT032/version/beZ36Qvn))
+- Updated Pylon from 0.3.2 to 0.3.3.
+- Updated Render Tweaks from 2.2.0-hotfix.1 to 2.2.1 on 1.8.9. ([Changelog](https://modrinth.com/project/1je3wJFn/version/37UZgubg))
+- Updated Render Tweaks from 2.4.0 to 2.5.0 on 1.21.11. ([Changelog](https://modrinth.com/project/1je3wJFn/version/g6vJdgfJ))
+- Updated Render Tweaks from 2.4.1 to 2.5.0 on 26.2, 26.3 and 26.4. ([Changelog](https://modrinth.com/project/1je3wJFn/version/vW5ojqf1))
+- Updated SkyBlock Profile Viewer from 1.10.0 to 1.10.1. ([Changelog](https://modrinth.com/project/8yqXwFLl/version/loJ11dCA))
+- Updated Urchin from 1.0.2 to 1.0.3.
+
+### Removed
+
+- Removed 1.21.10 from the version list for new instances, since it no longer has bundles. Move existing 1.21.10 instances to a supported version.
+
+## [2.0.669] - 2026-12-12
+
+### Added
+
+- Added FerriteCore, LootBeams and Skyboxify to the 26.4 bundles now that they have 26.4 builds.
+
+## [2.0.668] - 2026-12-12
+
+### Added
+
+- Added Shield Statuses, Shulker Box Tooltip and Smooth Scrolling Refurbished to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.6.6 to 2.6.7. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/fmleye9U))
+- Updated PolyNametag from 1.3.0 to 1.4.0 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/3JWFP18h))
+- Updated PolyNametag from 1.3.1 to 1.4.0 on 26.4. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/2qbWsMXl))
+- Updated Architectury API from 23.0.1 to 23.1.2. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/dTiVFud0))
+- Updated BetterGamma from 2.3.1 to 2.3.3. ([Changelog](https://modrinth.com/project/GbTwnB48/version/uiMh9OOx))
+- Updated Collective from 8.92 to 8.94 on 1.21.1, 26.1.2 and 26.3. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/37iurq40))
+- Updated Collective from 8.93 to 8.94 on 26.4. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/LzbOVn2Z))
+- Updated ForgeCompat from 1.1.9 to 1.1.10. ([Changelog](https://modrinth.com/project/NKspqYSQ/version/kwowku5d))
+- Updated Hotwire from 0.9.7.6-beta.3 to 0.9.7.6-beta.4. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/LlfNPhi8))
+- Updated PolyCompose from 3.1.5 to 3.1.6. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/IsPyOOVL))
+- Updated Tekst from 2.2.0 to 2.3.0.
+
+## [2.0.661] - 2026-12-11
+
+### Changed
+
+- Replaced Gamma Utils and PolyFullBright with BetterGamma on every Minecraft version. Fullbright no longer changes your brightness setting, it also lights up shader packs, and your old fullbright settings carry over the first time you launch.
+
+## [2.0.660] - 2026-12-11
+
+### Added
+
+- Added WalksyLib to the 26.4 bundles now that it has a 26.4 build.
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.6.2 to 2.6.6 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/nWvpNNRG))
+- Updated Poly+ (PolyPlus) from 2.6.3 to 2.6.6 on 26.4. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/2KhWXmtw))
+- Updated Favorita from 1.2.0 to 1.2.1. ([Changelog](https://modrinth.com/project/XLpX6IPW/version/rQKRkNRj))
+- Updated WalksyLib from 2.0.8 to 2.0.10. ([Changelog](https://modrinth.com/project/7P86n6Vg/version/cwevvH8Y))
+
+## [2.0.656] - 2026-12-11
+
+### Added
+
+- Added Favorita to the QoL bundle on every Minecraft version. It lets you lock inventory slots so you can't drop or move the items in them by accident.
+
+### Changed
+
+- Updated Controlify (Controller support) from 4.0.0 to 4.1.0. ([Changelog](https://modrinth.com/project/DOUdJVEm/version/1u3hz6Zk))
+- Updated Argentum from 1.1.2 to 1.2.0. ([Changelog](https://modrinth.com/project/QRMV06RW/version/qsl3OHJv))
+- Updated Argentum Extras from 1.1.2 to 1.2.0. ([Changelog](https://modrinth.com/project/Tc8Lbsu7/version/DKEqXEmr))
+- Updated Cera from 1.1.2 to 1.2.0. ([Changelog](https://modrinth.com/project/z4ctq7MO/version/rxbChkF8))
+- Updated Collective from 8.92 to 8.93. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/FZqxBTST))
+- Updated Jade 🔍 from 26.1.9 to 26.1.11. ([Changelog](https://modrinth.com/project/nvQzSEkH/version/Yo9xOce3))
+- Updated Mount Opacity from 1.2.8 to 1.2.9. ([Changelog](https://modrinth.com/project/ranjG9Zq/version/NWwLucpK))
+- Updated PolyCrosshair from 2.0.12 to 2.0.14 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/obfJASPU/version/ghsoOGWq))
+- Updated PolyCrosshair from 2.0.13 to 2.0.14 on 26.4. ([Changelog](https://modrinth.com/project/obfJASPU/version/QIYeAUh7))
+- Updated Polydium from 1.4.39 to 1.4.42 on 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/hbSfT032/version/gqCwIaF2))
+- Updated Polydium from 1.4.40 to 1.4.42 on 26.4. ([Changelog](https://modrinth.com/project/hbSfT032/version/LYxIuqyN))
+- Updated Slipstream from 0.1.0 to 0.2.0. ([Changelog](https://modrinth.com/project/XDGYMuZ6/version/lO79NMOH))
+
+## [2.0.652] - 2026-12-11
+
+### Added
+
+- Added MidnightLib, Mount Opacity, NBT Autocomplete, Resourceful Config, Structure Layout Optimizer and Tooltip Scroll to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated Mod Menu from 20.0.4 to 20.0.5 on 26.2. ([Changelog](https://modrinth.com/project/mOgUt4GM/version/tYTaNv6M))
+- Updated Mod Menu from 21.0.2 to 21.0.3 on 26.3. ([Changelog](https://modrinth.com/project/mOgUt4GM/version/l3vdx2pJ))
+- Updated Collective from 8.91 to 8.92. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/Cotdrdd2))
+- Updated Hotwire from 0.9.7.6-beta.2 to 0.9.7.6-beta.3. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/a9dFiejU))
+- Updated Iconographic from 1.0.0-beta.2 to 1.0.0-beta.7 on 26.2. ([Changelog](https://modrinth.com/project/jrPpQCNN/version/2ThPuuMa))
+- Updated Iconographic from 1.0.0-beta.6 to 1.0.0-beta.7 on 26.3. ([Changelog](https://modrinth.com/project/jrPpQCNN/version/QGHNqRYz))
+- Updated Tooltip Scroll from 1.5.3 to 1.6.0. ([Changelog](https://modrinth.com/project/wySVd6d8/version/M1CdP6uQ))
+
+## [2.0.648] - 2026-12-10
+
+### Added
+
+- Added Animatica Refabricated, Collective, Detail Armor Bar Reconstructed, EclipseUI, ModernFix-mVUS, Smooth Skies, UniLib and Very Many Players to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated 3D Skin Layers from 1.11.4 to 1.12.0. ([Changelog](https://modrinth.com/project/zV5r3pPn/version/Dt9uLOmM))
+- Updated Collective from 8.89 to 8.91. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/Nbv2npNd))
+- Updated Confirm Disconnect from 1.1.9 to 1.1.10. ([Changelog](https://modrinth.com/project/qyu2y7wG/version/Y7dH9YN1))
+- Updated Iris Shaders from 1.12.3 to 1.12.4. ([Changelog](https://modrinth.com/project/YL57xq9U/version/ZPKMScvh))
+- Updated Legacy Skyblock from 2.10.1 to 2.10.2. ([Changelog](https://modrinth.com/project/61aTg1r5/version/qSr8V8sr))
+- Updated Overlay Tweaks from 2.0.4-hotfix.1 to 2.0.5 on 1.21.11. ([Changelog](https://modrinth.com/project/wql2D9Gj/version/uDX97HsE))
+- Updated Overlay Tweaks from 2.0.4 to 2.0.5 on 26.3. ([Changelog](https://modrinth.com/project/wql2D9Gj/version/iz6DbwD2))
+- Updated Sarcio from 1.2.0 to 1.2.1. ([Changelog](https://modrinth.com/project/VIiRf1ei/version/hYWAFIpP))
+
+## [2.0.646] - 2026-12-10
+
+### Added
+
+- Added 3D Skin Layers, Confirm Disconnect, Controlling, Ixeris, Overlay Tweaks, Searchables and Text Placeholder API to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated Controlify (Controller support) from 3.5.3 to 4.0.0. ([Changelog](https://modrinth.com/project/DOUdJVEm/version/aldvcC5X))
+- Updated Zoomify (Zoom) from 2.17.0 to 2.17.2. ([Changelog](https://modrinth.com/project/w7ThoJFB/version/TmQ26dl5))
+- Updated AutoText from 0.1.1 to 0.1.2.
+- Updated Custom Scoreboard from 1.14.0 to 1.14.1. ([Changelog](https://modrinth.com/project/fpb5uaJt/version/M4deti2w))
+- Updated Fabric API from 0.169.2 to 0.169.3. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/QTMtwM7B))
+- Updated GLA from 1.1.3 to 1.2.0. ([Changelog](https://modrinth.com/project/I8Eiesvj/version/3y0lo8dU))
+- Updated Hotwire from 0.9.7.5-beta to 0.9.7.6-beta.2. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/PfbH8Nug))
+- Updated Ixeris from 4.6.11 to 4.7.0. ([Changelog](https://modrinth.com/project/p8RJPJIC/version/ZCwnMaxu))
+- Updated Render Tweaks from 2.4.0 to 2.4.1. ([Changelog](https://modrinth.com/project/1je3wJFn/version/oZMHFXte))
+- Updated Screencapper from 2.3.0 to 2.4.1. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/BxCYNzA7))
+
+## [2.0.642] - 2026-12-09
+
+### Changed
+
+- Updated Screencapper from 2.4.0 to 2.4.1 on 26.4. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/Ut8kD1JA))
+- Updated Screencapper from 2.3.0 to 2.4.1 on 1.8.9, 1.21.1, 1.21.10, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/BxCYNzA7))
+
+## [2.0.641] - 2026-12-09
+
+### Added
+
+- Added Chat Block, Screencapper and Windows Priority Boost to the 26.4 bundles now that they have 26.4 builds.
+
+## [2.0.639] - 2026-12-09
+
+### Added
+
+- Added Cloth Config, Debugify, Gamma Utils, Render Tweaks, Status Effect Bars and Zoomify to the 26.4 bundles now that they have 26.4 builds.
+
+### Changed
+
+- Updated Packed Packs from 2.5.0 to 2.5.1. ([Changelog](https://modrinth.com/project/8Pq6Exn2/version/ZZ3BTQw6))
+
+## [2.0.638] - 2026-12-09
+
+### Added
+
+- Added Minecraft 26.4 (Deep Freeze) on Fabric. Mods are added as their authors publish 26.4 builds.
+
+### Changed
+
+- Updated OneConfig from 1.10.4 to 1.11.2 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/AibBIVmj/version/bLwmVvHA))
+- Updated OneConfig from 1.10.4 to 1.11.0 on 1.21.10. ([Changelog](https://modrinth.com/project/AibBIVmj/version/onTPRyFa))
+- Updated EvergreenHUD from 3.10.2 to 3.10.3. ([Changelog](https://modrinth.com/project/1yIQcc2b/version/cpDZsJun))
+- Updated OverflowParticles from 1.2.8 to 1.2.9. ([Changelog](https://modrinth.com/project/61g97TVF/version/IkqJKwSO))
+- Updated Poly+ (PolyPlus) from 2.5.4 to 2.6.2 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/HnBuzrzN))
+- Updated Poly+ (PolyPlus) from 2.5.4 to 2.6.1 on 1.21.10. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/MTa3dR1x))
+- Updated Sodium from 0.8.13 to 0.8.15 on 1.21.1. ([Changelog](https://modrinth.com/project/AANobbMI/version/P6SEPTir))
+- Updated Sodium from 0.8.14 to 0.8.15 on 1.21.11. ([Changelog](https://modrinth.com/project/AANobbMI/version/YDluZZCl))
+- Updated Sodium from 0.9.2 to 0.9.4 on 26.3. ([Changelog](https://modrinth.com/project/AANobbMI/version/WpLMZKBh))
+- Updated Lithium from 0.26.4 to 0.26.6. ([Changelog](https://modrinth.com/project/gvQqBUqZ/version/W9og9eYF))
+- Updated Entity Culling from 1.12.2 to 1.12.3. ([Changelog](https://modrinth.com/project/NNAgCjsB/version/GhNW7PQ9))
+- Updated SkyOcean from 1.18.2 to 1.19.0. ([Changelog](https://modrinth.com/project/dIczrQAR/version/hlw0Lo2H))
+- Updated [EMF] Entity Model Features from 3.3.15 to 3.3.16. ([Changelog](https://modrinth.com/project/4I1XuqiY/version/GVxY2L5M))
+- Updated [ETF] Entity Texture Features from 7.2.8 to 7.2.9. ([Changelog](https://modrinth.com/project/BVzZfTc1/version/vkh5x5qi))
+- Updated Argentum from 1.1.0 to 1.1.2. ([Changelog](https://modrinth.com/project/QRMV06RW/version/H3ai4KE8))
+- Updated Argentum Extras from 1.1.0 to 1.1.2. ([Changelog](https://modrinth.com/project/Tc8Lbsu7/version/XE9qje7T))
+- Updated BehindYouV3 from 3.5.2 to 3.5.3. ([Changelog](https://modrinth.com/project/sAFPANmp/version/NVQgcixb))
+- Updated Better Screens from 4.0.4 to 4.0.5 on 1.21.11. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/boPxQoML))
+- Updated Better Screens from 4.0.4 to 4.0.6 on 26.3. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/eVRUQyUx))
+- Updated Better Statistics Screen from 5.9.0 to 5.10.0. ([Changelog](https://modrinth.com/project/n6PXGAoM/version/ToZHtO1f))
+- Updated Blur from 6.3.5 to 6.3.7. ([Changelog](https://modrinth.com/project/DAQQfcTq/version/pxmV1mh9))
+- Updated BSL Shaders from 10.1.8 to 10.1.9.
+- Updated Cera from 1.1.0 to 1.1.2. ([Changelog](https://modrinth.com/project/z4ctq7MO/version/TQFMDjSH))
+- Updated Chat Block from 1.8.1 to 1.8.2. ([Changelog](https://modrinth.com/project/aMcWnMHI/version/NiJYADHu))
+- Updated Collective from 8.88 to 8.89. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/ZCSR6kTO))
+- Updated ColorSaturation from 1.3.4 to 1.3.5. ([Changelog](https://modrinth.com/project/fLNnSWgM/version/GrCA8VCU))
+- Updated Complementary Shaders - Reimagined from r5.10 to r5.10.1. ([Changelog](https://modrinth.com/project/HVnmMxH1/version/fokAwHpM))
+- Updated Complementary Shaders - Unbound from r5.10 to r5.10.1. ([Changelog](https://modrinth.com/project/R6NEzAwj/version/6R8q1g3h))
+- Updated Custom Scoreboard from 1.13.2 to 1.14.0. ([Changelog](https://modrinth.com/project/fpb5uaJt/version/5PEps26W))
+- Updated Fabric API from 0.116.18 to 0.116.19 on 1.21.1. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/xAFIszFy))
+- Updated Fabric API from 0.141.6 to 0.141.7 on 1.21.11. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/aBAd8A8F))
+- Updated Fabric API from 0.155.3 to 0.155.4 on 26.1.2. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/1Tj1Vv5F))
+- Updated Fabric API from 0.161.0 to 0.161.1 on 26.2. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/cSTVVyPF))
+- Updated Fabric API from 0.168.0 to 0.169.0 on 26.3. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/nhe4QKNC))
+- Updated Gamma Utils (Fullbright) from 3.2.2 to 3.2.3. ([Changelog](https://modrinth.com/project/wdLuzzEP/version/23ioFWTR))
+- Updated GLA from 1.1.2 to 1.1.3. ([Changelog](https://modrinth.com/project/I8Eiesvj/version/rO6wdSTI))
+- Updated Hotwire from 0.9.7.2-beta to 0.9.7.5-beta. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/paAs3M7m))
+- Updated HyBedWars from 1.2.2 to 1.2.3. ([Changelog](https://modrinth.com/project/PpCuCnXh/version/eoLUgreR))
+- Updated HyBridge from 1.0.1 to 1.0.3. ([Changelog](https://modrinth.com/project/TdlcEuAc/version/o8fJ9H0o))
+- Updated HyInfo from 3.3.1 to 3.3.2. ([Changelog](https://modrinth.com/project/4dNGXeZO/version/xo53eIeA))
+- Updated HyLobby from 1.0.6 to 1.0.7. ([Changelog](https://modrinth.com/project/eyD1lgpB/version/5vPyGMWA))
+- Updated Hypixel SkyBlock Legacy from 2.2.0 to 2.3.0. ([Changelog](https://modrinth.com/project/eiWiefXD/version/62hIAVwR))
+- Updated Iris Shaders from 1.11.7 to 1.12.3. ([Changelog](https://modrinth.com/project/YL57xq9U/version/fvZhQOqk))
+- Updated ItemPhysic Lite Config from 1.1.2 to 1.2.2. ([Changelog](https://modrinth.com/project/BngtDh26/version/XOQwmgny))
+- Updated LambdaBetterGrass from 2.9.0 to 2.9.1. ([Changelog](https://modrinth.com/project/2Uev7LdA/version/mPuFFZGd))
+- Updated LambDynamicLights - Dynamic Lights from 4.8.11 to 4.8.12 on 1.21.1. ([Changelog](https://modrinth.com/project/yBW8D80W/version/bOIG2u1l))
+- Updated LambDynamicLights - Dynamic Lights from 4.11.2 to 4.11.3 on 26.1.2. ([Changelog](https://modrinth.com/project/yBW8D80W/version/N0qXWn6w))
+- Updated LambDynamicLights - Dynamic Lights from 4.12.4 to 4.12.5 on 26.2. ([Changelog](https://modrinth.com/project/yBW8D80W/version/mE0BPty8))
+- Updated LambDynamicLights - Dynamic Lights from 4.13.0 to 4.13.1 on 26.3. ([Changelog](https://modrinth.com/project/yBW8D80W/version/psn1Sf1S))
+- Updated ModernFix-mVUS from 5.27.19-build.1 to 5.27.21-build.1 on 26.1.2.
+- Updated ModernFix-mVUS from 5.27.19-build.2 to 5.27.21-build.1 on 26.2.
+- Updated ModernFix-mVUS from 5.27.20-build.2 to 5.27.21-build.1 on 26.3.
+- Updated Optimized Block Entities from 1.2.16 to 1.2.17. ([Changelog](https://modrinth.com/project/AtOSAunf/version/UoRE9e4a))
+- Updated Packed Packs from 2.4.0 to 2.5.0. ([Changelog](https://modrinth.com/project/8Pq6Exn2/version/Zc3v6mJN))
+- Updated PolyCompose from 3.1.2 to 3.1.5 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/m4uSNYKb))
+- Updated PolyCompose from 3.1.2 to 3.1.3 on 1.21.10. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/VMuwXm16))
+- Updated Polydium from 1.4.23 to 1.4.30 on 1.8.9. ([Changelog](https://modrinth.com/project/hbSfT032/version/OPsC6SL4))
+- Updated Polydium from 1.4.29 to 1.4.39 on 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/hbSfT032/version/vYOZeb15))
+- Updated Polydium from 1.4.29 to 1.4.33 on 1.21.10. ([Changelog](https://modrinth.com/project/hbSfT032/version/OniUZP5f))
+- Updated Pylon from 0.3.0 to 0.3.2.
+- Updated Render Tweaks from 2.3.0 to 2.4.0. ([Changelog](https://modrinth.com/project/1je3wJFn/version/aXilFfRO))
+- Updated Resourcify from 1.8.7 to 1.8.8. ([Changelog](https://modrinth.com/project/RLzHAoZe/version/jOSph1PB))
+- Updated SkyHanni for Hypixel SkyBlock from 9.6.0 to 9.8.0. ([Changelog](https://modrinth.com/project/byNkmv5G/version/iZCjBtg3))
+- Updated Sodium Extra from 0.9.5 to 0.9.7 on 1.21.1 and 26.3. ([Changelog](https://modrinth.com/project/PtjYWJkn/version/x7dhlTg5))
+- Updated Sodium Extra from 0.9.5 to 0.9.6 on 1.21.11. ([Changelog](https://modrinth.com/project/PtjYWJkn/version/FHJKuXxl))
+- Updated spark from 1.10.187 to 1.10.199. ([Changelog](https://modrinth.com/project/l6YH9Als/version/9no1HuPN))
+- Updated TCDCommons API from 5.9.1 to 5.10.0. ([Changelog](https://modrinth.com/project/Eldc1g37/version/Ux3EBNKE))
+- Updated Tekst from 2.0.0 to 2.2.0.
+- Updated Urchin from 1.0.1 to 1.0.2.
+- Updated WalksyLib from 2.0.7 to 2.0.8. ([Changelog](https://modrinth.com/project/7P86n6Vg/version/9HU21xrM))
+- Updated YetAnotherConfigLib (YACL) from 3.9.7 to 3.9.12. ([Changelog](https://modrinth.com/project/1eAoo2KR/version/GAdyZJj9))
+
+## [2.0.618] - 2026-12-04
+
+### Added
+
+- Added Tekst to the Performance bundle on 1.21.10 and newer.
+
+### Changed
+
+- Updated OneConfig from 1.8.0 to 1.10.4. ([Changelog](https://modrinth.com/project/AibBIVmj/version/y34ihcZy))
+- Updated Chatting from 3.2.7 to 3.2.8. ([Changelog](https://modrinth.com/project/8pJYUDNi/version/xCWOdQ4Y))
+- Updated CrashPatch from 2.2.5 to 2.3.1. ([Changelog](https://modrinth.com/project/nZ3E8WQz/version/n0uiygOk))
+- Updated EvergreenHUD from 3.9.19 to 3.10.2. ([Changelog](https://modrinth.com/project/1yIQcc2b/version/GCzZq5ZN))
+- Updated OverflowParticles from 1.2.6 to 1.2.8. ([Changelog](https://modrinth.com/project/61g97TVF/version/sFfaTLfm))
+- Updated Poly+ (PolyPlus) from 2.2.0 to 2.5.4. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/6kwyYpNH))
+- Updated PolyNametag from 1.2.6 to 1.3.0. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/vYiqxyhT))
+- Updated PolySprint from 1.3.5 to 1.3.6. ([Changelog](https://modrinth.com/project/i9xRThb3/version/mydr5cU5))
+- Updated PolyTime from 1.3.4 to 1.3.5. ([Changelog](https://modrinth.com/project/m3kNp1iP/version/XrJ1WF4I))
+- Updated PolyWeather from 1.3.2 to 1.3.3. ([Changelog](https://modrinth.com/project/r8Cr8YRg/version/mgHbOoyo))
+- Updated Redaction from 2.1.2 to 2.2.0. ([Changelog](https://modrinth.com/project/Gapz72zt/version/44nr4Fma))
+- Updated VanillaHUD from 3.5.10 to 3.5.22. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/oYBijrNC))
+- Updated Entity Culling from 1.12.1 to 1.12.2. ([Changelog](https://modrinth.com/project/NNAgCjsB/version/42iHT1ru))
+- Updated Mod Menu from 20.0.3 to 20.0.4 on 26.2. ([Changelog](https://modrinth.com/project/mOgUt4GM/version/6Y7arWuG))
+- Updated Mod Menu from 21.0.1 to 21.0.2 on 26.3. ([Changelog](https://modrinth.com/project/mOgUt4GM/version/Gu63yAGP))
+- Updated SkyCubed from 1.10.0 to 1.10.1.1. ([Changelog](https://modrinth.com/project/znwUKvZc/version/ShOCzqw9))
+- Updated Catharsis from 1.0.0-beta.22 to 1.0.0-beta.23. ([Changelog](https://modrinth.com/project/fc4wBpRx/version/EMN41BXt))
+- Updated [EMF] Entity Model Features from 3.3.12 to 3.3.15. ([Changelog](https://modrinth.com/project/4I1XuqiY/version/nFpkhGzf))
+- Updated [ETF] Entity Texture Features from 7.2.7 to 7.2.8. ([Changelog](https://modrinth.com/project/BVzZfTc1/version/tQx5oshc))
+- Updated Architectury API from 20.1.18 to 20.2.19 on 26.1.2. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/mdKWkQZP))
+- Updated Architectury API from 21.1.13 to 21.2.14 on 26.2. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/h0lxxX0G))
+- Updated Architectury API from 22.0.6 to 22.1.7 on 26.3. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/BqvOgTp1))
+- Updated Argentum from 1.0.3-beta.13 to 1.1.0. ([Changelog](https://modrinth.com/project/QRMV06RW/version/A9Knvoc8))
+- Updated Argentum Extras from 1.0.3-beta.13 to 1.1.0. ([Changelog](https://modrinth.com/project/Tc8Lbsu7/version/CRLbcslU))
+- Updated AutoText from 0.1.0 to 0.1.1.
+- Updated Better Statistics Screen from 5.8.0 to 5.9.0. ([Changelog](https://modrinth.com/project/n6PXGAoM/version/9klmjAbK))
+- Updated Cera from 1.0.3-beta.13 to 1.1.0. ([Changelog](https://modrinth.com/project/z4ctq7MO/version/lrgHqAdX))
+- Updated Chat Block from 1.8.0 to 1.8.1. ([Changelog](https://modrinth.com/project/aMcWnMHI/version/e7haKw5l))
+- Updated ChatTweaks from 1.2.4 to 1.2.5. ([Changelog](https://modrinth.com/project/8LNT47ZH/version/vi3qz5HH))
+- Updated Cloth Config API from 26.3.159 to 26.3.161.
+- Updated Collective from 8.87 to 8.88. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/8HffVXqM))
+- Updated ColorSaturation from 1.3.3 to 1.3.4. ([Changelog](https://modrinth.com/project/fLNnSWgM/version/69xK24AD))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.0-alpha.0.75 to 0.4.0-alpha.0.78 on 26.1.2. ([Changelog](https://modrinth.com/project/VSNURh3q/version/EvkQdUa2))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.2-alpha.0.71 to 0.4.2-alpha.0.73 on 26.2. ([Changelog](https://modrinth.com/project/VSNURh3q/version/LUiKaxGQ))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.2-alpha.0.121 to 0.4.2-alpha.0.126 on 26.3. ([Changelog](https://modrinth.com/project/VSNURh3q/version/uJXIGMNg))
+- Updated Controlling from 19.0.5 to 19.0.7. ([Changelog](https://modrinth.com/project/xv94TkTM/version/MlF11VHz))
+- Updated Cull Fewer Leaves from 1.1.2 to 1.1.3. ([Changelog](https://modrinth.com/project/alhWWxax/version/i9qer0In))
+- Updated Custom Block Highlight (Outline / Overlay) from 2.93.1 to 2.96 on 1.8.9. ([Changelog](https://modrinth.com/project/Eps2maQC/version/7HfkJpwa))
+- Updated Custom Block Highlight (Outline / Overlay) from 2.93 to 2.96 on 1.21.1, 1.21.10, 1.21.11, 26.1.2, 26.2 and 26.3.
+- Updated Fabric API from 0.166.2 to 0.168.0. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/MkVuWdxf))
+- Updated Fabric Language Kotlin from kotlin.2.4.21 to kotlin.2.5.0. ([Changelog](https://modrinth.com/project/Ha28R6CL/version/5gm6MHc3))
+- Updated Fabric Language Kotlin from 1.14.2 to 1.14.4.
+- Updated Flashback from 0.43.6 to 0.50.0. ([Changelog](https://modrinth.com/project/4das1Fjq/version/U1mfuj15))
+- Updated ForgeCompat from 1.1.5 to 1.1.9. ([Changelog](https://modrinth.com/project/NKspqYSQ/version/igbGnrXf))
+- Updated Freelook from 2.3.3 to 2.3.5. ([Changelog](https://modrinth.com/project/S1v2ASLQ/version/gN4WQwho))
+- Updated FullBright from 1.1.2 to 1.1.3. ([Changelog](https://modrinth.com/project/p6m1u5Bu/version/4GZN7VYU))
+- Updated GlintColorizer from 3.0.3 to 3.0.5. ([Changelog](https://modrinth.com/project/SevsTfWN/version/lNClbgsO))
+- Updated HyBedWars from 1.1.2 to 1.2.2. ([Changelog](https://modrinth.com/project/PpCuCnXh/version/PjRjTMxH))
+- Updated HyChatter from 1.0.1 to 1.1.3. ([Changelog](https://modrinth.com/project/Kgbfmh7g/version/XR7Uy22G))
+- Updated HyInfo from 3.1.0 to 3.3.1. ([Changelog](https://modrinth.com/project/4dNGXeZO/version/vAGlnqcb))
+- Updated HyLobby from 1.0.2 to 1.0.6. ([Changelog](https://modrinth.com/project/eyD1lgpB/version/4NOhaJES))
+- Updated Hypixel Mod API from 1.0.2 to 1.0.3. ([Changelog](https://modrinth.com/project/1A2mKfBx/version/9AogwMDM))
+- Updated Legacy SkinLayers from 1.0.1 to 1.0.2. ([Changelog](https://modrinth.com/project/Ni3Wk7yd/version/41fJ1MLQ))
+- Updated Legacy Skyblock from 2.10.0 to 2.10.1. ([Changelog](https://modrinth.com/project/61aTg1r5/version/6klk1RPc))
+- Updated Legacy WaveyCapes from 1.0.1 to 1.0.3. ([Changelog](https://modrinth.com/project/Hmd9emlf/version/hUdkyzlL))
+- Updated LibJF from 26.3.1 to 26.3.2. ([Changelog](https://modrinth.com/project/WKwQAwke/version/vUThiK23))
+- Updated Mount Opacity from 1.2.1 to 1.2.8 on 1.21.11. ([Changelog](https://modrinth.com/project/ranjG9Zq/version/pbhV1hU3))
+- Updated Mount Opacity from 1.2.5 to 1.2.8 on 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/ranjG9Zq/version/4RqKGTs1))
+- Updated Optimized Block Entities from 1.2.9 to 1.2.16 on 1.21.1. ([Changelog](https://modrinth.com/project/AtOSAunf/version/OKlXqy9M))
+- Updated Optimized Block Entities from 1.2.12 to 1.2.16 on 1.21.10, 1.21.11, 26.1.2 and 26.2. ([Changelog](https://modrinth.com/project/AtOSAunf/version/dNFMaXTO))
+- Updated Optimized Block Entities from 1.2.12 to 1.2.17 on 26.3. ([Changelog](https://modrinth.com/project/AtOSAunf/version/pmQRQFwZ))
+- Updated OverflowAnimations from 5.1.11 to 5.1.13. ([Changelog](https://modrinth.com/project/4Hfmgaef/version/9Ao3PMG5))
+- Updated PolyCrosshair from 2.0.10 to 2.0.12. ([Changelog](https://modrinth.com/project/obfJASPU/version/KeGPMqOl))
+- Updated Polydium from 1.4.19 to 1.4.29. ([Changelog](https://modrinth.com/project/hbSfT032/version/CnX9CR1f))
+- Updated PolyHitbox from 1.4.3 to 1.4.5. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/joQlgc2h))
+- Updated PolyZoom from 1.0.3 to 1.0.4. ([Changelog](https://modrinth.com/project/KRkUREPv/version/575JOMpG))
+- Updated Pylon from 0.2.8 to 0.3.0.
+- Updated quick pack from 1.5.1 to 1.5.2. ([Changelog](https://modrinth.com/project/pSISfJ4O/version/yxxSBFPA))
+- Updated Render Tweaks from 2.2.0 to 2.3.0. ([Changelog](https://modrinth.com/project/1je3wJFn/version/XbkOZbeT))
+- Changed Sarcio from 1.2.0-beta.1 to 1.2.0. ([Changelog](https://modrinth.com/project/VIiRf1ei/version/9ORhjcez))
+- Updated Screencapper from 2.1.2 to 2.3.0. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/qtPnJ5vg))
+- Updated Skyblock Overhaul (SBO) from 0.7.1 to 0.8.0. ([Changelog](https://modrinth.com/project/9lBqVbQF/version/W97B8R7q))
+- Updated SkyHanni for Hypixel SkyBlock from 9.5.0 to 9.6.0. ([Changelog](https://modrinth.com/project/byNkmv5G/version/fqIugDS5))
+- Updated TCDCommons API from 5.8.0 to 5.9.1. ([Changelog](https://modrinth.com/project/Eldc1g37/version/gXEcThmZ))
+- Updated WalksyLib from 2.0.5 to 2.0.7. ([Changelog](https://modrinth.com/project/7P86n6Vg/version/PfFrL55n))
+- Updated wWaypoints from 0.9.0 to 0.9.1. ([Changelog](https://modrinth.com/project/eQke7g17/version/pBrcJcG2))
+
 ## [2.0.557] - 2026-11-19
 
 ### Added
@@ -1661,7 +2122,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/7a50fc665da2d1d2acaccef7ab3b9bb09d7a7371...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/4955158d8a57018d38b687000fc57a727dbfb603...HEAD
+[2.0.691]: https://github.com/Polyfrost/DataStorageV2/compare/156ced65e3101ab6825c26080c0e10461d8fe490...4955158d8a57018d38b687000fc57a727dbfb603
+[2.0.690]: https://github.com/Polyfrost/DataStorageV2/compare/7182af290f2c7a1c0f815ddec16feb68e5d2c400...156ced65e3101ab6825c26080c0e10461d8fe490
+[2.0.685]: https://github.com/Polyfrost/DataStorageV2/compare/3cb52f729bbfeba62033263b91fbb6d0f4afa50f...7182af290f2c7a1c0f815ddec16feb68e5d2c400
+[2.0.677]: https://github.com/Polyfrost/DataStorageV2/compare/c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf...3cb52f729bbfeba62033263b91fbb6d0f4afa50f
+[2.0.676]: https://github.com/Polyfrost/DataStorageV2/compare/8b4be043028c041d247fb0ca71886e676fb19ca6...c8e48e1aaa5ff096f6fe70eb9e0babf9d411f7bf
+[2.0.674]: https://github.com/Polyfrost/DataStorageV2/compare/f5781b6e50205cbffbe244869e2341848cc05173...8b4be043028c041d247fb0ca71886e676fb19ca6
+[2.0.673]: https://github.com/Polyfrost/DataStorageV2/compare/0a60757331aa7d30198d555252d39c87c91f1aaa...f5781b6e50205cbffbe244869e2341848cc05173
+[2.0.671]: https://github.com/Polyfrost/DataStorageV2/compare/e70ab190e2d0421b141589ab08f5edc625d7c070...0a60757331aa7d30198d555252d39c87c91f1aaa
+[2.0.670]: https://github.com/Polyfrost/DataStorageV2/compare/dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122...e70ab190e2d0421b141589ab08f5edc625d7c070
+[2.0.669]: https://github.com/Polyfrost/DataStorageV2/compare/38992e4019cb7be814ed2b709d88a606c16706d2...dd19e0fd1c856e660a77a9aa1d9c0ef914fc7122
+[2.0.668]: https://github.com/Polyfrost/DataStorageV2/compare/414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb...38992e4019cb7be814ed2b709d88a606c16706d2
+[2.0.661]: https://github.com/Polyfrost/DataStorageV2/compare/9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8...414baa824c7cfd6a6b9deb9f44423dba4dcf1ceb
+[2.0.660]: https://github.com/Polyfrost/DataStorageV2/compare/805a1affe938ba4fe3248f89a8ce0e5d08c28242...9b5b7f1afb34b7241f5569d4705d7fbf371e7ea8
+[2.0.656]: https://github.com/Polyfrost/DataStorageV2/compare/d114f357ad4cd114e4366ea94155204c816e37a1...805a1affe938ba4fe3248f89a8ce0e5d08c28242
+[2.0.652]: https://github.com/Polyfrost/DataStorageV2/compare/c34580873ead7dcd2b59ba87a004ec91debc23fd...d114f357ad4cd114e4366ea94155204c816e37a1
+[2.0.648]: https://github.com/Polyfrost/DataStorageV2/compare/7a93c04078098e2993e6c32990c9c540ef64dd5f...c34580873ead7dcd2b59ba87a004ec91debc23fd
+[2.0.646]: https://github.com/Polyfrost/DataStorageV2/compare/0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2...7a93c04078098e2993e6c32990c9c540ef64dd5f
+[2.0.642]: https://github.com/Polyfrost/DataStorageV2/compare/b12816382a0821438373893eb04f0446ce32a025...0ca16ed3f66e2f3e157b504a66e899b0ec2dedb2
+[2.0.641]: https://github.com/Polyfrost/DataStorageV2/compare/e0e2293b121e372e630fa113df3533b31029f94e...b12816382a0821438373893eb04f0446ce32a025
+[2.0.639]: https://github.com/Polyfrost/DataStorageV2/compare/ebfa0ac7feb72b1dd2e343af79e874dbaba11500...e0e2293b121e372e630fa113df3533b31029f94e
+[2.0.638]: https://github.com/Polyfrost/DataStorageV2/compare/ccc3afef848ac43902de0b342e3058508f861a8c...ebfa0ac7feb72b1dd2e343af79e874dbaba11500
+[2.0.618]: https://github.com/Polyfrost/DataStorageV2/compare/7a50fc665da2d1d2acaccef7ab3b9bb09d7a7371...ccc3afef848ac43902de0b342e3058508f861a8c
 [2.0.557]: https://github.com/Polyfrost/DataStorageV2/compare/5db7fb6e8373fcdd50a7d1bbc64f7dc8ff168f4e...7a50fc665da2d1d2acaccef7ab3b9bb09d7a7371
 [2.0.542]: https://github.com/Polyfrost/DataStorageV2/compare/33cccc8010f739efc198a5c7a24d4271b8acd1ee...5db7fb6e8373fcdd50a7d1bbc64f7dc8ff168f4e
 [2.0.523]: https://github.com/Polyfrost/DataStorageV2/compare/9b94c7b7dd18f727912083ebbb9f0b776fec0f2a...33cccc8010f739efc198a5c7a24d4271b8acd1ee

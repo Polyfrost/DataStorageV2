@@ -1,0 +1,16 @@
+id = "Si9Uim4y"
+enabled = true
+hidden = false
+name = "Detail Armor Bar Reconstructed"
+filename = "DetailArmorBarReconstructed-5.3.3-beta.1-26.4-rc-1-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Si9Uim4y/versions/msgDMTJi/DetailArmorBarReconstructed-5.3.3-beta.1-26.4-rc-1-fabric.jar"
+hash-format = "sha512"
+hash = "39587a148664cd465575bb7b8b287ff3bfb674ef0be22c54c2b74de878bbfd59b64463d8a3e71f192c430ddd48c9d1c718cc0d9695c90f169a0e4761a6335486"
+
+[update]
+[update.modrinth]
+mod-id = "Si9Uim4y"
+version = "msgDMTJi"

@@ -2,16 +2,16 @@ id = "p8RJPJIC"
 enabled = true
 hidden = false
 name = "Ixeris"
-filename = "Ixeris-4.6.11+1.21.11-fabric.jar"
+filename = "Ixeris-4.7.1+1.21.11-fabric.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/RZsBMOEB/Ixeris-4.6.11%2B1.21.11-fabric.jar"
+url = "https://cdn.modrinth.com/data/p8RJPJIC/versions/MP0R3Y33/Ixeris-4.7.1%2B1.21.11-fabric.jar"
 hash-format = "sha512"
-hash = "6756d9a77c56b834b05d483f1709cf41ac8754ce34295bec1baf87b066b42f5532703684771fb3e6a1de7e0e4d58842c1343d45579030560cdf01bfc3f027d0b"
+hash = "b7f6282ff05aad44b2f6d20c0c1bc24f31ba679239463d0b77864667c85f0d115ffaaa2acd7d7e770c0f04f20e5fbd9f8814583b1de29a89b0220bef192cf793"
 
 [update]
 [update.modrinth]
 mod-id = "p8RJPJIC"
-version = "RZsBMOEB"
+version = "MP0R3Y33"

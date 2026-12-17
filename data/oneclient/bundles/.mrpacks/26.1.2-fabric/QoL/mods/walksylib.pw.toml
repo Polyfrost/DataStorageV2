@@ -1,0 +1,16 @@
+id = "7P86n6Vg"
+enabled = true
+hidden = false
+name = "WalksyLib"
+filename = "WalksyLib-2.0.10+26.1-26.1.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7P86n6Vg/versions/cFsG3iGA/WalksyLib-2.0.10%2B26.1-26.1.2.jar"
+hash-format = "sha512"
+hash = "84cd41277b356a8c45242fbffdeb561b9c2a18f68ac188fd8a5677cc7c3fa455ef5aacd63729742eb649537836f61e4e3b8e7cbe4fb9dbc63001f5fed6f1f1d6"
+
+[update]
+[update.modrinth]
+mod-id = "7P86n6Vg"
+version = "cFsG3iGA"

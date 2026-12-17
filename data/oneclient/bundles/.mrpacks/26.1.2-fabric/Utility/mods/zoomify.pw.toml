@@ -2,16 +2,16 @@ id = "w7ThoJFB"
 enabled = true
 hidden = false
 name = "Zoomify (Zoom)"
-filename = "zoomify-2.17.0+mc26.1.2-universal.jar"
+filename = "zoomify-2.17.2+mc26.1.2-universal.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/w7ThoJFB/versions/gwKcDOSy/zoomify-2.17.0%2Bmc26.1.2-universal.jar"
+url = "https://cdn.modrinth.com/data/w7ThoJFB/versions/mgBB6C0p/zoomify-2.17.2%2Bmc26.1.2-universal.jar"
 hash-format = "sha512"
-hash = "a2458ea720743e37fec852cde46adb89fc1705f5f290ae846010f10936a3dfd99a8f2f8bfa4546f7b9ae2eba639df6f0459aab58afb626a757f475b79e86b50f"
+hash = "bbdf69792803a742db09702bad5c1da989c0683903ae2093e00fde78f2436b84f12738e34f51ea157f622dd455a8ad17a8559132e0cd01109cca62974101681a"
 
 [update]
 [update.modrinth]
 mod-id = "w7ThoJFB"
-version = "gwKcDOSy"
+version = "mgBB6C0p"

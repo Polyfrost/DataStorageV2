@@ -2,16 +2,16 @@ id = "ranjG9Zq"
 enabled = true
 hidden = false
 name = "Mount Opacity"
-filename = "mountopacity-1.2.7+26.3-fabric.jar"
+filename = "mountopacity-1.2.9+26.3-fabric.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/ranjG9Zq/versions/pls82SmC/mountopacity-1.2.7%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/ranjG9Zq/versions/NWwLucpK/mountopacity-1.2.9%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "c213fbf089005a8b6a12043288457f1ad57ca199ebd93d9da476739322418ecff7f332f68fc59530706619b9ec0d5227c69228201526dea9144e2e588b69e6e0"
+hash = "2638771d2e127714fcb975ca551246928374a2e8659417d297968d141f8762c82bbcac630b11e36b00c4462801e291899dcc5ffeafc5e815e3982fbac62697c3"
 
 [update]
 [update.modrinth]
 mod-id = "ranjG9Zq"
-version = "pls82SmC"
+version = "NWwLucpK"

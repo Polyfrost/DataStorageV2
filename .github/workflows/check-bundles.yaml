@@ -5,16 +5,28 @@ on:
       - data/oneclient/bundles/.mrpacks/**
       - data/oneclient/bundles/disable-warnings.json
       - data/oneclient/bundles/disable-warnings/**
+      - scripts/mod-order-check.json
+      - scripts/check-mod-order.js
+      - scripts/lib/mod-order.js
+      - scripts/lib/config-ids.js
   push:
     paths:
       - data/oneclient/bundles/.mrpacks/**
       - data/oneclient/bundles/disable-warnings.json
       - data/oneclient/bundles/disable-warnings/**
+      - scripts/mod-order-check.json
+      - scripts/check-mod-order.js
+      - scripts/lib/mod-order.js
+      - scripts/lib/config-ids.js
+  # PolyPlus's mod order and its configs change outside this repo
+  schedule:
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 jobs:
   CheckBundles:
     name: Check bundles are correctly formatted
+    if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
     steps:
       - name: Git checkout
@@ -59,3 +71,33 @@ jobs:
 
       - name: Check compatibility
         run: pnpm check:compat
+
+  CheckModOrder:
+    name: Check every mod card is in the PolyPlus mod order
+    runs-on: ubuntu-latest
+    steps:
+      - name: Git checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Use Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: "pnpm"
+
+      - name: Install node dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Cache mod jars
+        uses: actions/cache@v4
+        with:
+          path: scripts/.cache/jars
+          key: mod-jars-${{ hashFiles('data/oneclient/bundles/.mrpacks/**/*.pw.toml') }}
+          restore-keys: |
+            mod-jars-
+
+      - name: Check mod order
+        run: pnpm check:mod-order

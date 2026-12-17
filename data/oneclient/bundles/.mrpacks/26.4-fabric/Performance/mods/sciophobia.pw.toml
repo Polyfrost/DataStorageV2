@@ -1,0 +1,17 @@
+id = "UlfKEvQE"
+enabled = true
+hidden = false
+name = "Sciophobia"
+filename = "sciophobia-2.0.2+26.3-fabric.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/UlfKEvQE/versions/NPhooHoA/sciophobia-2.0.2%2B26.3-fabric.jar"
+hash-format = "sha512"
+hash = "dd9380b3486f5084c6f9ac1cc7eedf0c2ecbe56cbf7c77964cbcfd0e4fc616a09e6b4d655ffb2af95442a39152dfe0465bbec4a47b77bf8c8dce1e300d2ad958"
+
+[update]
+[update.modrinth]
+mod-id = "UlfKEvQE"
+version = "NPhooHoA"

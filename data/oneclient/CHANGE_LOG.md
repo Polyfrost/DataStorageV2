@@ -1,3 +1,129 @@
+# 2.15.0
+
+- Change default version type from major to minor
+- fix: allow fabric modpacks on ornithe instances
+- feat: add CLI
+- fix: show icons and plain names for local resource packs
+- feat: copy and open folder buttons on screenshots
+- feat: draw cape glow layers in the wardrobe
+- fix: keep only the tail of the live game log in memory
+- fix: name the file in content update notifications
+- feat: GameMode and MangoHud toggles on Linux
+- feat: Import resource packs and shaders from the Minecraft folder
+- chore: disable cloud sync toggle while the sync service is off
+- Let storage leftovers clear natives folders mods filled
+- feat: sort versions by Minecraft version
+- chore: name the Java flag that stops the game starting
+- Keep the shared logs folder after the game closes
+- fix: say downloading on the launch button during the startup sync
+- fix: scroll long prompt bodies instead of clipping them
+- fix: use the oneclient logo asset in the discord presence
+- feat: environment variables setting, globally and per instance
+- chore: prefer Wayland for the game when DISPLAY is unset
+- fix: say "1 result" instead of "1 results" in Browse
+- chore: Link to Language settings from Appearance
+- chore: Name the mod Mixin blames in crash suspects
+- fix: open the instance folder from the cluster page header
+- fix: ellipsize tag pills that outgrow their row
+- chore: make Client/Server side filters exclusive
+- fix: forget deleted Java installs and deleted instances in Java usage
+- chore: ignore zip errors on skipped packs and loader suspects in crash dialog
+- chore: face the wardrobe preview front until a back item is picked
+- fix: fit onboarding card text without overlap
+- feat: focus the search bar with ctrl k
+- fix: restore syn version in Cargo.lock
+- chore: update plusrenderer to v1.3.2
+- fix: resume dropped downloads and re-ask when a Java install fails
+- fix; keep a bundle update on when the user already runs that file
+- chore: keep the picked loader version on launch
+- Stop the launch when a mod can't be placed
+- chore: added setting to not ask for switching accounts
+
+# 2.14.1
+
+- ci: pre-seed AppRun as 0755 for appimagetool permission check
+- Keep the vendor of a pinned Java when replacing a buggy Java 25 build
+- fix: width of import from other launchers modal
+- feat: let custom instances use the shared resource packs
+- fix: stop the launcher crashing when the update installer is blocked
+- Fix crash after the migrate and invite-join create flows
+- Repair damaged mod jars before launch
+- Repair missing asset objects before launch
+- feat: added refresh token logic to the launcher
+- feat: added gift codes in wardrobe
+- chore: drop custom JVM flags newer than the running Java
+- Retry incomplete bundle catalog sync
+- Fix sounds and game dir for pre-1.6 versions
+- Show newest game versions first in package sidebar
+- Reload auth.json when the game changes it
+- feat: show launcher-disabled mods to in-game mod managers
+- Make Discord detect the game
+- chore: prefer releases for "Install latest"
+- fix: ellipsize long mod names on cards
+- fix: use Vulkan for the launcher UI on Windows on ARM
+- Let the global memory default follow machine RAM
+- fix: make cluster profiles follow the global GPU setting
+- fix: tests fix
+- chore: restore hidden bundle libraries that go missing from disk
+- fix: keep identical packs saved under different names
+- chore: treat any reachable probe host as online
+- feat: added account memory to clusters
+- feat: modpack overrides
+- feat: added litematica support
+- Add changeset
+- Treat any reachable probe host as online
+
+# 2.14.0
+
+- chore: update plusrenderer to v1.3.1
+- fix: show pets alone and draw missing emote covers
+- feat: support new plus cosmetics and custom colors
+- fix: stop dropped mod installs from crashing the launcher
+- Clear Fabric's processed mods on verify
+- Retain the show hidden packages choice
+- Let the locale translate duration units
+- Translate the Discord presence
+- Translate the Microsoft sign-in pages
+- feat: settings and search shortcuts
+- feat(chat): add emoji search to the chat picker
+- fix: keep a launch link inside the clusters directory
+- fix: keep the access token out of the launch log
+- fix: make the credentials file readable only by its owner
+- fix: keep focus when clearing a search bar
+- ci: pin sentry-cli instead of piping the install script to bash
+- fix: only open links that parse as a url with an allowed scheme
+- feat: X button to clear search bars
+- Let built-in versions be edited like instances
+- fix: censor a shell-quoted access token
+- Match Poly+'s core criteria before picking ZGC
+- fix: resolve the OneConfig container id in the missing-dep install
+- Let translations order the date range picker's month heading
+- test: stop the bisect tests from denying each other the ops mutex
+- fix(cluster): let empty instance args override inherited global value
+- fix: keep the versions page in place while a popup is open
+- Translate the account added notification
+- Depend on libdecor cairo plugin in the .deb
+- chore: fix test tooling and harden shared locks
+- Ship the AUR desktop entry under the app id
+- ci: fix Rust cache being partially deleted and poisoned by cancelled runs
+- chore: don't restrict freya_winit to just windows
+- fix: follow the desktop's dark mode on Linux
+- feat: added multiple lines handling in social
+- fix: better handling of the input and a11y
+- Use native Java on Windows ARM for 1.21.2 and newer
+- Move emulated Windows x64 installs to the ARM64 build
+- Add Windows ARM64 support
+- Don't animate switches when they mount
+- Adopt packs and shaders added while the launcher is open
+- Remember Don't show again on Cancel and close in update popup
+- Skip Java 25 builds below 25.0.5
+
+# 2.13.1
+
+- Fix Microsoft JDK hash mismatch on respins
+- fix: honor bundle java override when picking java
+- Add G1 pause target and concurrent explicit GC flags
+
 # 2.13.0
 
 - fix: upload changelog to the published release instead of latest

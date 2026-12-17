@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "b0aeec38d8bb1def4c5facd929a327b8a6c765fac44e8c743e30fdfd584d5e49"
+hash = "673653b6dbba21b4ec1479947fd2b9957fdd984771bbb388a58073726c0f161b"
 
 [[files]]
 file = "mods/asynclogger.pw.toml"
@@ -16,12 +16,12 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "65748a041b883ed087e17af289a5a616e663a1c68da4739d9be5cd36d8a8138b"
+hash = "00cb93863d91143cfef51c229db65f1725b1401a3a66caa50611c14db2c69c30"
 metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "1285c1273430c0c82d546e30e653af3fe76abd0088b34fac4e9ebc901877ead5"
+hash = "fa24922cd73568b24aa2eb1ed1d8589be719611bdc5598642a4c051528c4de29"
 metafile = true
 
 [[files]]
@@ -36,17 +36,22 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "c78ea5057eb5ea810eee318f7da0c26c74f6e3e438bb346d65a715fb3f89f8bb"
+hash = "de723c3cdcf55809281f02eb33689f5b6f31d73ed1631a0234651930bd9a3722"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "4f7921adface3080dd6b11a0dc987eacfb813c17415efd0ed09976c9baa43239"
+hash = "8dcdbe89c6efefdc1c0b757fa5a1839e31b6798c297030963647d18e54000f2b"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "f27bd253ae498ae21ded7ce72dd195e363751363d775d025c67cf55501efd2f9"
+hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
+metafile = true
+
+[[files]]
+file = "mods/faster-shadow-mapper.pw.toml"
+hash = "90e412788f7716f2fe458e239fa2718d835b55dae0f10380dedb322d89a30d54"
 metafile = true
 
 [[files]]
@@ -75,8 +80,13 @@ hash = "00e7c7d4ba25efdae4f7faf69d8d6277969231e36c995ee6695d9586354e635a"
 metafile = true
 
 [[files]]
+file = "mods/gla.pw.toml"
+hash = "1cd9daf81b17e1b22ff2732e0b036a3646d2bd809605b870e1d36c0062b5fe70"
+metafile = true
+
+[[files]]
 file = "mods/gnetum.pw.toml"
-hash = "596dabbb786f48dbceced8cc4074b4ccc6a2a280084bf0f2bebe43d5ebb9f980"
+hash = "5a71a4f9151767428eb8958ccc355d7120c0846154da296872299f7c1795b704"
 metafile = true
 
 [[files]]
@@ -91,7 +101,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "9411d8bbf603d40d65ad074d3c73bec3a82a307f761b61b87246e7563a33b15c"
+hash = "38e59284ff3ac9c7307f635f342cb2052afa137c383e50654d0302e0897474ad"
 metafile = true
 
 [[files]]
@@ -116,7 +126,7 @@ metafile = true
 
 [[files]]
 file = "mods/macos-input-fixes.pw.toml"
-hash = "3df517b1dab2861845e0ce98055c3404dcd7c9b1b6e6d9ce86156baa9378f1a4"
+hash = "ecae7428ce565bc82e2dc83169054cc03cb2e91a1ef09efdf0dd80a35621ac0e"
 metafile = true
 
 [[files]]
@@ -130,18 +140,13 @@ hash = "347681b1b3d912088a0dd05b9d4a9b0ac96f4eb2aece9375fb02e3e1cb1a6fa4"
 metafile = true
 
 [[files]]
-file = "mods/noxesium.pw.toml"
-hash = "1745c56aa861a34ec1ba5d5b0f70b890d04335f66f8e1761aaf671cbce6eaeb1"
-metafile = true
-
-[[files]]
 file = "mods/obe.pw.toml"
-hash = "def082703bd6146f7cc14e07092c6dfdc09d2fabfdb13a29b24a8ff38d8efdc0"
+hash = "37dc4d3fd5bdaf47da09283970d440bda33dc442b78b2e40ea0f6c9d849f59b6"
 metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "d49c01af9152bf9862850ed438b7f51a23705fe87820e227f2ad4a1e6f76b0de"
+hash = "8c2fa20aa05aab9c0624a19f1b2fc39c466e956a0293ac7aab3e5b482169d4da"
 metafile = true
 
 [[files]]
@@ -151,17 +156,17 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "6c0784721084f808779c256165eb5b04dc4b479c5c9bad81996620885b68a17b"
+hash = "726404271b6bc0f8a840ae77a0beb9b927bdb3da582a705b14991b0d3900992e"
 metafile = true
 
 [[files]]
 file = "mods/polydium.pw.toml"
-hash = "cdeb83067e198b967ffedb717ac0abfdd02b2ecdc0516a43ec51f42ec61e1758"
+hash = "1d613be8274e34276d0044a0b47e65a69527d51a0840ba6b5bf86420691b2c74"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "50f0d2456ef2fdbb302626d5ce2765c5baa856bdede91c4ebd0a68430d0261d6"
+hash = "f238172329946da132c9eaa3e48cd6ad6c71566b97d93702ddc3dceee1d7a450"
 metafile = true
 
 [[files]]
@@ -191,7 +196,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "765420e1e56f8013f973aac93f02e98abca602a4f4a138dc649fcfa0aad0e844"
+hash = "13fad4407d31953d1787c1431e5b5113ebe62fc8dcb4bf55e8db6690e6fce92b"
 metafile = true
 
 [[files]]
@@ -201,7 +206,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "8d014c2a30d45e46b072a5f0c15b85b55f227f4a1d97982b19a5001807d199d0"
+hash = "bc22715fec53d9b1ee948ffa23a9d890179a96d649e8fbf917900c40184756ef"
 metafile = true
 
 [[files]]

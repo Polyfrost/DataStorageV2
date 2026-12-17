@@ -1,0 +1,17 @@
+id = "yM94ont6"
+enabled = true
+hidden = false
+name = "Not Enough Crashes"
+filename = "notenoughcrashes-fabric-4.5.1+26.4-rc-1.jar"
+side = "both"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/yM94ont6/versions/nnerlItQ/notenoughcrashes-fabric-4.5.1%2B26.4-rc-1.jar"
+hash-format = "sha512"
+hash = "fff94950dcba110a4ca81869c919e85e7f10a0bda18470ee5a355d366e8c73d903b79bc2d351457ed06b1a5c4043ddd44c686aeb4accfa3d5ee351543ffa09ff"
+
+[update]
+[update.modrinth]
+mod-id = "yM94ont6"
+version = "nnerlItQ"

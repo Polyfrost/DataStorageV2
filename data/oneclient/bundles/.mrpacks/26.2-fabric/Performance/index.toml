@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "352ba47f9168dcae80cc1e4b1706d44cff34a5a07bdc833235f4bb089a4c6bc9"
+hash = "6100cb6412945578141f6b05eca0de0e426d4a8fc206402f316c6a70464d52cc"
 
 [[files]]
 file = "mods/asynclogger.pw.toml"
@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "c8cb8715cb5836d09826124e0c92126ea7735782daacd8f2046a99be6164e4bb"
+hash = "920088a1959395ce47bca3c2c354900ccee1d1ea4d9cab825fe62f5e4c67c659"
 metafile = true
 
 [[files]]
@@ -26,7 +26,7 @@ metafile = true
 
 [[files]]
 file = "mods/cull-fewer-leaves.pw.toml"
-hash = "fb7574dc6f00cc1202c43773775c6a85aed7f6696a221bd5158e0b47ad67a43c"
+hash = "c12754a9b95214f622aea27c53160e963cdf1e9868bd45844f8d7d6192eccd2d"
 metafile = true
 
 [[files]]
@@ -36,17 +36,22 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "f7d2df6b14db7d45f2b5e5ca441b3feff97f125ef089314cf1adafe846ea8472"
+hash = "635e25a6a28d40759ddf8bf399ac025026ecec8c4fdc6f4265e54b317c645c43"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "f713d831430abafb49ae940d8c139f87f1c52dfdf7187014cbb4e9a7fbd6293a"
+hash = "73490c8e753782b87d4957b324de06c6e72013abf9db9bc29adbe8fb4abf09d9"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "f27bd253ae498ae21ded7ce72dd195e363751363d775d025c67cf55501efd2f9"
+hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
+metafile = true
+
+[[files]]
+file = "mods/faster-shadow-mapper.pw.toml"
+hash = "b8bba7f0c817c45bbbf0dd77073663fe6cef8abde39693ef9546dd4441ad31f2"
 metafile = true
 
 [[files]]
@@ -65,13 +70,18 @@ hash = "7e8a5b8be93ba90af8c4ef6c1f725c986e65f3fec054c8b86cee6ef056c339ba"
 metafile = true
 
 [[files]]
+file = "mods/gla.pw.toml"
+hash = "1cd9daf81b17e1b22ff2732e0b036a3646d2bd809605b870e1d36c0062b5fe70"
+metafile = true
+
+[[files]]
 file = "mods/gnetum.pw.toml"
-hash = "8a8273135aef1f052e15e8f8d9df6d4be5136a27ddc766be3383554a6bcb87de"
+hash = "af46b822134018c28455374d3450881eb0e3ed9fe02c0dad3a442910001b6c36"
 metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "1bd3b641720c27d4291a374e02b07589498808debbe6f7c75a804e397033a77b"
+hash = "b8e81b297d069e936c4ba0929b5e7c0556127ece6fe235a916a3df3299accc2f"
 metafile = true
 
 [[files]]
@@ -81,7 +91,7 @@ metafile = true
 
 [[files]]
 file = "mods/ixeris.pw.toml"
-hash = "fef68391e67c54831c94f01bc242b6ea4d9380e5f7c254d024ced10b82df9bdc"
+hash = "a0ec3983cc5a1afa51b99fe1aba59c6a2db34c487b39d94f4818a1ceab4d7aa8"
 metafile = true
 
 [[files]]
@@ -101,32 +111,27 @@ metafile = true
 
 [[files]]
 file = "mods/macos-input-fixes.pw.toml"
-hash = "3df517b1dab2861845e0ce98055c3404dcd7c9b1b6e6d9ce86156baa9378f1a4"
+hash = "ecae7428ce565bc82e2dc83169054cc03cb2e91a1ef09efdf0dd80a35621ac0e"
 metafile = true
 
 [[files]]
 file = "mods/modernfix-mvus.pw.toml"
-hash = "20e4c346912a884d2442d4f333fea146972a975f44abdbbcd83a3cc599622430"
+hash = "731fef7b96f3ffa23fb4ecc7d6d4381afec2ee2380a44243b8b598b8c8d6e212"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "d851a2a4297a6e30f13272c369c5bce1b7ab138bda0e172dbdb2d2b9c40772f9"
-metafile = true
-
-[[files]]
-file = "mods/noxesium.pw.toml"
-hash = "350ecc004581a18643a76406b15a67f2e138c1e0fefbeda6640e1cc5d8491d32"
+hash = "55ef6f5dff160c36ca94fe04036204a7155efad97e56e4222c7392799475f356"
 metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "aeeceedf0ed530e9114adcd37997a476ee6d4de454a0891541eed12a2bf35153"
+hash = "3e41396093c7598c93be5d3a59a1a1326996b852625328ddae7bb28eef7d076f"
 metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "17243ce7b640e3407af7376876002b8239e30385ebae9a3896130a0e031879af"
+hash = "c64dc413dded91fe1161c80dc6a920e0a20ae141fa63463bda4daf08bc08c205"
 metafile = true
 
 [[files]]
@@ -136,17 +141,17 @@ metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "c16f5c414c0f9b5393bcd9897bb25045a096246ba01c1dbe9ce52d6c46ed42ba"
+hash = "7871a0d7d336191a60927d9bc413990f35a8f6c77e00646a9677ec46a836f8ae"
 metafile = true
 
 [[files]]
 file = "mods/polydium.pw.toml"
-hash = "a887ac03294e4f0d994166890e9c26d260e8cd94385259acc5bbd8f215c9ef34"
+hash = "24ae46316ddb5955ccf7ee108a8b29d5299bb6fe201fd51198df505da2ca3e17"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "657ffc7b4a6ed27f632a231e13e1cd95bf1b3858443dc439f2e8eb06c69bd364"
+hash = "ed42a61d58c88ae869d5019859d1bd04f025298469abe9b578d43b76b6e8cd6f"
 metafile = true
 
 [[files]]
@@ -176,7 +181,7 @@ metafile = true
 
 [[files]]
 file = "mods/slipstream.pw.toml"
-hash = "b9041942f6b6bc7a24225e3ffa159aefca8409d1e88cf4bf70d74827a30534a9"
+hash = "91985fb7a43c362b3b72e3f76675c0a3b0d9499f06377d2e24f238179d42a5c3"
 metafile = true
 
 [[files]]
@@ -186,7 +191,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-shadowy-path-blocks.pw.toml"
-hash = "377b0bd7fe0ff05fd399eab9d9ddd84b1df8c7fea2d25b23f350853aabd23c91"
+hash = "af41780534f39d9192f2c3ab4e8ddf15df288f0eb07f2728f315748dd01c3c69"
 metafile = true
 
 [[files]]
@@ -197,6 +202,11 @@ metafile = true
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
 hash = "c8bc7329579bd736d2d0aa950e66125536ef0c90f008ffa782a8a4b5fef0fd4e"
+metafile = true
+
+[[files]]
+file = "mods/tekst.pw.toml"
+hash = "6b792c2f6069bfc89658b604ac0f4a5af13ce1b312fe6e2f51594422ecdff3d2"
 metafile = true
 
 [[files]]
@@ -211,7 +221,7 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "f538f426230b38df5aa7edce8da673b7d8a2aadae4ae419e7b176524c6554bd2"
+hash = "4bf4a371640410b726476726dc602b7c6f5978dc4b973b5bdd0f31d6e98c9d54"
 metafile = true
 
 [[files]]

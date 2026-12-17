@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "28d3b9f56718f7e7e8f4e79304a848acdc32943612fd314e98ec55b9ddd1728f"
+hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
 
 [[files]]
 file = "mods/catharsis.pw.toml"
@@ -11,17 +11,17 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "948da655f964a4eb0a71c8cda6e1c3c06ea6bc72b31f7d2f0e48f238f3552d3e"
+hash = "6cdf2ff8d7688408d27f4bfb71d60b01fbdec8f39b4f59eaa5bb98c5698c49dd"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "379c274e8c51661e601956c62f391cca9bdb33556a4b15a5f6118d8d6606d0d7"
+hash = "f67b08c1c38300e7eb1964ef11874977910f44e1bb7c871ca76d9640d4abaa09"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "f27bd253ae498ae21ded7ce72dd195e363751363d775d025c67cf55501efd2f9"
+hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
 metafile = true
 
 [[files]]
@@ -30,33 +30,48 @@ hash = "47d946d80b3cf3c66d7b971ac4bdbc84a212a4c67f95745d159f4e57dc10ecfe"
 metafile = true
 
 [[files]]
+file = "mods/iconographic.pw.toml"
+hash = "45632ab17db65592e43b7af1e7ef4a1c4ec71bc63d81003a9f185b48ec027cd6"
+metafile = true
+
+[[files]]
 file = "mods/legacyskyblock.pw.toml"
-hash = "a83f722ced725e36f30a5eaaa8ee3cf446638f21e42e746ce727c98da7e2b86f"
+hash = "d63961b9c16fa8b3bb421012b01cd07cb7992ddf04aab1ee939fd4af068861c3"
 metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "c6929860de05f99c287f9140b26987f4c8021935ca29553274a1ab80dbaaabd6"
+hash = "76cfe7a72d74a6c442dffdfb880b1a8c20f05867be23bf6e4e6ca0c5c41b7d5b"
 metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "f610df6fadbd05047000b5bca73b14d26e1bcb766e2afc4cd3e4e30a7516ac47"
+hash = "ee0695d4f2f149fea131dae0188ef0eef5fc74f66fe73825335498cb6d715821"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "86ee8b09854fb94bd853af872f129c3c724ff32b6140bbbb066965bff16b9ce2"
+hash = "6ecee6a6e29742b3b6a85e232e5af697e428372cadb10e6c47d30974941033a4"
+metafile = true
+
+[[files]]
+file = "mods/skyblock-custom-scoreboard.pw.toml"
+hash = "328bc4ab1646ca73b85418e2a6d1ec094d4f4edc257de06b3074077b0fda3aa2"
 metafile = true
 
 [[files]]
 file = "mods/skyblock-item-list.pw.toml"
-hash = "676fe85833f18808aa101a50435f485a04ca4dd21737b0358bcbf1d0e2ea0674"
+hash = "51eefadfa04f2c149dcfe71b5e8857ba3a82aa9181eedc786a33aba4bd446108"
 metafile = true
 
 [[files]]
 file = "mods/skyblock-profile-viewer.pw.toml"
-hash = "1c00923ee553420d107b1b0a31bc737eee53e8a2fedd4f66f19cb0cae3a16274"
+hash = "ff356c14e5027008470ab38388eeba8e1dae01ff24dbcee34cdb3129ef504a6d"
+metafile = true
+
+[[files]]
+file = "mods/skyblocker-liap.pw.toml"
+hash = "c44429b77b04223e5d717f6f326b46ce1a381d5cef958eb80a46e6e8433a9bf7"
 metafile = true
 
 [[files]]
@@ -65,13 +80,18 @@ hash = "ee9ab60b3c9f00d23658f2deddb6b0a08d68d060963e359836aaf5a8a3524817"
 metafile = true
 
 [[files]]
+file = "mods/skyhanni.pw.toml"
+hash = "4ec11a51a451c2d6e53fb107f29e7dc70ee9626e8812cf1daca7a30d6bc28980"
+metafile = true
+
+[[files]]
 file = "mods/skyocean.pw.toml"
-hash = "fa6a8d7b44c23c09c5c768f2485becfed6069110c08e0cf5c94c56b7d2b84ec8"
+hash = "4ba23d6d0deb9cd4e98fb289553aafea9789a577e04aef339268ed6fd63cc62d"
 metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "48ddd99ab99484fc168ac3786fb4ac874f934fc3ff80cde65a552f5b5c35e62f"
+hash = "95e0f1652b752221e96cd2a74d3c2c42d635f71a16f68a657253c0347cbb1ad8"
 metafile = true
 
 [[files]]

@@ -2,16 +2,16 @@ id = "7P86n6Vg"
 enabled = true
 hidden = false
 name = "WalksyLib"
-filename = "WalksyLib-2.0.5+26.1-26.1.2.jar"
+filename = "WalksyLib-2.0.10+26.1-26.1.2.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/7P86n6Vg/versions/cKgUEZ5V/WalksyLib-2.0.5%2B26.1-26.1.2.jar"
+url = "https://cdn.modrinth.com/data/7P86n6Vg/versions/cFsG3iGA/WalksyLib-2.0.10%2B26.1-26.1.2.jar"
 hash-format = "sha512"
-hash = "2720a72bed56b4d48e6b76f6b4c43ef3a2be418e5faee2dadafd4799d1002850cf197c68ac95c6cde1893ad550b0010856a962ddaf1480a0b631e33fffd79a86"
+hash = "84cd41277b356a8c45242fbffdeb561b9c2a18f68ac188fd8a5677cc7c3fa455ef5aacd63729742eb649537836f61e4e3b8e7cbe4fb9dbc63001f5fed6f1f1d6"
 
 [update]
 [update.modrinth]
 mod-id = "7P86n6Vg"
-version = "cKgUEZ5V"
+version = "cFsG3iGA"

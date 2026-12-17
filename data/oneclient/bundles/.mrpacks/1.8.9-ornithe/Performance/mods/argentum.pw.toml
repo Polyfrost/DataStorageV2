@@ -2,18 +2,16 @@ id = "QRMV06RW"
 enabled = true
 hidden = false
 name = "Argentum"
-filename = "argentum-1.0.3-beta.16.jar"
+filename = "argentum-1.3.1.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://github.com/Polyfrost/Argentum/releases/download/v1.0.3-beta.16/argentum-1.0.3-beta.16.jar"
-hash-format = "sha256"
-hash = "b790bb4353b331437b623a4be41920a905e431d20a37a0820db05b50694c95fe"
+url = "https://cdn.modrinth.com/data/QRMV06RW/versions/VJAbZpdz/argentum-1.3.1.jar"
+hash-format = "sha512"
+hash = "10753221946c39bfe5507d9f271e1477c2863f06bc01af827ded35faef828f99125d8d5126024a3b9453bdeee53f81ba58eec3a5a1f0eb554bb0c1b7b0659a7a"
 
 [update]
-[update.github]
-branch = "main"
-regex = "^argentum-\\d.+\\.jar$"
-slug = "Polyfrost/Argentum"
-tag = "v1.0.3-beta.16"
+[update.modrinth]
+mod-id = "QRMV06RW"
+version = "VJAbZpdz"

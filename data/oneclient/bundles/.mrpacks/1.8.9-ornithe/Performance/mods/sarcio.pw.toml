@@ -1,20 +1,17 @@
-id = "sarcio"
+id = "VIiRf1ei"
 enabled = true
 hidden = false
 name = "Sarcio"
-filename = "Sarcio-1.2.0-beta.1.jar"
-side = "client"
-pin = true
+filename = "Sarcio-1.2.1.jar"
+side = "both"
 type = "normal"
 
 [download]
-url = "https://github.com/Polyfrost/Sarcio/releases/download/v1.2.0-beta.1/Sarcio-1.2.0-beta.1.jar"
-hash-format = "sha256"
-hash = "c03c4d3212b82a7251db3509e0b38df185feedc9254536ef6ab403bfb556c5f4"
+url = "https://cdn.modrinth.com/data/VIiRf1ei/versions/hYWAFIpP/Sarcio-1.2.1.jar"
+hash-format = "sha512"
+hash = "27fc39ca7d2187310298d6cfe93d6bb54821475c612a1102ed05c2380c79af6b7d0ae069add0b4f5543823b784371f1deb6abe5e510264e7e11438142ee77054"
 
 [update]
-[update.github]
-branch = "main"
-regex = "^Sarcio-.+\\.jar$"
-slug = "Polyfrost/Sarcio"
-tag = "v1.2.0-beta.1"
+[update.modrinth]
+mod-id = "VIiRf1ei"
+version = "hYWAFIpP"

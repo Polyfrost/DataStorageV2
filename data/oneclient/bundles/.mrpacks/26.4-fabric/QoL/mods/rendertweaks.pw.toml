@@ -1,0 +1,17 @@
+id = "1je3wJFn"
+enabled = true
+hidden = false
+name = "Render Tweaks"
+filename = "rendertweaks-2.5.0+26.4-fabric.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/1je3wJFn/versions/vW5ojqf1/rendertweaks-2.5.0%2B26.4-fabric.jar"
+hash-format = "sha512"
+hash = "4d1bba08c0048e094353425a184bd8d631b72855ed92cd4f1450008e40d1d868c05dcaeb8a7958cd6b0f500ded943202c0971a3efb47735489664a18e88a9aa8"
+
+[update]
+[update.modrinth]
+mod-id = "1je3wJFn"
+version = "vW5ojqf1"

@@ -1,0 +1,16 @@
+id = "wySVd6d8"
+enabled = true
+hidden = false
+name = "Tooltip Scroll"
+filename = "tooltip-scroll-1.6.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wySVd6d8/versions/3n2ZcTRx/tooltip-scroll-1.6.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "a74bc62a0bb42cdd36d16e648a727d03f285972e8804454a22f0ade804a0dc7994022b022f3030efad720e07c1bbdc59556a3c7defe769a7f1922fa4f9a94976"
+
+[update]
+[update.modrinth]
+mod-id = "wySVd6d8"
+version = "3n2ZcTRx"

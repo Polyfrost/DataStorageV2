@@ -2,16 +2,16 @@ id = "zV5r3pPn"
 enabled = true
 hidden = false
 name = "3D Skin Layers"
-filename = "skinlayers3d-fabric-1.11.4-mc1.21.1.jar"
+filename = "skinlayers3d-fabric-1.12.0-mc1.21.1.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/U5tvqtlF/skinlayers3d-fabric-1.11.4-mc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/F3qZNvUC/skinlayers3d-fabric-1.12.0-mc1.21.1.jar"
 hash-format = "sha512"
-hash = "f7f6256b0d0636fac6d87ff7d06d0fa033348db23b4d1dd3b3671224ec90a28f51718226f993b44e9f02394f5b8f636199c47a0ccc9c4cdfb05fade1c1b8cbf6"
+hash = "fc61f9c4ba599fa5816d9125c71f52a042199c40f5d262d1190fce06521aa88d5ca71b525da566e01c02ae07adbd01afc68f07b13e77423b5a83b98f9cbc630f"
 
 [update]
 [update.modrinth]
 mod-id = "zV5r3pPn"
-version = "U5tvqtlF"
+version = "F3qZNvUC"

@@ -1,0 +1,16 @@
+id = "S1v2ASLQ"
+enabled = true
+hidden = false
+name = "Freelook (Perspective Mod)"
+filename = "freelook-fabric-3.0.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/S1v2ASLQ/versions/91Y4O4Nn/freelook-fabric-3.0.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "44c89286ce5e43034c7a8bdeb74a1392bcf96ea215d6c903b06f3e59065515cb8ee613cd1a2298ae80d4e1b90718a9046982908793175b058a9e6d3a99418dc5"
+
+[update]
+[update.modrinth]
+mod-id = "S1v2ASLQ"
+version = "91Y4O4Nn"

@@ -2,16 +2,16 @@ id = "61g97TVF"
 enabled = true
 hidden = false
 name = "OverflowParticles"
-filename = "overflowparticles-1.2.7+26.2.jar"
+filename = "overflowparticles-1.2.9+26.2.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/61g97TVF/versions/emFreWj1/overflowparticles-1.2.7%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/61g97TVF/versions/NiPcu3FX/overflowparticles-1.2.9%2B26.2.jar"
 hash-format = "sha512"
-hash = "49705e5354fdedf5c1df5886083ad6cd218e16ea36e899ef65eabaf28ccdcbde563308a4e7680fdbd1eb531f370a5ddbd5c5dd83f0e3b64408da9aa91f9ad879"
+hash = "279b0d9857a4dd60978e6714059dfdee9ae7956504db8258980edbfdc231854aa9d85550c1bc5ba1141f4674b2796e0512ff38fb50ee7459a61454d8733adbdd"
 
 [update]
 [update.modrinth]
 mod-id = "61g97TVF"
-version = "emFreWj1"
+version = "NiPcu3FX"

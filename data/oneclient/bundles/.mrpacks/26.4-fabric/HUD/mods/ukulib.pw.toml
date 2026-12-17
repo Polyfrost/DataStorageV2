@@ -1,0 +1,17 @@
+id = "Y8uFrUil"
+enabled = true
+hidden = true
+name = "ukulib"
+filename = "ukulib-fabric-2.3.0+26.4.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/Y8uFrUil/versions/TlU2wfsm/ukulib-fabric-2.3.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "14ed19e4435bad581b0ea9da77a163577ea302c937539235ed1493ff95afea60ff0575411069e0d8bbbd1a4dffd5ea6271d0148197175008ae0dd3f36c3f8ff7"
+
+[update]
+[update.modrinth]
+mod-id = "Y8uFrUil"
+version = "TlU2wfsm"

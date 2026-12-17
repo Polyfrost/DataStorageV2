@@ -1,0 +1,16 @@
+id = "xT45UG5o"
+enabled = true
+hidden = false
+name = "PolyBlur"
+filename = "polyblur-2.2.12+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/xT45UG5o/versions/L8w8GPHa/polyblur-2.2.12%2B26.4.jar"
+hash-format = "sha512"
+hash = "70d9578e8c5583abaee0421704197f5d652b9aca8910d7159a0aa4a0540c8199cfb7544b7fcdd876e478a2b493f611513a803392106e0e785f35b6eb220a89ed"
+
+[update]
+[update.modrinth]
+mod-id = "xT45UG5o"
+version = "L8w8GPHa"

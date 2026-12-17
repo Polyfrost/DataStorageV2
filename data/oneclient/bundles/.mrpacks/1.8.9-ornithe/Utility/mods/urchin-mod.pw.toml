@@ -1,0 +1,25 @@
+id = "urchin-mod"
+enabled = true
+hidden = false
+name = "Urchin"
+filename = "urchin-1.0.3+1.8.9.jar"
+side = "client"
+type = "normal"
+
+[overrides]
+icon = "https://raw.githubusercontent.com/Hexze/urchin-mod/master/src/main/resources/assets/urchin/icon.png"
+name = "Urchin"
+authors = ["Hexze"]
+description = "Urchin blacklist tags for Hypixel."
+
+[download]
+url = "https://github.com/Hexze/urchin-mod/releases/download/v1.0.3/urchin-1.0.3%2B1.8.9.jar"
+hash-format = "sha256"
+hash = "1fc4ad4fe003f73bebcbecfee3b5777668e01e12294c43e4eea28c2417601e08"
+
+[update]
+[update.github]
+branch = "master"
+regex = "^urchin-.+\\+1\\.8\\.9\\.jar$"
+slug = "Hexze/urchin-mod"
+tag = "v1.0.3"

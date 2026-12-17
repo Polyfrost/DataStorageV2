@@ -1,0 +1,16 @@
+id = "OuyCgP8t"
+enabled = true
+hidden = false
+name = "ItemPhysic Lite"
+filename = "ItemPhysicLite_FABRIC_v1.6.13_mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OuyCgP8t/versions/zeSCv7un/ItemPhysicLite_FABRIC_v1.6.13_mc26.4.jar"
+hash-format = "sha512"
+hash = "f3a837a2afeb35909f0645cfed94e66cc2fbf8b5f82059e588ff2c5698bb3e09fcf561b7f045a9df9cd48b35490034758024e5bd78b0a8267ab07dffff2f6912"
+
+[update]
+[update.modrinth]
+mod-id = "OuyCgP8t"
+version = "zeSCv7un"

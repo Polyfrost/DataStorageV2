@@ -141,7 +141,10 @@ function cleanVersion(raw, gameVersions = []) {
   const plus = text.indexOf("+");
   if (plus > 0) {
     const head = text.slice(0, plus).replace(/^mc/i, "");
-    text = gameVersions.includes(head) ? text.slice(plus + 1).replace(/\+.*$/, "") : text.slice(0, plus);
+    const tail = text.slice(plus + 1);
+    // 1.14.4+kotlin.2.5.0 is the mod version, even though 1.14.4 is also a Minecraft version
+    const mcFirst = gameVersions.includes(head) && /^v?\d/.test(tail);
+    text = mcFirst ? tail.replace(/\+.*$/, "") : text.slice(0, plus);
   }
   const minecraft = [...gameVersions]
     .sort((a, b) => b.length - a.length)

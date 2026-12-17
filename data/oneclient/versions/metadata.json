@@ -28,18 +28,11 @@
                     "tags": ["PvP", "Survival"]
                 },
                 {
-                    "minor_version": 10,
-                    "name": "The Copper Age",
-                    "art": "/oneclient/versions/art/Copper_Age.webp",
-                    "loader": "fabric",
-                    "tags": ["PvP", "Survival"]
-                },
-                {
                     "minor_version": 11,
                     "name": "Mounts of Mayhem",
                     "art": "/oneclient/versions/art/Mounts_Mayhem.webp",
                     "loader": "fabric",
-                    "tags": ["PvP", "SkyBlock", "Survival"],
+                    "tags": ["PvP", "Survival"],
                     "predownload": true
                 }
             ]
@@ -57,7 +50,7 @@
                     "patch_version": 2,
                     "name": "Tiny Takeover",
                     "loader": "fabric",
-                    "tags": ["PvP", "SkyBlock", "Survival"]
+                    "tags": ["PvP", "Survival"]
                 },
                 {
                     "minor_version": 2,
@@ -72,6 +65,13 @@
                     "art": "/oneclient/versions/art/Wilderness_Bound.webp",
                     "loader": "fabric",
                     "tags": ["PvP", "SkyBlock", "Survival"]
+                },
+                {
+                    "minor_version": 4,
+                    "name": "Deep Freeze",
+                    "art": "/oneclient/versions/art/Deep_Freeze.webp",
+                    "loader": "fabric",
+                    "tags": ["PvP", "Survival"]
                 }
             ]
         }

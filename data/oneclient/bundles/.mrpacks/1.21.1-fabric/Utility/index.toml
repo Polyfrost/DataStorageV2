@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "b0aeec38d8bb1def4c5facd929a327b8a6c765fac44e8c743e30fdfd584d5e49"
+hash = "673653b6dbba21b4ec1479947fd2b9957fdd984771bbb388a58073726c0f161b"
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
@@ -11,7 +11,7 @@ metafile = true
 
 [[files]]
 file = "mods/behindyou.pw.toml"
-hash = "f18bb4a5d01c35ee3768fd0e5b9de7de13c2836bea8623acb8c3cf656c30c817"
+hash = "91d813c5665abd0ba6836af02baaa50c4df9a9625c651384f77249d12f991cf7"
 metafile = true
 
 [[files]]
@@ -30,6 +30,11 @@ hash = "4f8da98461d09326534fed9a8129b774d948f59faf6604835a487e01676504b8"
 metafile = true
 
 [[files]]
+file = "mods/bettergamma.pw.toml"
+hash = "0a3f50a95984a08566dbcea4b886d651790c0634aa625191da7cb3471a61fa4c"
+metafile = true
+
+[[files]]
 file = "mods/betternightvision.pw.toml"
 hash = "6c1783fa867b9acc15d2207b9082a4913c677f75d3da722fbf5c2387bc9c339a"
 metafile = true
@@ -41,7 +46,7 @@ metafile = true
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
-hash = "65748a041b883ed087e17af289a5a616e663a1c68da4739d9be5cd36d8a8138b"
+hash = "00cb93863d91143cfef51c229db65f1725b1401a3a66caa50611c14db2c69c30"
 metafile = true
 
 [[files]]
@@ -56,32 +61,32 @@ metafile = true
 
 [[files]]
 file = "mods/crashpatch.pw.toml"
-hash = "c05a884ee9d745beee0774d9bf9371fc009b2b9cf00e0a6721e71980cc6fa694"
+hash = "9b47c3d8a6d81d97ac75d0d10ad2b2195158eff182d6d20b8f91578cee373776"
 metafile = true
 
 [[files]]
 file = "mods/custom-block-highlight.pw.toml"
-hash = "7f4fccd3b0f5e309f848f4b76253ca4069fdae839b02d8c91293abe3b773db90"
+hash = "ef17ad6b8bdd75f7ff1c139a2c2d12b183bf816466aa5111cf86af1619ff7666"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "4f7921adface3080dd6b11a0dc987eacfb813c17415efd0ed09976c9baa43239"
+hash = "8dcdbe89c6efefdc1c0b757fa5a1839e31b6798c297030963647d18e54000f2b"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "f27bd253ae498ae21ded7ce72dd195e363751363d775d025c67cf55501efd2f9"
-metafile = true
-
-[[files]]
-file = "mods/gamma-utils.pw.toml"
-hash = "29b4c56f14b80580b6d71b49010312beaa74a2bb3840acbcdcbd14ac3557a84f"
+hash = "929738037c4abc64f4861960ed155491fefdccdb772de2e5fd0b4063b95af4f3"
 metafile = true
 
 [[files]]
 file = "mods/hitbox.pw.toml"
-hash = "a84aef031e3c83e762fff07125da0275581736d921b161da25e13ae433c9080d"
+hash = "d432651cb5fc571747b46d8562d0a86b7d44f488b4f0de9166fc9d7d1aac15d6"
+metafile = true
+
+[[files]]
+file = "mods/irenehotwire.pw.toml"
+hash = "2e32813c3a8bd689189c396920d6d0d0d255335d0edce3292e4cc9952b033ff8"
 metafile = true
 
 [[files]]
@@ -105,28 +110,23 @@ hash = "105fed51582f6d1a090934400a2871d7085be0447f43817fda61ba46edcec9f0"
 metafile = true
 
 [[files]]
-file = "mods/noxesium.pw.toml"
-hash = "1745c56aa861a34ec1ba5d5b0f70b890d04335f66f8e1761aaf671cbce6eaeb1"
-metafile = true
-
-[[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "d49c01af9152bf9862850ed438b7f51a23705fe87820e227f2ad4a1e6f76b0de"
+hash = "8c2fa20aa05aab9c0624a19f1b2fc39c466e956a0293ac7aab3e5b482169d4da"
 metafile = true
 
 [[files]]
 file = "mods/polycompose.pw.toml"
-hash = "6c0784721084f808779c256165eb5b04dc4b479c5c9bad81996620885b68a17b"
+hash = "726404271b6bc0f8a840ae77a0beb9b927bdb3da582a705b14991b0d3900992e"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "50f0d2456ef2fdbb302626d5ce2765c5baa856bdede91c4ebd0a68430d0261d6"
+hash = "f238172329946da132c9eaa3e48cd6ad6c71566b97d93702ddc3dceee1d7a450"
 metafile = true
 
 [[files]]
 file = "mods/polysprint.pw.toml"
-hash = "56232ee32ad69f1cb4c4867396556a34c66407dcf8d11e5bb2423ea73ab72490"
+hash = "2c439f559d4f8eca8deca09bf18baa790af177a882cdaf2aa0e51bfe51213918"
 metafile = true
 
 [[files]]
@@ -136,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/resourcify.pw.toml"
-hash = "b56f77894dfb56a2b0895f8d003903e77b102f3e6f96e0b171a3f42dde828c73"
+hash = "13e5531bf9b12e9fe0a1aeb43f3e942a6337ebb8dea854f419c41db9a39d2a6f"
 metafile = true
 
 [[files]]
@@ -181,7 +181,7 @@ metafile = true
 
 [[files]]
 file = "mods/walksylib.pw.toml"
-hash = "dfd8b9ad9b6fbd069456f893100f66c3d68b3bbd27111905ff8de62351ff69fc"
+hash = "f6ccf260da67170bf84de1cffe028e05523e71d0f698eea3151caebd757d3698"
 metafile = true
 
 [[files]]

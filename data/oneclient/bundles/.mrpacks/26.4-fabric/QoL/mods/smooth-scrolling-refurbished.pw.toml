@@ -1,0 +1,17 @@
+id = "trr0scVt"
+enabled = true
+hidden = false
+name = "Smooth Scrolling Refurbished"
+filename = "SmoothScrollingRefurbished+26.4-1.11.1.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/trr0scVt/versions/f1xAbVsF/SmoothScrollingRefurbished%2B26.4-1.11.1.jar"
+hash-format = "sha512"
+hash = "b20c329c544cb1da1f30d791e8a35f84cbe5d87bd200e1d3992d2c7ef55589c3b40d35c3df21c9d6c919cf003fd73cb4a1d0cc517f861fba154956a1af881742"
+
+[update]
+[update.modrinth]
+mod-id = "trr0scVt"
+version = "f1xAbVsF"

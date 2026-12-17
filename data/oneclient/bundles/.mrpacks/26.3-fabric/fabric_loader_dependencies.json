@@ -1,9 +1,19 @@
 {
   "version": 1,
   "overrides": {
+    "autobuild": {
+      "+breaks": {
+        "wwaypoints": "<0.9.2"
+      }
+    },
     "centered-crosshair": {
       "+breaks": {
         "firstt": "*"
+      }
+    },
+    "cwb": {
+      "+breaks": {
+        "chloride": "*"
       }
     },
     "entityculling": {
@@ -24,6 +34,11 @@
     "itemphysiclite": {
       "+breaks": {
         "itemphysic": "*"
+      }
+    },
+    "ixeris": {
+      "+breaks": {
+        "rawinputbuffer": "*"
       }
     },
     "nbtac": {

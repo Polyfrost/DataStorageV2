@@ -78,7 +78,7 @@ function checkBundle(bundlePath, bundle) {
     if (!modId) continue;
     if (modId.toLowerCase() === bundle.toLowerCase()) {
       errors.push(
-        `${modPath} uses the defualt mod id. This is not recommended but not blocked`
+        `${modPath} uses the default mod id. This is not recommended but not blocked`
       );
     }
     if (modIds.includes(modId)) {

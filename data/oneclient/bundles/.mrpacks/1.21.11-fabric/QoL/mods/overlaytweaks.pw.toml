@@ -2,16 +2,16 @@ id = "wql2D9Gj"
 enabled = true
 hidden = false
 name = "Overlay Tweaks"
-filename = "overlaytweaks-2.0.4-hotfix.1+1.21.11-fabric.jar"
+filename = "overlaytweaks-2.0.5+1.21.11-fabric.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/wql2D9Gj/versions/3byB04mf/overlaytweaks-2.0.4-hotfix.1%2B1.21.11-fabric.jar"
+url = "https://cdn.modrinth.com/data/wql2D9Gj/versions/uDX97HsE/overlaytweaks-2.0.5%2B1.21.11-fabric.jar"
 hash-format = "sha512"
-hash = "aa705ae4199c35b61bd653c3ed181c9fbb9635d8bc8539d15fc918437263fc9a6df9e37ffe071b8b5ce6642e5479c04f6d2ac9143846cec0c28b30ee7c0e38a0"
+hash = "c510b0c7cd63d404d43a0872de645411fdf4fcd80185648998e7faecd2150deeea4822a52f29d542cdd9241b707b71db4c92bbc3da588e88c63b9bc3a39c2110"
 
 [update]
 [update.modrinth]
 mod-id = "wql2D9Gj"
-version = "3byB04mf"
+version = "uDX97HsE"

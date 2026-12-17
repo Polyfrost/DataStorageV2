@@ -2,15 +2,15 @@ id = "PBbfPJZN"
 enabled = true
 hidden = false
 name = "Better Screens"
-filename = "betterscreens-2.1.1-hotfix.3+1.8.9-fabric.jar"
+filename = "betterscreens-4.1.1+1.8.9-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/PBbfPJZN/versions/FmsDiYZ1/betterscreens-2.1.1-hotfix.3%2B1.8.9-fabric.jar"
+url = "https://cdn.modrinth.com/data/PBbfPJZN/versions/dSC7qnMw/betterscreens-4.1.1%2B1.8.9-fabric.jar"
 hash-format = "sha512"
-hash = "477870d7e5b30ac5443f0ed4741a75ad1aa2aed1c23c90753a6711e9e5a6405be9bc40593f664f4141f5c6d25f0e86453b3f27718b89c9a37d4167b0d0fbeb56"
+hash = "c9cfb196335fac32f645c19c05d1f389f8b38f37cd4d7f97105a2fc4c568ba274b03ff26cac778ded694f5742297e4dfc4a6c14d525eb80c09fcfbb2b2d3cc20"
 
 [update]
 [update.modrinth]
 mod-id = "PBbfPJZN"
-version = "FmsDiYZ1"
+version = "dSC7qnMw"

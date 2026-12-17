@@ -1,0 +1,17 @@
+id = "9hBcHk2a"
+enabled = true
+hidden = false
+name = "LootBeams (Fabric)"
+filename = "lootbeams-1.21.11-fabric.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/9hBcHk2a/versions/vsxZ4fKB/lootbeams-1.21.11-fabric.jar"
+hash-format = "sha512"
+hash = "ffa2c41f180031aa5493bbf8da2c5451a2a3b7e7d973411589c9e5921777e8f58ddf26ffa63bd74b3d22f8412f50ff1779eb07ebf6441144a42687c543fe6024"
+
+[update]
+[update.modrinth]
+mod-id = "9hBcHk2a"
+version = "vsxZ4fKB"

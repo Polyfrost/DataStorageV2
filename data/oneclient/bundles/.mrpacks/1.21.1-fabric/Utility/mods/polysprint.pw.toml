@@ -2,16 +2,16 @@ id = "i9xRThb3"
 enabled = true
 hidden = false
 name = "PolySprint"
-filename = "polysprint-1.3.5+1.21.1.jar"
+filename = "polysprint-1.3.8+1.21.1.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/i9xRThb3/versions/FUQWntWf/polysprint-1.3.5%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/i9xRThb3/versions/bs5eIICc/polysprint-1.3.8%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "e397f657071d1dbc66ad06f87bc15125964a2184e989995017d8c33a7f97d8d7edc1f0e03b1871d6b812d2d19888d3f02c6eb5ef49dbeb6197b57e93e87e1174"
+hash = "f99abbd8b43a231072bfbfbff66bd8d9334eec05a71fddda1d39c78aef70350c4b8127e247acb8f6a06107dad9160323bd3c8439bff6b517bfa38759b3900fbf"
 
 [update]
 [update.modrinth]
 mod-id = "i9xRThb3"
-version = "FUQWntWf"
+version = "bs5eIICc"

@@ -1,0 +1,17 @@
+id = "1yIQcc2b"
+enabled = true
+hidden = false
+name = "EvergreenHUD"
+filename = "evergreenhud-3.10.4+26.4.jar"
+side = "client"
+type = "normal"
+
+[download]
+url = "https://cdn.modrinth.com/data/1yIQcc2b/versions/dEX4Gk3t/evergreenhud-3.10.4%2B26.4.jar"
+hash-format = "sha512"
+hash = "910fea0de85bc26acb152aec8bac837ae98996ffded382041b2d4eeef6c1534dc429ba939cd649857f2c129fd0e008f5dc5933df175efa4ca36276060852fdaf"
+
+[update]
+[update.modrinth]
+mod-id = "1yIQcc2b"
+version = "dEX4Gk3t"

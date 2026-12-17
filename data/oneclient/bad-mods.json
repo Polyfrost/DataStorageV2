@@ -204,6 +204,14 @@
         },
         {
             "project-ids": {
+                "modrinth": "jtbWrw3s"
+            },
+            "name": "Raw Input Buffer",
+            "author": "Walksy",
+            "explanation": "/oneclient/bad_mods_mds/raw-input-buffer.md"
+        },
+        {
+            "project-ids": {
                 "modrinth": "ZP7xHXtw",
                 "curseforge": "833233"
             },
@@ -240,6 +248,12 @@
                     }
                 }
             ]
+        },
+        {
+            "hash": "f55301d84e25a06c33b08af7d4e954a1f8dbf28e",
+            "name": "AppleSkin Lunge Fix",
+            "author": "SirCool145",
+            "explanation": "/oneclient/bad_mods_mds/apple-skin-lunge-fix.md"
         },
         {
             "hash": "0011dbc63720e3bb82559ee5125696bc7f33390c",
@@ -342,6 +356,30 @@
             "name": "Better X-Ray",
             "author": "realrbn",
             "explanation": "/oneclient/bad_mods_mds/betterxray.md"
+        },
+        {
+            "project-ids": {
+                "modrinth": "A6iVd0QT",
+                "curseforge": "1512037"
+            },
+            "name": "HitColor X",
+            "author": "Contt",
+            "explanation": "/oneclient/bad_mods_mds/hitcolorx.md",
+            "alternatives": [
+                {
+                    "project-ids": {
+                        "modrinth": "6zatK8W5"
+                    }
+                }
+            ]
+        },
+        {
+            "project-ids": {
+                "modrinth": "weAHXUvw"
+            },
+            "name": "Kind's Crystal Optimizer",
+            "author": "KinditMc",
+            "explanation": "/oneclient/bad_mods_mds/kinds-crystal-optimizer.md"
         }
     ]
 }
