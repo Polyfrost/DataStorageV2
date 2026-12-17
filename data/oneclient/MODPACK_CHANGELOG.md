@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+- Re-added Iris to the 26.4.1 pack now that it has a working build. ([Changelog](https://modrinth.com/mod/iris/version/1.12.5+26.4.1-fabric))
+
 ## [2.0.697] - 2026-12-17
 
 ### Changed
