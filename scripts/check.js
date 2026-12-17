@@ -3,6 +3,7 @@ const path = require("path");
 
 const toml = require("@iarna/toml");
 const { checkModIndex } = require("./lib/packwiz-index.js");
+const { checkSkyBlockTags } = require("./lib/skyblock-tags");
 
 const errors = [];
 // Modrinth project ids of every bundled mod, for validating disable-warnings.json
@@ -139,6 +140,11 @@ if (fs.existsSync(DISABLE_WARNINGS_FILE)) {
     }
   }
 }
+
+const oneClientData = path.join(__dirname, "..", "data", "oneclient");
+const readCatalog = (catalog) =>
+  JSON.parse(fs.readFileSync(path.join(oneClientData, catalog, "metadata.json"), "utf8"));
+errors.push(...checkSkyBlockTags(readCatalog("versions"), readCatalog("bundles")));
 
 if (errors.length > 0) {
   errors.forEach((error) => console.log(error));
