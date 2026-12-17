@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added uku's Armor HUD to the 26.4 bundles now that it supports 26.4.
+
 ## [2.0.690] - 2026-12-17
 
 ### Added

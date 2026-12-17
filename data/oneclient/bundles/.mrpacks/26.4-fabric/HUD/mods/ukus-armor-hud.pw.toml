@@ -1,0 +1,16 @@
+id = "wF189hn9"
+enabled = true
+hidden = false
+name = "uku's Armor HUD"
+filename = "ukus-armor-hud-fabric-0.15.0+mc26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wF189hn9/versions/30nb8nS2/ukus-armor-hud-fabric-0.15.0%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "e7bf91db3180812c651d284a27b69f180f205c3e04fe71424cbd16b78fd7e33e997ff8c12050ff9a01a0535aadae0ae31245b145f8e6260ef1b8d3129421a2cf"
+
+[update]
+[update.modrinth]
+mod-id = "wF189hn9"
+version = "30nb8nS2"
