@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Updated Lithium from 0.27.0 to 0.27.1 on 26.4. ([Changelog](https://modrinth.com/mod/lithium/version/mc26.4-0.27.1-fabric))
 - Migrated the 26.4 pack to 26.4.1.
+- Updated Hotwire from 0.9.8.1-beta.3 to 0.9.8.2-beta. ([Changelog](https://modrinth.com/mod/irenehotwire/version/0.9.8.2-beta+mc26.1-26.4))
 
 ## [2.0.691] - 2026-12-17
 
