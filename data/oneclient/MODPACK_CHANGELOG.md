@@ -2138,7 +2138,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/4955158d8a57018d38b687000fc57a727dbfb603...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/b19f23bed35defe3d4500b7d53afe51c06386178...HEAD
+[2.0.695]: https://github.com/Polyfrost/DataStorageV2/compare/4955158d8a57018d38b687000fc57a727dbfb603...b19f23bed35defe3d4500b7d53afe51c06386178
 [2.0.691]: https://github.com/Polyfrost/DataStorageV2/compare/156ced65e3101ab6825c26080c0e10461d8fe490...4955158d8a57018d38b687000fc57a727dbfb603
 [2.0.690]: https://github.com/Polyfrost/DataStorageV2/compare/7182af290f2c7a1c0f815ddec16feb68e5d2c400...156ced65e3101ab6825c26080c0e10461d8fe490
 [2.0.685]: https://github.com/Polyfrost/DataStorageV2/compare/3cb52f729bbfeba62033263b91fbb6d0f4afa50f...7182af290f2c7a1c0f815ddec16feb68e5d2c400
