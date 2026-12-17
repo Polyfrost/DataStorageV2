@@ -2,16 +2,16 @@ id = "S1v2ASLQ"
 enabled = true
 hidden = false
 name = "Freelook"
-filename = "freelook-2.3.5+mc1.8.9.jar"
+filename = "freelook-ornithe-3.0.0+1.8.9.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/S1v2ASLQ/versions/H42zlB8v/freelook-2.3.5%2Bmc1.8.9.jar"
+url = "https://cdn.modrinth.com/data/S1v2ASLQ/versions/L44EVfmS/freelook-ornithe-3.0.0%2B1.8.9.jar"
 hash-format = "sha512"
-hash = "ed7a9893bbcbf748b9c63fa9fd77d32f884e2778f27ef86bc9c973a837cf005534f262616bc579161058745834ef9b772c1229b7338bb84909faa9115b044ecd"
+hash = "266411da44b4847a5a38d95d97c4b8c112943574c416a4252791c379e78d1cd159e3d7fec09cee26faa8ab981b00e90c6f50e678d5cd50e16561fbbe64847d06"
 
 [update]
 [update.modrinth]
 mod-id = "S1v2ASLQ"
-version = "H42zlB8v"
+version = "L44EVfmS"
