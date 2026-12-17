@@ -11,7 +11,8 @@
       "id": "talonmc",
       "name": "TalonMC",
       "address": "mc.talonmc.net",
-      "outline_color": "rainbow"
+      "outline_color": "rainbow",
+      "minecraft_versions": [">=1.9"]
     }
   ]
 }
