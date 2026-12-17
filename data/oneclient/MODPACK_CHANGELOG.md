@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.7.3 to 2.7.4, and from 2.7.2 to 2.7.4 on 26.4.1. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/e1mWEML3))
+
 ## [2.0.699] - 2026-12-17
 
 ### Added
