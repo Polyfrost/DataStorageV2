@@ -6,9 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.697] - 2026-12-17
+
 ### Changed
 
 - Updated Poly+ (PolyPlus) from 2.7.2 to 2.7.3. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/khLGQUkc))
+- Updated Simple Voice Chat to 2.6.28. ([Changelog](https://modrinth.com/project/9eGKb6K1/version/yAnufIxa))
+- Updated Collective from 9.1 to 9.2. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/DlOHAA2l))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.2-alpha.0.159 to 0.4.2-alpha.0.170. ([Changelog](https://modrinth.com/project/VSNURh3q/version/1FcXloUB))
+- Updated Fabric API from 0.169.4 to 0.169.5. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/tqkeSlzt))
+- Updated Optimized Block Entities from 1.2.18 to 1.3.0. ([Changelog](https://modrinth.com/project/AtOSAunf/version/LIF9XTnx))
 
 ### Removed
 
@@ -2138,7 +2145,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/b19f23bed35defe3d4500b7d53afe51c06386178...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/f61aa712d5758eb043ee485d231bf39a034a714b...HEAD
+[2.0.697]: https://github.com/Polyfrost/DataStorageV2/compare/b19f23bed35defe3d4500b7d53afe51c06386178...f61aa712d5758eb043ee485d231bf39a034a714b
 [2.0.695]: https://github.com/Polyfrost/DataStorageV2/compare/4955158d8a57018d38b687000fc57a727dbfb603...b19f23bed35defe3d4500b7d53afe51c06386178
 [2.0.691]: https://github.com/Polyfrost/DataStorageV2/compare/156ced65e3101ab6825c26080c0e10461d8fe490...4955158d8a57018d38b687000fc57a727dbfb603
 [2.0.690]: https://github.com/Polyfrost/DataStorageV2/compare/7182af290f2c7a1c0f815ddec16feb68e5d2c400...156ced65e3101ab6825c26080c0e10461d8fe490
