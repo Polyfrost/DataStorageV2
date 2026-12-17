@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/bettergamma.pw.toml"
-hash = "6c46ad64f9daf7cfb464cf4b0326307e60cac4ba974d45b6e8307cceded59445"
+hash = "5a329bab0fb8ab37cb86b178ddbf93227662668592cbef811c2b5de2b997f12b"
 metafile = true
 
 [[files]]
@@ -55,6 +55,11 @@ hash = "708ebcbf94b9784aaa9522d3d43253c021f2f1457c8e5538d9e7ebafbea40a71"
 metafile = true
 
 [[files]]
+file = "mods/custom-block-highlight.pw.toml"
+hash = "a6db8523b3dd25be45c5fec46f47a10d36c4351eb48520a2a38edaa8c81eec40"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "1fabd4b2a25c62e8bf06d71b7a78a53b09d71b6cdb9696265ba1c5513d9beabd"
 metafile = true
@@ -66,7 +71,7 @@ metafile = true
 
 [[files]]
 file = "mods/hitbox.pw.toml"
-hash = "8a85a56447db42ec24072daafaa95f194bfd59af114a7240ba37875870c21ee9"
+hash = "7d7d4010b88eea7337058e46442956e7422c90db498a65df5bc402242c7ff1c2"
 metafile = true
 
 [[files]]
@@ -96,7 +101,7 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "314ac803bcc9555be2696c96c63fe19cf617a84c3d4ff367e7570b06510d000f"
+hash = "1b3578e44769807eb20c57d11efb99cf1631c2e4c0e4d2bf62ead50121e5dd15"
 metafile = true
 
 [[files]]
@@ -111,7 +116,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "1144c168f8fb87df62a1a2a23c6c3d4d6bd49313e8167d72d9e3c9e2d4f01fc9"
+hash = "b9d8c5a3c39d56357a2f1fb90660adc878fba3af8401be9463e13aaabe1c1230"
 metafile = true
 
 [[files]]

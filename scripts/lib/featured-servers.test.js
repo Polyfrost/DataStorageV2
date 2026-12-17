@@ -78,3 +78,17 @@ test("rejects duplicate server and campaign ids", () => {
   assert.ok(errors.some((error) => error.includes("id duplicates")));
   assert.ok(errors.some((error) => error.includes("campaign_id duplicates")));
 });
+
+test("validates minecraft_versions", () => {
+  const errorsFor = (minecraft_versions) =>
+    validateFeaturedServers({ schema_version: 1, servers: [server({ minecraft_versions })] });
+
+  for (const valid of [[">=1.9"], ["1.8.9", ">=1.9 <1.21"]]) {
+    assert.deepEqual(errorsFor(valid), [], JSON.stringify(valid));
+  }
+  for (const invalid of [">=1.9", null, [], [""], [" "], [" >=1.9"], [1.9]]) {
+    assert.deepEqual(errorsFor(invalid), [
+      "servers[0].minecraft_versions must be a non-empty array of non-empty trimmed strings when present",
+    ], JSON.stringify(invalid));
+  }
+});

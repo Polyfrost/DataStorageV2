@@ -2,16 +2,16 @@ id = "eQke7g17"
 enabled = true
 hidden = false
 name = "wWaypoints"
-filename = "wWaypoints 0.9.1 Fabric 26.2.jar"
+filename = "wWaypoints 0.9.2 Fabric 26.2.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/eQke7g17/versions/BpV3lCbB/wWaypoints%200.9.1%20Fabric%2026.2.jar"
+url = "https://cdn.modrinth.com/data/eQke7g17/versions/8udEml2O/wWaypoints%200.9.2%20Fabric%2026.2.jar"
 hash-format = "sha512"
-hash = "b36a9c7da66c56b4349e67c00ed0ac8e6f58b9d770ff2543b078fae6ec78ee3945b1f84ee21370e6f8e5396ad315a8e7fd49d7c685aa7fcbe6644b19a712a506"
+hash = "af7b22fa29c93df4182cbe069297628606f56b57b831d1181ab49312ffa0af815a492c906f89ccbfa6cb208bea334f52bf29d3f36033e5c2f10b4fddb7204a90"
 
 [update]
 [update.modrinth]
 mod-id = "eQke7g17"
-version = "BpV3lCbB"
+version = "8udEml2O"

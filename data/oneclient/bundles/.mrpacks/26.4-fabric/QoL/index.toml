@@ -91,7 +91,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "649d09072f5dbca0f1239d42a7090c22f3357015290adde3d37d36f0cd5b67c3"
+hash = "e30f7e993919f641b668b3aee414bb92d9a4aa6986d2199d561453220c53a480"
 metafile = true
 
 [[files]]
@@ -117,6 +117,11 @@ metafile = true
 [[files]]
 file = "mods/flashback.pw.toml"
 hash = "1ed524a206c4c60aee473c051380913dd6d1cd3040c802296e7aa6e8bdb4c81b"
+metafile = true
+
+[[files]]
+file = "mods/freelook-oneconfig.pw.toml"
+hash = "ae5e7a08553fcbc6902efcd33361678e379a22bf41bb11d3afb3c119598ff8f0"
 metafile = true
 
 [[files]]
@@ -176,7 +181,7 @@ metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "314ac803bcc9555be2696c96c63fe19cf617a84c3d4ff367e7570b06510d000f"
+hash = "1b3578e44769807eb20c57d11efb99cf1631c2e4c0e4d2bf62ead50121e5dd15"
 metafile = true
 
 [[files]]
@@ -216,7 +221,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "1144c168f8fb87df62a1a2a23c6c3d4d6bd49313e8167d72d9e3c9e2d4f01fc9"
+hash = "b9d8c5a3c39d56357a2f1fb90660adc878fba3af8401be9463e13aaabe1c1230"
 metafile = true
 
 [[files]]
@@ -276,7 +281,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyboxify.pw.toml"
-hash = "6ddd9ab3a13744084ef32ab3256abc0ede1df3e23cf5d48020047aff3de3f558"
+hash = "e96d2c34ce79d682a53163083f1e7043d0350fb7662b80ca2754aa738ad2879c"
 metafile = true
 
 [[files]]
@@ -300,6 +305,11 @@ hash = "e5fae3d2c87c79da981a43b20ef5da28db0126510ee9a49c0fa7931a2e2d4063"
 metafile = true
 
 [[files]]
+file = "mods/ukulib.pw.toml"
+hash = "4fa2ad4d4e0315dca7966bbd480643280e62899fa6a7e8dfb096db51611013ae"
+metafile = true
+
+[[files]]
 file = "mods/unilib.pw.toml"
 hash = "b88e32719211e723e4312b347996be983b3e863951fd49034ac748496709a3d4"
 metafile = true
@@ -307,6 +317,11 @@ metafile = true
 [[files]]
 file = "mods/walksylib.pw.toml"
 hash = "50455390e052d2e6f8d6e9a2df1d6a33863d7dc883f241a4157cdb5ef05b2cde"
+metafile = true
+
+[[files]]
+file = "mods/wwaypoints.pw.toml"
+hash = "be483b6a24fa55d93685fe83615a03d8bd276a955d883eb679844997ebfe6a82"
 metafile = true
 
 [[files]]

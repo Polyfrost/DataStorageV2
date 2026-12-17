@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "e2b17e34ef58cf909423c5e70fe91d762de9fe2f5587205fba75242eb71200fd"
+hash = "a7c03eaf4f0e8f69498123c4b5f86b3586a3da7dcf4ad5dda4d88847caa72546"
 metafile = true
 
 [[files]]
@@ -52,6 +52,11 @@ metafile = true
 [[files]]
 file = "mods/faster-shadow-mapper.pw.toml"
 hash = "c480178f8d95377572b7124c38c38a5e2e127c7898bb76d0717105d15dc6d1aa"
+metafile = true
+
+[[files]]
+file = "mods/fastserverpings.pw.toml"
+hash = "8ff2cc0e503f1a13c41b34d87eddb3f60f490471932cb051052d79d69fa1d6cc"
 metafile = true
 
 [[files]]
@@ -111,12 +116,12 @@ metafile = true
 
 [[files]]
 file = "mods/obe.pw.toml"
-hash = "5970830c92f2c0a34831892a143b00b07544047b9469a3537057233183cb482e"
+hash = "8790e8e0adc70ee51ccec172dfee053ba5a8b709bd29c19c159962354f518cf7"
 metafile = true
 
 [[files]]
 file = "mods/oneconfig.pw.toml"
-hash = "314ac803bcc9555be2696c96c63fe19cf617a84c3d4ff367e7570b06510d000f"
+hash = "1b3578e44769807eb20c57d11efb99cf1631c2e4c0e4d2bf62ead50121e5dd15"
 metafile = true
 
 [[files]]
@@ -136,12 +141,12 @@ metafile = true
 
 [[files]]
 file = "mods/polydium.pw.toml"
-hash = "878e0910a2c9dd829774c49d2b031d688c8e9a6aab021599c7f028b8e10dd5ed"
+hash = "9ee15828ba26995ba61525d36944f635412cfbc08d54fb532ae768faffd1b0c9"
 metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "1144c168f8fb87df62a1a2a23c6c3d4d6bd49313e8167d72d9e3c9e2d4f01fc9"
+hash = "b9d8c5a3c39d56357a2f1fb90660adc878fba3af8401be9463e13aaabe1c1230"
 metafile = true
 
 [[files]]
@@ -196,7 +201,7 @@ metafile = true
 
 [[files]]
 file = "mods/tekst.pw.toml"
-hash = "7d623034153a40ad07f17dccf0997b5c6776eb3b4f8f5443061d39476b8c3ea1"
+hash = "9e163f86e5bbaaf56666020b9857ce285f657480a8b8ccf00e3baea5aeb34804"
 metafile = true
 
 [[files]]

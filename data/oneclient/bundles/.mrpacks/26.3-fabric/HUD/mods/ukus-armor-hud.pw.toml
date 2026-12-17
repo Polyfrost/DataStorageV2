@@ -2,16 +2,16 @@ id = "wF189hn9"
 enabled = true
 hidden = false
 name = "uku's Armor HUD"
-filename = "ukus-armor-hud-fabric-0.14.0+mc26.3.jar"
+filename = "ukus-armor-hud-fabric-0.14.1+mc26.3.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/wF189hn9/versions/URl1E7bP/ukus-armor-hud-fabric-0.14.0%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/wF189hn9/versions/KcW732s4/ukus-armor-hud-fabric-0.14.1%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "fa7ec8789ed0977f94ab6ea25c00ee9cd7e9542824e5e1817b5ea0a8a5d575923b73611a72b3b3cffe310ac59e50fd9b3961ef6459485c310388716c3b307ffe"
+hash = "06c78ef113f89b147ef525d972f665cb2b176d75d72f55b98d998c8000620371cd3a64f68b25b8fd08c863f5b2c05c48e1a8657929afc2cd7c7458c22ea91397"
 
 [update]
 [update.modrinth]
 mod-id = "wF189hn9"
-version = "URl1E7bP"
+version = "KcW732s4"
