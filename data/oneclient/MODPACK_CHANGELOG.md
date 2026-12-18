@@ -6,10 +6,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.706] - 2026-12-18
+
 ### Added
 
 - Added Noteable as an optional QoL mod, for keeping sticky notes in game. It's off by default.
 - Re-added Controlify to the 26.4.1 pack. It was mistakenly flagged as broken before.
+
+### Changed
+
+- Updated BetterGamma from 2.3.5 to 2.4.0. ([Changelog](https://modrinth.com/project/GbTwnB48/version/JNSitSua))
+- Updated Collective from 9.2 to 9.3. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/7AtSXgXE))
+- Updated Cubes Without Borders from 5.0.0 to 5.0.1. ([Changelog](https://modrinth.com/project/ETlrkaYF/version/CGyl1P7E))
+- Updated Effect Timer Plus from 3.105.0-beta.1 to 3.106.0. ([Changelog](https://modrinth.com/project/JIUF2Wb5/version/Y95hLYru))
+- Updated Fabric API from 0.169.4 to 0.170.0 on 26.3. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/uim1dISX))
+- Updated Fabric API from 0.169.5 to 0.170.0 on 26.4.1. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/ePTbzLyF))
+- Updated Favorita from 1.2.1 to 1.3.0. ([Changelog](https://modrinth.com/project/XLpX6IPW/version/Yqvk954A))
+- Updated Hotwire from 0.9.8.2-beta to 0.9.8.2-beta.2. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/vbfU87nh))
+- Updated Jade 🔍 from 26.4.2 to 26.4.3. ([Changelog](https://modrinth.com/project/nvQzSEkH/version/cyoM09gp))
+- Updated LibJF from 26.4.1 to 26.4.2. ([Changelog](https://modrinth.com/project/WKwQAwke/version/TkVx29d6))
+- Updated Optimized Block Entities from 1.2.19 to 1.3.0 on 1.21.11 and 26.1.2. ([Changelog](https://modrinth.com/project/AtOSAunf/version/eRDS78cN))
+- Updated Optimized Block Entities from 1.2.18 to 1.3.0 on 26.2. ([Changelog](https://modrinth.com/project/AtOSAunf/version/g5Ltk1Jj))
+- Updated Screencapper from 2.5.0 to 2.6.0. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/jrXnL7mD))
+- Updated Sodium Extra from 0.9.9 to 0.9.10. ([Changelog](https://modrinth.com/project/PtjYWJkn/version/tYzJ2H4y))
 
 ## [2.0.701] - 2026-12-17
 
@@ -2174,7 +2193,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/3c7b72d170a8a417dc99a823261ced97b9874d3d...HEAD
+[2.0.706]: https://github.com/Polyfrost/DataStorageV2/compare/b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2...3c7b72d170a8a417dc99a823261ced97b9874d3d
 [2.0.701]: https://github.com/Polyfrost/DataStorageV2/compare/62e8c26fa944057b2aaacae2e85a7b9ca9247f22...b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2
 [2.0.700]: https://github.com/Polyfrost/DataStorageV2/compare/9f7ce4282fbe297c41649ec495cfad9ae73310ce...62e8c26fa944057b2aaacae2e85a7b9ca9247f22
 [2.0.699]: https://github.com/Polyfrost/DataStorageV2/compare/f61aa712d5758eb043ee485d231bf39a034a714b...9f7ce4282fbe297c41649ec495cfad9ae73310ce
