@@ -1,3 +1,49 @@
+# 2.16.0
+
+- fix: restore and update bundle mods on retired game versions
+- fix: users that are not using sharing clusters are no longer sending requests
+- chore: send game version and loader with Modrinth downloads
+- fix: replace damaged files in the content cache instead of reusing them
+- fix: crash before startup when OPENSSL_ia32cap is set
+- fix: refresh version art after the startup sync
+- chore: log when a game exits
+- fix: garbled dash in the disable warning
+- fix: baners that couldnt be downscaled now do not show, instead of showing original
+- fix: modpack unpacking speed
+- feat: added duplicating instances
+- feat: take a thread dump from the live log
+- feat: write a crash report when the launcher fails before logging starts
+- fix: stop retrying a failed token renewal on every request
+- fix: remove empty row under the wardrobe tabs on outfits and skins
+- chore: keep a picked loader version through bundle updates
+- feat: dropping a skin file opens add skin in wardrobe
+- fix: appereance menu accent preview containers fix
+- fix: retry response bodies cut off mid-read
+- fix: let the game save before Stop kills it on Windows
+- chore: say which instance is using the shared folder on Folder in use
+- fix: read full Mojang and Corretto versions for the Java 25 floor
+- feat: show mclogs upload confirmation, preserve keyboard focus
+- fix: offer Verify Files for damaged class bytes
+- chore: maximize the launcher on Linux after the window is shown
+- fix: keep .disabled files switched off on .mrpack import
+- fix: put the persona badge texts on one baseline
+- fix: use readable text on the theme card's Play button
+- chore: made the crash dialog wider
+- chore: default to 1.5 GB of memory on 4 GB machines
+- feat: search installed content by author
+- fix: start bundle downloads past the launch deadline
+- fix: wardrobe sign-in error after wearing a skin
+- fix: keep mods when a version's bundles are removed
+- chore: carry options.txt, server list and hotbars over on migrate
+- chore: tell users their PC ran out of memory on native OOM
+- fix: look up osl modules under the osl project
+- feat: use OneClient's Java for instances imported with Improve
+- chore: use piston-meta for the Mojang Java index
+- fix: skip chat requests while signed out
+- feat: make overview badges and stat units translatable
+- fix: close the image viewer when clicking outside the image
+- fix: cut off long mod names in the update popup
+
 # 2.15.0
 
 - Change default version type from major to minor
