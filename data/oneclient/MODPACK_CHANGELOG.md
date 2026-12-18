@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - Added Noteable as an optional QoL mod, for keeping sticky notes in game. It's off by default.
+- Re-added Controlify to the 26.4.1 pack. It was mistakenly flagged as broken before.
 
 ## [2.0.701] - 2026-12-17
 
