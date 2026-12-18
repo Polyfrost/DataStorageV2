@@ -1,14 +1,12 @@
 "use strict";
 
 /**
- * Fails when a mod in any bundle has no entry in PolyPlus's bundled mod order, since OneConfig
- * sorts cards missing from that order to the top of the mod list.
+ * Fails when a mod in any bundle has no entry in data/oneclient/mod-order.txt, the order PolyPlus
+ * gives OneConfig's mod list, since OneConfig sorts cards missing from it to the top of the list.
  *
  * Native OneConfig card ids are read from each jar's bytecode. Mods without a card (libraries, mods
  * without a config screen, cards OneConfig hides) and compat card ids that differ from the mod id go
  * in scripts/mod-order-check.json.
- *
- * MOD_ORDER overrides where the order is read from (a path or URL), e.g. a local PolyPlus checkout.
  */
 
 const fs = require("node:fs");
@@ -20,16 +18,8 @@ const { configIdsFromJar } = require("./lib/config-ids.js");
 
 const MRPACKS_DIR = path.join(__dirname, "..", "data", "oneclient", "bundles", ".mrpacks");
 const CONFIG_FILE = path.join(__dirname, "mod-order-check.json");
-const DEFAULT_ORDER =
-  "https://raw.githubusercontent.com/Polyfrost/PolyPlus/main/src/main/resources/assets/polyplus/mod-order";
+const ORDER_FILE = path.join(__dirname, "..", "data", "oneclient", "mod-order.txt");
 const CONCURRENCY = 16;
-
-async function readOrder(source) {
-  if (!/^https?:\/\//.test(source)) return fs.readFileSync(source, "utf-8").split("\n");
-  const res = await fetch(source);
-  if (!res.ok) throw new Error(`could not fetch ${source} (${res.status})`);
-  return (await res.text()).split("\n");
-}
 
 function packMods() {
   const out = [];
@@ -47,8 +37,7 @@ function packMods() {
 }
 
 async function main() {
-  const orderSource = process.env.MOD_ORDER || DEFAULT_ORDER;
-  const order = await readOrder(orderSource);
+  const order = fs.readFileSync(ORDER_FILE, "utf-8").split("\n");
   const config = JSON.parse(fs.readFileSync(CONFIG_FILE, "utf-8"));
 
   const entries = packMods();
@@ -99,15 +88,15 @@ async function main() {
 
   const { missing, stale } = checkModOrder(mods, order, config);
   for (const id of stale) console.log(`⚠️  ${id} is in mod-order-check.json but in no bundle`);
-  console.log(`Checked ${mods.size} mods against ${orderSource}`);
+  console.log(`Checked ${mods.size} mods against ${path.relative(process.cwd(), ORDER_FILE)}`);
   if (missing.length === 0 && failedLoads === 0) {
-    console.log("✅ every mod is in the PolyPlus mod order or ignored");
+    console.log("✅ every mod is in the mod order or ignored");
     return;
   }
   for (const m of missing) {
     console.error(
       `❌ ${m.name} (${m.id}) in ${m.versions.join(", ")}: add ${m.cards.map((c) => `"${c}"`).join(", ")} to ` +
-        `PolyPlus src/main/resources/assets/polyplus/mod-order, or add it to scripts/mod-order-check.json ` +
+        `data/oneclient/mod-order.txt, or add it to scripts/mod-order-check.json ` +
         `("aliases" if its card id differs, "ignore" if it has no mod card)`
     );
   }

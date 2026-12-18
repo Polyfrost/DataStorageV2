@@ -16,7 +16,7 @@ function cardIds(modId, aliases = {}) {
  *
  * @param mods Map of mod id -> { name, versions: Set<string>, configIds?: Map<string, Set<string>> }
  *   (`configIds` maps each native config id to the versions it ships in)
- * @param order lines of PolyPlus's mod-order
+ * @param order lines of data/oneclient/mod-order.txt
  * @param config { aliases: {id: [cardId]}, ignore: {id: reason} }
  * @returns {{missing: {id, name, versions: string[], cards: string[]}[], stale: string[]}}
  *   `stale` lists alias/ignore keys for mods and configs no longer in any pack.
