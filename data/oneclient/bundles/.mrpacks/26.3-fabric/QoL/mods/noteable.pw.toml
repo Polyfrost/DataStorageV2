@@ -1,0 +1,16 @@
+id = "8CZovXCd"
+enabled = false
+hidden = false
+name = "Noteable"
+filename = "noteable-3.3.0+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8CZovXCd/versions/MPcI84Lk/noteable-3.3.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "ac116a995a3369c3f8693e82de5ce8a98d72300b1f227c410f6fbbab4c66edffac3dec3eab313b2147a3bf5bdd3d0617fcc1e317efdaa28beb7ac01252cd4ff5"
+
+[update]
+[update.modrinth]
+mod-id = "8CZovXCd"
+version = "MPcI84Lk"

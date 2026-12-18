@@ -150,6 +150,11 @@ hash = "e5a67b5bb01e67d773f10e753e9663a777b0418e38eccc537fc7e6377755e213"
 metafile = true
 
 [[files]]
+file = "mods/noteable.pw.toml"
+hash = "192507a7c7a4992127cd008ca1cf4a118531ceb6ef5f2f2165b5547de1716314"
+metafile = true
+
+[[files]]
 file = "mods/numerical-enchantments.pw.toml"
 hash = "d95275dfd4eda53106d1d82e1acc5c13d86d4928686e7a119ac7bed8b3ca27d2"
 metafile = true

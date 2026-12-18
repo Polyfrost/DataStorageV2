@@ -1,0 +1,16 @@
+id = "8CZovXCd"
+enabled = false
+hidden = false
+name = "Noteable"
+filename = "noteable-3.3.0+26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8CZovXCd/versions/tBhaufQH/noteable-3.3.0%2B26.2.jar"
+hash-format = "sha512"
+hash = "389c4895a2dd0fc3e2717b036e7fe9223850f7f94aa014a643306daf4ecd39071c3b3ec0e74cf457d7dcb7eef3d831ee8d92a326d1f9a360288a8474b2a7c7a5"
+
+[update]
+[update.modrinth]
+mod-id = "8CZovXCd"
+version = "tBhaufQH"

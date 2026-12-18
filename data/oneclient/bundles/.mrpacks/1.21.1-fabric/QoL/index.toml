@@ -220,6 +220,11 @@ hash = "b762ca9d8738437a22ca09ec7cb6ecef94c2c6637ba457d721dbca4f3d5c82f0"
 metafile = true
 
 [[files]]
+file = "mods/noteable.pw.toml"
+hash = "ec7cbf4192e7aeae2e08709a2331fc623db8fe74cf071aaa7d37e754beda3e38"
+metafile = true
+
+[[files]]
 file = "mods/nuit-interop.pw.toml"
 hash = "14cfe931dcfba11c9f45d9cccaeb57712a58a8e0c207eeb93f9ed0c7a02896c0"
 metafile = true

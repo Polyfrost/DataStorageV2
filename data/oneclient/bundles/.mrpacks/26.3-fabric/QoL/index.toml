@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "44972b7a074f9810d2b2e6fc693873263bc5f492e807c7b8eb220340a8b40200"
+hash = "fbc4c73ba404beb50584041ca9eb6559af590a4e34132c055be816be5d490614"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -202,6 +202,11 @@ metafile = true
 [[files]]
 file = "mods/no-chat-restrictions.pw.toml"
 hash = "d295b300ca4c84d68c786dd18b713b8845f723471003b14026ccc92f32ec1d76"
+metafile = true
+
+[[files]]
+file = "mods/noteable.pw.toml"
+hash = "8ec8dd60276f465ace26e681d32154606d7bf207e7909cbcfc4bd9a09c540fba"
 metafile = true
 
 [[files]]

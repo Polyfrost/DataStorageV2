@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Noteable as an optional QoL mod, for keeping sticky notes in game. It's off by default.
+
 ## [2.0.701] - 2026-12-17
 
 ### Added
