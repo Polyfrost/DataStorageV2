@@ -87,9 +87,14 @@ async function main() {
   }
 
   const { missing, stale, invalid } = checkModOrder(mods, order, config);
+  // PolyPlus puts this id and every one after it in the collapsed Advanced group
+  if (!order.some((l) => l.trim() === "skyboxify")) {
+    console.error('❌ "skyboxify" is missing from data/oneclient/mod-order.txt, PolyPlus needs it for the Advanced group');
+    process.exitCode = 1;
+  }
   for (const id of stale) console.log(`⚠️  ${id} is in mod-order-check.json but in no bundle`);
   console.log(`Checked ${mods.size} mods against ${path.relative(process.cwd(), ORDER_FILE)}`);
-  if (missing.length === 0 && invalid.length === 0 && failedLoads === 0) {
+  if (missing.length === 0 && invalid.length === 0 && failedLoads === 0 && !process.exitCode) {
     console.log("✅ every mod is in the mod order or ignored");
     return;
   }

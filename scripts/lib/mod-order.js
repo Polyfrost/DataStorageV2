@@ -25,7 +25,8 @@ function cardIds(modId, aliases = {}) {
  *   lines PolyPlus rejects, which makes it discard the whole order.
  */
 function checkModOrder(mods, order, config) {
-  const lines = order.map((l) => l.trim()).filter(Boolean);
+  // JS trim() also strips U+FEFF, which PolyPlus keeps (and then rejects the line), so keep it here too.
+  const lines = order.map((l) => l.replace(/^[^\S\uFEFF]+|[^\S\uFEFF]+$/g, "")).filter(Boolean);
   const ordered = new Set(lines);
   const aliases = config.aliases || {};
   const ignore = config.ignore || {};

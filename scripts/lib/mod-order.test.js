@@ -39,6 +39,6 @@ test("matches mod id, config file names and aliases; requires every native confi
 });
 
 test("flags order lines that are not card ids", () => {
-  const order = ["appleskin", "# Recommended order", "bad id", "ok:id/path-1.json"];
-  assert.deepEqual(checkModOrder(new Map(), order, {}).invalid, ["# Recommended order", "bad id"]);
+  const order = ["\uFEFFappleskin", "# Recommended order", "bad id", " ok:id/path-1.json\r"];
+  assert.deepEqual(checkModOrder(new Map(), order, {}).invalid, ["\uFEFFappleskin", "# Recommended order", "bad id"]);
 });
