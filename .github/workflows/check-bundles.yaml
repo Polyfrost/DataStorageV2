@@ -5,6 +5,7 @@ on:
       - data/oneclient/bundles/.mrpacks/**
       - data/oneclient/bundles/disable-warnings.json
       - data/oneclient/bundles/disable-warnings/**
+      - data/oneclient/mod-order.txt
       - scripts/mod-order-check.json
       - scripts/check-mod-order.js
       - scripts/lib/mod-order.js
@@ -14,11 +15,12 @@ on:
       - data/oneclient/bundles/.mrpacks/**
       - data/oneclient/bundles/disable-warnings.json
       - data/oneclient/bundles/disable-warnings/**
+      - data/oneclient/mod-order.txt
       - scripts/mod-order-check.json
       - scripts/check-mod-order.js
       - scripts/lib/mod-order.js
       - scripts/lib/config-ids.js
-  # PolyPlus's mod order and its configs change outside this repo
+  # Mod config ids come from jars that can change outside this repo
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
@@ -73,7 +75,7 @@ jobs:
         run: pnpm check:compat
 
   CheckModOrder:
-    name: Check every mod card is in the PolyPlus mod order
+    name: Check every mod card is in the mod order
     runs-on: ubuntu-latest
     steps:
       - name: Git checkout

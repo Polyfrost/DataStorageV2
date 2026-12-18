@@ -1,5 +1,7 @@
 "use strict";
 
+const CARD_ID = /^[A-Za-z0-9_.:\/-]+$/;
+
 /**
  * Card ids OneConfig may give a mod: compat layers (Mod Menu, YACL, Cloth, ukulib...) use the
  * Fabric mod id, native OneConfig mods use their config file name (usually `<id>.json`) and
@@ -16,13 +18,16 @@ function cardIds(modId, aliases = {}) {
  *
  * @param mods Map of mod id -> { name, versions: Set<string>, configIds?: Map<string, Set<string>> }
  *   (`configIds` maps each native config id to the versions it ships in)
- * @param order lines of PolyPlus's mod-order
+ * @param order lines of data/oneclient/mod-order.txt
  * @param config { aliases: {id: [cardId]}, ignore: {id: reason} }
- * @returns {{missing: {id, name, versions: string[], cards: string[]}[], stale: string[]}}
- *   `stale` lists alias/ignore keys for mods and configs no longer in any pack.
+ * @returns {{missing: {id, name, versions: string[], cards: string[]}[], stale: string[], invalid: string[]}}
+ *   `stale` lists alias/ignore keys for mods and configs no longer in any pack. `invalid` lists order
+ *   lines PolyPlus rejects, which makes it discard the whole order.
  */
 function checkModOrder(mods, order, config) {
-  const ordered = new Set(order.map((l) => l.trim()).filter(Boolean));
+  // JS trim() also strips U+FEFF, which PolyPlus keeps (and then rejects the line), so keep it here too.
+  const lines = order.map((l) => l.replace(/^[^\S\uFEFF]+|[^\S\uFEFF]+$/g, "")).filter(Boolean);
+  const ordered = new Set(lines);
   const aliases = config.aliases || {};
   const ignore = config.ignore || {};
   const missing = [];
@@ -43,7 +48,11 @@ function checkModOrder(mods, order, config) {
     missing.push({ id, name: mod.name, versions: [...versions].sort(), cards });
   }
   const stale = [...new Set([...Object.keys(aliases), ...Object.keys(ignore)])].filter((id) => !known.has(id));
-  return { missing: missing.sort((a, b) => a.id.localeCompare(b.id)), stale: stale.sort() };
+  return {
+    missing: missing.sort((a, b) => a.id.localeCompare(b.id)),
+    stale: stale.sort(),
+    invalid: lines.filter((l) => !CARD_ID.test(l)),
+  };
 }
 
 module.exports = { cardIds, checkModOrder };
