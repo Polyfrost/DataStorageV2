@@ -4,11 +4,12 @@
             "major_version": 8,
             "name": "Bountiful Update",
             "art": "/oneclient/versions/art/Ocean_Update_1.8.webp",
-            "long_description": "Minecraft's 1.8 update, known as the \"Bountiful Update\", added oceans monuments, armor stands, slime blocks, granite, diorite and andesite, along with spectator mode and a long list of gameplay tweaks. 1.8.9 is still the home of competitive PvP.",
+            "long_description": "Minecraft's 1.8 update, known as the \"Bountiful Update\", added ocean monuments, armor stands, slime blocks, granite, diorite and andesite, along with spectator mode and a long list of gameplay tweaks. 1.8.9 is still the home of competitive PvP.",
             "tags": ["Bountiful Update"],
             "entries": [
                 {
                     "minor_version": 9,
+                    "long_description": "Minecraft's 1.8 update, known as the \"Bountiful Update\", added ocean monuments, armor stands, slime blocks, granite, diorite and andesite, and spectator mode. 1.8.9 is its final version and still the home of competitive PvP.",
                     "loader": "ornithe",
                     "java_version": 25,
                     "tags": ["PvP"]
@@ -24,6 +25,7 @@
             "entries": [
                 {
                     "minor_version": 1,
+                    "long_description": "Minecraft's 1.21 update, known as \"Tricky Trials,\" introduced trial chambers, the breeze and bogged mobs, the mace, the crafter and new copper block variants.",
                     "loader": "fabric",
                     "tags": ["PvP", "Survival"]
                 },
@@ -31,6 +33,7 @@
                     "minor_version": 11,
                     "name": "Mounts of Mayhem",
                     "art": "/oneclient/versions/art/Mounts_Mayhem.webp",
+                    "long_description": "Minecraft's 1.21.11 update, known as \"Mounts of Mayhem,\" adds the spear, the rideable nautilus, nautilus armor, camel husks, parched and naturally spawning zombie horses.",
                     "loader": "fabric",
                     "tags": ["PvP", "Survival"],
                     "predownload": true
@@ -49,6 +52,7 @@
                     "minor_version": 1,
                     "patch_version": 2,
                     "name": "Tiny Takeover",
+                    "long_description": "Minecraft's 26.1 update, known as \"Tiny Takeover,\" redesigns baby mobs with new models and sounds, and adds the golden dandelion, craftable name tags and a trumpet note block sound.",
                     "loader": "fabric",
                     "tags": ["PvP", "Survival"]
                 },
@@ -56,6 +60,7 @@
                     "minor_version": 2,
                     "name": "Chaos Cubed",
                     "art": "/oneclient/versions/art/Chaos_Cubed.webp",
+                    "long_description": "Minecraft's 26.2 update, known as \"Chaos Cubed,\" adds the sulfur caves biome, the block-eating sulfur cube, sulfur and cinnabar block sets, a friends list and an experimental Vulkan renderer.",
                     "loader": "fabric",
                     "tags": ["PvP", "SkyBlock", "Survival"]
                 },
@@ -63,6 +68,7 @@
                     "minor_version": 3,
                     "name": "Wilderness Bound",
                     "art": "/oneclient/versions/art/Wilderness_Bound.webp",
+                    "long_description": "Minecraft's 26.3 update, known as \"Wilderness Bound,\" adds the autumn Dappled Forest with poplar trees, abandoned camps, explorer maps, cushions, straw beds, and wool and concrete stairs and slabs.",
                     "loader": "fabric",
                     "tags": ["PvP", "SkyBlock", "Survival"]
                 },
@@ -71,6 +77,7 @@
                     "patch_version": 1,
                     "name": "Deep Freeze",
                     "art": "/oneclient/versions/art/Deep_Freeze.webp",
+                    "long_description": "Minecraft's 26.4 update, known as \"Deep Freeze,\" adds ice caves, the frostbite mob, the Freezing effect, new ice, snow and calcite block sets, and jukebox playlists.",
                     "loader": "fabric",
                     "tags": ["PvP", "Survival"]
                 }
