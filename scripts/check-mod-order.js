@@ -86,13 +86,14 @@ async function main() {
     }
   }
 
-  const { missing, stale } = checkModOrder(mods, order, config);
+  const { missing, stale, invalid } = checkModOrder(mods, order, config);
   for (const id of stale) console.log(`⚠️  ${id} is in mod-order-check.json but in no bundle`);
   console.log(`Checked ${mods.size} mods against ${path.relative(process.cwd(), ORDER_FILE)}`);
-  if (missing.length === 0 && failedLoads === 0) {
+  if (missing.length === 0 && invalid.length === 0 && failedLoads === 0) {
     console.log("✅ every mod is in the mod order or ignored");
     return;
   }
+  for (const l of invalid) console.error(`❌ "${l}" in data/oneclient/mod-order.txt is not a valid card id`);
   for (const m of missing) {
     console.error(
       `❌ ${m.name} (${m.id}) in ${m.versions.join(", ")}: add ${m.cards.map((c) => `"${c}"`).join(", ")} to ` +

@@ -34,5 +34,11 @@ test("matches mod id, config file names and aliases; requires every native confi
       { id: "newmod", name: "New Mod", versions: ["1.21.11-fabric", "26.3-fabric"], cards: ["newmod"] },
     ],
     stale: ["gone", "gone.json"],
+    invalid: [],
   });
+});
+
+test("flags order lines that are not card ids", () => {
+  const order = ["appleskin", "# Recommended order", "bad id", "ok:id/path-1.json"];
+  assert.deepEqual(checkModOrder(new Map(), order, {}).invalid, ["# Recommended order", "bad id"]);
 });
