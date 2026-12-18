@@ -100,6 +100,8 @@
                 "\\W\\d+ gold.*",
                 ".*\\W\\d+ Event EXP.*",
                 "\\W\\d+ tokens.*",
+                "\\W\\d+ .* XP\\b.*",
+                "\\W\\d+ Slumber Tickets?\\b.*",
                 "You earned \\d+ GEXP from playing.+!",
                 ".+ just earned .+ as a Guild Level Reward!",
                 "YOU GOT LUCKY!You will receive DOUBLE EXP this game!"
