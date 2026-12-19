@@ -6,9 +6,43 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.717] - 2026-12-19
+
 ### Added
 
 - Added AppleSkin and Cubes Without Borders to the 26.4.1 bundles now that they support 26.4.1.
+
+### Changed
+
+- Updated OverflowParticles from 1.2.9 to 1.2.11 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/61g97TVF/version/nDcCF8Oq))
+- Updated OverflowParticles from 1.2.10 to 1.2.11 on 26.4.1. ([Changelog](https://modrinth.com/project/61g97TVF/version/jMhdXiXQ))
+- Updated Poly+ (PolyPlus) from 2.7.4 to 2.7.6. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/SC9x0GpQ))
+- Updated PolyWeather from 1.3.3 to 1.3.5 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/r8Cr8YRg/version/n9ewIlV9))
+- Updated PolyWeather from 1.3.4 to 1.3.5 on 26.4.1. ([Changelog](https://modrinth.com/project/r8Cr8YRg/version/GxVsAE31))
+- Updated Architectury API from 23.2.3 to 23.3.4. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/X7C3Yk7Q))
+- Updated Blur from 6.3.7 to 6.3.8. ([Changelog](https://modrinth.com/project/DAQQfcTq/version/azzR8CPB))
+- Updated Collective from 9.3 to 9.4. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/jwgoyCRL))
+- Updated Confirm Reset Keys from 1.0.1 to 1.0.2. ([Changelog](https://modrinth.com/project/y0E9vcbS/version/x11Xfdn1))
+- Updated Controlling from 26.4.3 to 26.4.1. ([Changelog](https://modrinth.com/project/xv94TkTM/version/JlOaVcRt))
+- Updated Custom Block Highlight (Outline / Overlay) from 2.97 to 2.98.
+- Updated EclipseUI from 1.0.4 to 1.0.6 on 26.1.2.
+- Updated EclipseUI from 1.0.5 to 1.0.6 on 26.2, 26.3 and 26.4.1.
+- Updated Hotwire from 0.9.8.2-beta.2 to 0.9.8.2-beta.3. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/kXkhOJey))
+- Updated Legacy Tooltip Scroll from 1.1.0 to 1.1.1. ([Changelog](https://modrinth.com/project/krmfSula/version/oc567Q8C))
+- Updated LibJF from 26.4.2 to 26.4.3. ([Changelog](https://modrinth.com/project/WKwQAwke/version/rqb3oRVK))
+- Updated Mount Opacity from 1.2.8 to 1.2.10 on 1.21.11. ([Changelog](https://modrinth.com/project/ranjG9Zq/version/Z3n746aT))
+- Updated Mount Opacity from 1.2.9 to 1.2.10 on 26.1.2, 26.2, 26.3 and 26.4.1. ([Changelog](https://modrinth.com/project/ranjG9Zq/version/mPgsYUlr))
+- Updated night's Hypixel SkyBlock Enchanted Books from 4.8 to 4.9. ([Changelog](https://modrinth.com/project/Z3mvPSZb/version/Nw4iWfgi))
+- Updated Optimized Block Entities from 1.3.0 to 1.3.2. ([Changelog](https://modrinth.com/project/AtOSAunf/version/jHlyWU11))
+- Updated Overlay Tweaks from 2.0.5 to 2.0.6. ([Changelog](https://modrinth.com/project/wql2D9Gj/version/TXJGJq4o))
+- Updated PolyCompose from 3.2.1 to 3.2.2. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/zn5qkpFQ))
+- Updated PolyZoom from 1.0.4 to 1.0.5. ([Changelog](https://modrinth.com/project/KRkUREPv/version/1mlAtEYW))
+- Updated Respackopts from 26.4.0 to 26.4.1. ([Changelog](https://modrinth.com/project/TiF5QWZY/version/pNpTE9FV))
+- Updated Smooth Skies from 2.12.3 to 2.12.4. ([Changelog](https://modrinth.com/project/uvlgIwBD/version/wb1KUffr))
+- Updated Structure Layout Optimizer from 1.0.13 to 1.0.14 on 1.21.1. ([Changelog](https://modrinth.com/project/ayPU0OHc/version/2HWVWprC))
+- Updated Structure Layout Optimizer from 1.1.5 to 1.1.7 on 1.21.11, 26.1.2 and 26.3. ([Changelog](https://modrinth.com/project/ayPU0OHc/version/NDJh4Dwl))
+- Updated Structure Layout Optimizer from 1.1.6 to 1.1.7 on 26.4.1. ([Changelog](https://modrinth.com/project/ayPU0OHc/version/LMoUD09i))
+- Updated Very Many Players (Fabric) to 0.2.0. ([Changelog](https://modrinth.com/project/wnEe9KBa/version/MBSNAvtx))
 
 ## [2.0.706] - 2026-12-18
 
@@ -2197,7 +2231,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/3c7b72d170a8a417dc99a823261ced97b9874d3d...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/9ee492e18810d37b08698010c3a0b814f224521c...HEAD
+[2.0.717]: https://github.com/Polyfrost/DataStorageV2/compare/3c7b72d170a8a417dc99a823261ced97b9874d3d...9ee492e18810d37b08698010c3a0b814f224521c
 [2.0.706]: https://github.com/Polyfrost/DataStorageV2/compare/b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2...3c7b72d170a8a417dc99a823261ced97b9874d3d
 [2.0.701]: https://github.com/Polyfrost/DataStorageV2/compare/62e8c26fa944057b2aaacae2e85a7b9ca9247f22...b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2
 [2.0.700]: https://github.com/Polyfrost/DataStorageV2/compare/9f7ce4282fbe297c41649ec495cfad9ae73310ce...62e8c26fa944057b2aaacae2e85a7b9ca9247f22
