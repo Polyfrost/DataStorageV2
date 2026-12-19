@@ -2,15 +2,15 @@ id = "r8Cr8YRg"
 enabled = true
 hidden = false
 name = "PolyWeather"
-filename = "polyweather-1.3.3+1.8.9.jar"
+filename = "polyweather-1.3.5+1.8.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/r8Cr8YRg/versions/TxT0Q1dk/polyweather-1.3.3%2B1.8.9.jar"
+url = "https://cdn.modrinth.com/data/r8Cr8YRg/versions/s20DxqJ4/polyweather-1.3.5%2B1.8.9.jar"
 hash-format = "sha512"
-hash = "0b27cb2f5770152b2ba3bff3f48ab3cfc82026d632a8f9e43729ef3db3a8dabf2d95ac504b4bf76de7c56d12470e7770a2964dbc81c79d5039417abd721bca59"
+hash = "40059f99a741d953a6834cee8efcfde188dbb88ac4a35741a35614abc29eb340c83af127c707e7c3f1f28d562345638fad5ae36f6fb4529110abcf38725ee912"
 
 [update]
 [update.modrinth]
 mod-id = "r8Cr8YRg"
-version = "TxT0Q1dk"
+version = "s20DxqJ4"

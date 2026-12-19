@@ -2,16 +2,16 @@ id = "r8Cr8YRg"
 enabled = true
 hidden = false
 name = "PolyWeather"
-filename = "polyweather-1.3.3+1.21.11.jar"
+filename = "polyweather-1.3.5+1.21.11.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/r8Cr8YRg/versions/3aT4eGb6/polyweather-1.3.3%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/r8Cr8YRg/versions/NYivBbXj/polyweather-1.3.5%2B1.21.11.jar"
 hash-format = "sha512"
-hash = "9feaa411a3335b927006f722bc673cddeadb8a8255fcced905a0952c1c4407d0d297fd013a183baa2459bbd12c07074bf09ff3adf4acbf50177ba2c6579ce503"
+hash = "2711c452c402befd05bd49c16a8b70e4f333046e4f8959aa70c2a5f1e14f940bc3afdac7b4e1f979ef3c177f704ca41ba438f24adb58404894f5c6b3e3c91a30"
 
 [update]
 [update.modrinth]
 mod-id = "r8Cr8YRg"
-version = "3aT4eGb6"
+version = "NYivBbXj"
