@@ -2,16 +2,16 @@ id = "e0M1UDsY"
 enabled = true
 hidden = true
 name = "Collective"
-filename = "collective-26.4.1-9.4.jar"
+filename = "collective-26.4.1-9.5.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/jwgoyCRL/collective-26.4.1-9.4.jar"
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/XloOtmod/collective-26.4.1-9.5.jar"
 hash-format = "sha512"
-hash = "f676b730069d653a035f12bdb1cff294047a8c59b34b75a8c186f269582e781b336ef976b384c2d073dfdd9fb741dec443d39f376d8df50675afa5e9d6aa2643"
+hash = "809b81a67f93aae2ffe0ffeeba89428098b223c86e796fbf33bd351b4cd9126c6896a61cffbe96159c5015042967f9c05b1ba61c0d88b4f41906cb154ee9ab6a"
 
 [update]
 [update.modrinth]
 mod-id = "e0M1UDsY"
-version = "jwgoyCRL"
+version = "XloOtmod"
