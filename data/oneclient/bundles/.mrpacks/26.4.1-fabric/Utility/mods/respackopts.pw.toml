@@ -2,16 +2,16 @@ id = "TiF5QWZY"
 enabled = true
 hidden = false
 name = "Respackopts"
-filename = "respackopts-26.4.0.jar"
+filename = "respackopts-26.4.1.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/TiF5QWZY/versions/abmr5ZOu/respackopts-26.4.0.jar"
+url = "https://cdn.modrinth.com/data/TiF5QWZY/versions/pNpTE9FV/respackopts-26.4.1.jar"
 hash-format = "sha512"
-hash = "429854621a88bb12d96f3f5ce16359a98ef5e3db5c60daada10187512a5ffe45d3bc99fead9435776818c3399a5ce92233327fe7c3693db92748f6885bf2ab39"
+hash = "86da1f65c2703690a8a83f668e2e46351abfa148bc1cf91335ff6755fe5d1761c053b5a3bf4b60f396a36d0b057c2200412e8df3952fa3b0476abe12a8561472"
 
 [update]
 [update.modrinth]
 mod-id = "TiF5QWZY"
-version = "abmr5ZOu"
+version = "pNpTE9FV"

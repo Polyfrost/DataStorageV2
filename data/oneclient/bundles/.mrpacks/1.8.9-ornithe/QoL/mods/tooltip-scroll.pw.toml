@@ -2,16 +2,16 @@ id = "krmfSula"
 enabled = true
 hidden = false
 name = "Legacy Tooltip Scroll"
-filename = "Tooltip-Scroll-Ornithe-1.1.0.jar"
+filename = "Tooltip-Scroll-Ornithe-1.1.1.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/krmfSula/versions/hBrad5vH/Tooltip-Scroll-Ornithe-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/krmfSula/versions/oc567Q8C/Tooltip-Scroll-Ornithe-1.1.1.jar"
 hash-format = "sha512"
-hash = "3cf0d35af8ebe71fd38d8653c67e914d3aacefd728862138eb6a72b3735cc7c643f9bb8881c9f93d0549aa37579146368c063f93f2ece177c54ce1156cf058dd"
+hash = "9782c011f43fb27b1d0934094a24a18b94a12f2f92d0d9023beb617814fedfeb565dafefff11674b184cd4cb8d8d25f3eb065960efc9799a4714b1e07e68df1d"
 
 [update]
 [update.modrinth]
 mod-id = "krmfSula"
-version = "hBrad5vH"
+version = "oc567Q8C"

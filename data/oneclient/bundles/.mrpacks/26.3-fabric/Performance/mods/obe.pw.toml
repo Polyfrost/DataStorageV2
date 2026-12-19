@@ -2,16 +2,16 @@ id = "AtOSAunf"
 enabled = true
 hidden = false
 name = "Optimized Block Entities"
-filename = "obe+26.3-1.3.0.jar"
+filename = "obe+26.3-1.3.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/AtOSAunf/versions/LIF9XTnx/obe%2B26.3-1.3.0.jar"
+url = "https://cdn.modrinth.com/data/AtOSAunf/versions/DMjZTxzP/obe%2B26.3-1.3.1.jar"
 hash-format = "sha512"
-hash = "5bc32a317e46926297371bb3bd33bcee1517e41d81aab1ffac5916cfb4678bee8820b7757a6aa89267aa38df210440056f74456a23712a808b4ec0b3e60ce42e"
+hash = "f61a552315c6eef3a436db64002e895affe313663e7524fdd71fe360575b6e7c02f917869bd72d321991e5728a2cc5c431e082f613b6d470d3365efac0e33d94"
 
 [update]
 [update.modrinth]
 mod-id = "AtOSAunf"
-version = "LIF9XTnx"
+version = "DMjZTxzP"
