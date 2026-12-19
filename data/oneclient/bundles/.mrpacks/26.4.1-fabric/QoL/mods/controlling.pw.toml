@@ -2,16 +2,16 @@ id = "xv94TkTM"
 enabled = true
 hidden = false
 name = "Controlling"
-filename = "Controlling-fabric-26.4-26.4.3.jar"
+filename = "Controlling-fabric-26.4.1-26.4.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/xv94TkTM/versions/lHSh7lKA/Controlling-fabric-26.4-26.4.3.jar"
+url = "https://cdn.modrinth.com/data/xv94TkTM/versions/JlOaVcRt/Controlling-fabric-26.4.1-26.4.1.jar"
 hash-format = "sha512"
-hash = "31a82f1b5879b6ff1e2bb7efafb575c8d6436b489caf2b8735a975fcc58f81787c0255b6f4f20471f65cf26d1de51abf92fbbd7bb685c864e6c37ee65a1b75cc"
+hash = "f11a86c082f48e4304c92f50c8f4b8e038fbc1d249eac7b0364d6d3a88fde1e7a8cb3cacfe85b520ace52544f46e7cb04149594b963291dbcfae6ab26ac37398"
 
 [update]
 [update.modrinth]
 mod-id = "xv94TkTM"
-version = "lHSh7lKA"
+version = "JlOaVcRt"
