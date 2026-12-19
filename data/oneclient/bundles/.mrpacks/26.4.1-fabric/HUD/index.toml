@@ -5,6 +5,11 @@ file = "config/fabric_loader_dependencies.json"
 hash = "c22d4a519fca3f3810c1f5ee41cabaf6315605433478b44e5c043d7785aac813"
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "8fe5fa4239e6dd1e0bd98035c8fc32152cd77231bfe22d3a895e6b893c8537c3"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "749c6d1c5832568b46fe99aa62a09dbe49a26ead221f510eca385b7d3a541a73"
 metafile = true

@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added AppleSkin and Cubes Without Borders to the 26.4.1 bundles now that they support 26.4.1.
+
 ## [2.0.706] - 2026-12-18
 
 ### Added
