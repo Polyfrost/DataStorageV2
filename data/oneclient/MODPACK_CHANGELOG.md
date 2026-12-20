@@ -6,9 +6,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.726] - 2026-12-20
+
 ### Added
 
 - Added Continuity and Wavey Capes to the 26.4.1 bundles now that they support 26.4.1.
+
+### Changed
+
+- Updated OverflowParticles from 1.2.11 to 1.3.0. ([Changelog](https://modrinth.com/project/61g97TVF/version/onRsh6eu))
+- Updated Poly+ (PolyPlus) from 2.7.6 to 2.7.7. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/GEFdDoEg))
+- Updated PolyNametag from 1.4.0 to 1.5.0. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/apNmdfkB))
+- Updated Redaction from 2.2.0 to 2.3.0 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/Gapz72zt/version/oNx5VHJU))
+- Updated Redaction from 2.2.1 to 2.3.0 on 26.4.1. ([Changelog](https://modrinth.com/project/Gapz72zt/version/zsNrFrtf))
+- Updated [EMF] Entity Model Features from 3.3.16 to 3.3.17. ([Changelog](https://modrinth.com/project/4I1XuqiY/version/UUP6jAsn))
+- Updated [ETF] Entity Texture Features from 7.2.10 to 7.2.11. ([Changelog](https://modrinth.com/project/BVzZfTc1/version/Zr5HBjAL))
+- Updated BSL Shaders from 10.1.9 to 10.1.10.
+- Updated DamageTint from 3.7.4 to 3.8.0 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/6zatK8W5/version/yVc7E06h))
+- Updated DamageTint from 3.7.5 to 3.8.0 on 26.4.1. ([Changelog](https://modrinth.com/project/6zatK8W5/version/rt3UmXzB))
+- Updated GLA from 1.2.0 to 1.3.0. ([Changelog](https://modrinth.com/project/I8Eiesvj/version/tCtad8jZ))
+- Updated PolyCompose from 3.2.1 to 3.2.2. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/DQ985g0o))
+- Updated PolyCrosshair from 2.0.14 to 2.1.0. ([Changelog](https://modrinth.com/project/obfJASPU/version/NUXtuRFx))
+- Updated PolyHitbox from 1.4.8 to 1.5.0. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/h0yZ2tzA))
+- Updated ServerCore from 1.6.0 to 1.6.1. ([Changelog](https://modrinth.com/project/4WWQxlQP/version/GTrHASiT))
+- Updated Slipstream from 0.2.0 to 0.3.0. ([Changelog](https://modrinth.com/project/XDGYMuZ6/version/QIaN6yWR))
 
 ## [2.0.720] - 2026-12-20
 
@@ -2253,7 +2274,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/89fa605e64de445b863464a5ec10d21f86ba64cf...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/a6f402465277638b5f7f8f3bb6ef5e5eaf51b0a4...HEAD
+[2.0.726]: https://github.com/Polyfrost/DataStorageV2/compare/89fa605e64de445b863464a5ec10d21f86ba64cf...a6f402465277638b5f7f8f3bb6ef5e5eaf51b0a4
 [2.0.720]: https://github.com/Polyfrost/DataStorageV2/compare/9ee492e18810d37b08698010c3a0b814f224521c...89fa605e64de445b863464a5ec10d21f86ba64cf
 [2.0.717]: https://github.com/Polyfrost/DataStorageV2/compare/3c7b72d170a8a417dc99a823261ced97b9874d3d...9ee492e18810d37b08698010c3a0b814f224521c
 [2.0.706]: https://github.com/Polyfrost/DataStorageV2/compare/b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2...3c7b72d170a8a417dc99a823261ced97b9874d3d
