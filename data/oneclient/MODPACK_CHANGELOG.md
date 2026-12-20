@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Moved OverflowAnimations from the QoL bundle to the Utility bundle on 1.8.9 to match other versions.
+
 ### Fixed
 
 - Fixed a crash on startup on Vulkan on 26.4.1 by updating Polydium to 1.4.48.

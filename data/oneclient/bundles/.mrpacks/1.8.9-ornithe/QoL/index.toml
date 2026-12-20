@@ -5,11 +5,6 @@ file = "config/fabric_loader_dependencies.json"
 hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
 
 [[files]]
-file = "mods/animations.pw.toml"
-hash = "3edc4d851b311744301f272fc77ec3f991382daddd9cca303e221ace5d4b8d21"
-metafile = true
-
-[[files]]
 file = "mods/autotext.pw.toml"
 hash = "09708758acef4d8eb58ed993781927aa666fc0dc57dfe2e5f2da5e6535bffdab"
 metafile = true
