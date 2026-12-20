@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Continuity and Wavey Capes to the 26.4.1 bundles now that they support 26.4.1.
+
 ## [2.0.720] - 2026-12-20
 
 ### Changed

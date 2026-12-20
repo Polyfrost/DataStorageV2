@@ -60,6 +60,11 @@ hash = "043b6919999d65b77612b940a7300af051b35254b94639369189560daf3428f7"
 metafile = true
 
 [[files]]
+file = "mods/continuity.pw.toml"
+hash = "f31d885f8cdef4a708086fe26646faa3111621455aaf43c55bd1cc5d8e33c91f"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "d8e6878658f5b03ac0d8c52159a8665ec67d129de4ffc8e9bdb9f5d11c149713"
 metafile = true
@@ -332,6 +337,11 @@ metafile = true
 [[files]]
 file = "mods/walksylib.pw.toml"
 hash = "50455390e052d2e6f8d6e9a2df1d6a33863d7dc883f241a4157cdb5ef05b2cde"
+metafile = true
+
+[[files]]
+file = "mods/wavey-capes.pw.toml"
+hash = "c327e40b90cb08c39e52d40b8972fc5ac5d4e19dceab8cb839ed24756cf38857"
 metafile = true
 
 [[files]]
