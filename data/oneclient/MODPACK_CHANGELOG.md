@@ -6,9 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.720] - 2026-12-20
+
 ### Changed
 
 - Moved OverflowAnimations from the QoL bundle to the Utility bundle on 1.8.9 to match other versions.
+- Updated Poly+ (PolyPlus) from 2.7.6 to 2.7.7. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/BXQLLdHj))
+- Updated BetterGamma from 2.4.0 to 2.4.1. ([Changelog](https://modrinth.com/project/GbTwnB48/version/o9o4fcp1))
+- Updated Collective from 9.4 to 9.5. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/XloOtmod))
+- Updated Favorita from 1.3.0 to 1.3.1. ([Changelog](https://modrinth.com/project/XLpX6IPW/version/u9PRZMX2))
+- Updated Noteable from 3.3.0 to 3.4.0. ([Changelog](https://modrinth.com/project/8CZovXCd/version/iiqTs9XM))
+- Updated Oof Mod from 5.0.0 to 5.0.1. ([Changelog](https://modrinth.com/project/9TE1LEsK/version/ZIXpYhPQ))
+- Updated Polydium from 1.4.46 to 1.4.48. ([Changelog](https://modrinth.com/project/hbSfT032/version/f1IuepHv))
+- Updated Screencapper from 2.6.0 to 2.6.1. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/GPJ3A4wk))
 
 ### Fixed
 
@@ -2239,7 +2249,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/9ee492e18810d37b08698010c3a0b814f224521c...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/89fa605e64de445b863464a5ec10d21f86ba64cf...HEAD
+[2.0.720]: https://github.com/Polyfrost/DataStorageV2/compare/9ee492e18810d37b08698010c3a0b814f224521c...89fa605e64de445b863464a5ec10d21f86ba64cf
 [2.0.717]: https://github.com/Polyfrost/DataStorageV2/compare/3c7b72d170a8a417dc99a823261ced97b9874d3d...9ee492e18810d37b08698010c3a0b814f224521c
 [2.0.706]: https://github.com/Polyfrost/DataStorageV2/compare/b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2...3c7b72d170a8a417dc99a823261ced97b9874d3d
 [2.0.701]: https://github.com/Polyfrost/DataStorageV2/compare/62e8c26fa944057b2aaacae2e85a7b9ca9247f22...b9f1faec9687b6d2f98ad5ecea0bab8f6b9d3ec2
