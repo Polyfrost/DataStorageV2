@@ -8,7 +8,7 @@ jobs:
     name: Generate merged modpacks
     runs-on: ubuntu-latest
     outputs:
-      packs: ${{ steps.collect.outputs.packs }}
+      runs: ${{ steps.collect.outputs.runs }}
     steps:
       - name: Git checkout
         uses: actions/checkout@v4
@@ -37,9 +37,14 @@ jobs:
       - name: Collect packs
         id: collect
         run: |
-          packs="$(cd data/oneclient/bundles/generated && ls *.mrpack | sed 's/\.mrpack$//' | jq -R -s -c 'split("\n")[:-1]')"
-          echo "packs=$packs" >> "$GITHUB_OUTPUT"
-          echo "$packs"
+          # 26.2 added the Vulkan backend, so those packs run once on each backend
+          runs="$(cd data/oneclient/bundles/generated && ls *.mrpack | sed 's/\.mrpack$//' | jq -R -s -c '
+            [split("\n")[:-1][] as $pack
+              | ($pack | capture("-(?<v>[0-9]+(\\.[0-9]+)+)-").v | split(".") | map(tonumber)) as $mc
+              | (if $mc >= [26, 2] then ("vulkan", "opengl") else "" end) as $backend
+              | {pack: $pack, backend: $backend}]')"
+          echo "runs=$runs" >> "$GITHUB_OUTPUT"
+          echo "$runs"
 
       - name: Upload packs
         uses: actions/upload-artifact@v4
@@ -48,14 +53,14 @@ jobs:
           path: data/oneclient/bundles/generated/*.mrpack
 
   RunMcLocally:
-    name: ${{ matrix.pack }}
+    name: ${{ matrix.pack }}${{ matrix.backend && format(' ({0})', matrix.backend) }}
     needs: Packs
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        pack: ${{ fromJson(needs.Packs.outputs.packs) }}
+        include: ${{ fromJson(needs.Packs.outputs.runs) }}
     steps:
       - name: Git checkout
         uses: actions/checkout@v4
@@ -115,13 +120,14 @@ jobs:
       - name: Run MC locally
         env:
           LIBGL_ALWAYS_SOFTWARE: "1"
+          MC_BACKEND: ${{ matrix.backend }}
         run: bash scripts/run-mc-locally.sh "mrpacks/${{ matrix.pack }}.mrpack"
 
       - name: Upload logs
-        if: failure()
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: logs-${{ matrix.pack }}
+          name: logs-${{ matrix.pack }}${{ matrix.backend && format('-{0}', matrix.backend) }}
           path: |
             ${{ runner.temp }}/run-mc-locally/*/client*.log
             ${{ runner.temp }}/run-mc-locally/*/server.log

@@ -41,6 +41,12 @@ JOIN_TIMEOUT="${JOIN_TIMEOUT:-300}"
 SOAK_SECONDS="${SOAK_SECONDS:-45}"
 ATTEMPTS="${ATTEMPTS:-2}"
 USERNAME="${MC_USERNAME:-CIBot}"
+# vulkan or opengl forces that backend (26.2+ only); empty lets the game choose
+BACKEND="${MC_BACKEND:-}"
+case "$BACKEND" in
+  ""|vulkan|opengl) ;;
+  *) echo "MC_BACKEND must be vulkan, opengl or empty, not '$BACKEND'" >&2; exit 1 ;;
+esac
 
 rm -rf "$WORK_DIR"
 mkdir -p "$WORK_DIR" "$SHARED_DIR"
@@ -93,11 +99,21 @@ for dir in overrides client-overrides; do
   [ -d "$WORK_DIR/.mrpack/$dir" ] && cp -R "$WORK_DIR/.mrpack/$dir/." "$WORK_DIR/"
 done
 
-cat > "$WORK_DIR/options.txt" <<'EOF'
+# Polydium records unfinished Vulkan starts in polydium/ and falls back to OpenGL on the
+# next launch, so a retry that kept this state would hide a Vulkan crash.
+reset_client_state() {
+  rm -rf "$WORK_DIR/polydium"
+  cat > "$WORK_DIR/options.txt" <<'EOF'
 onboardAccessibility:false
 pauseOnLostFocus:false
 fullscreen:false
 EOF
+  # Set like a player would, not with --graphicsBackend: Iris and Polydium read it from this file.
+  # Without a data version the game migrates the file and resets the backend to Default.
+  if [ -n "$BACKEND" ]; then
+    printf 'version:%s\npreferredGraphicsBackend:"%s"\n' "$DATA_VERSION" "$BACKEND" >> "$WORK_DIR/options.txt"
+  fi
+}
 
 MANIFEST="$WORK_DIR/version_manifest_v2.json"
 curl -sSfL --retry 3 --retry-all-errors --connect-timeout 20 \
@@ -130,9 +146,18 @@ JAVA_HAVE="$("$JAVA_BIN" -version 2>&1 | sed -n '1s/.*version "\([0-9]*\).*/\1/p
 [ -n "$JAVA_HAVE" ] && [ "$JAVA_HAVE" -ge "$JAVA_MAJOR" ] ||
   fail "$JAVA_BIN is Java ${JAVA_HAVE:-unknown}, but Minecraft $MC_VERSION needs Java $JAVA_MAJOR (set $JAVA_HOME_VAR)"
 
+JVM_ARGS="-Xmx4G"
+# The runner only has Mesa's software Vulkan, which 26.4.1+ skips by default
+[ "$BACKEND" = vulkan ] && JVM_ARGS+=" -Drenderpearl.vulkan.allowcpudevice=true"
+
 SERVER_JAR="$SHARED_DIR/server-$MC_VERSION.jar"
 if [ ! -f "$SERVER_JAR" ]; then
   curl -sSfL --retry 3 --retry-all-errors -o "$SERVER_JAR.tmp" "$SERVER_URL" && mv "$SERVER_JAR.tmp" "$SERVER_JAR"
+fi
+
+if [ -n "$BACKEND" ]; then
+  DATA_VERSION="$(unzip -p "$SERVER_JAR" version.json | jq -er .world_version)" ||
+    fail "could not read the data version of Minecraft $MC_VERSION"
 fi
 
 SRV="$WORK_DIR/server"
@@ -159,13 +184,14 @@ wait_for "$WORK_DIR/server.log" 'For help, type "help"' 300 "$SERVER_PID" || \
 attempt() {
   local offset=$(( $(wc -c < "$WORK_DIR/server.log") + 1 ))
   REASON=""
+  reset_client_state
 
   # SDL-based clients (26.4+) find no matching GLX visual on Xvfb; EGL works
   SDL_VIDEO_FORCE_EGL=1 setsid xvfb-run -a -s "-screen 0 1280x720x24" \
     portablemc --main-dir "$SHARED_DIR" --work-dir "$WORK_DIR" \
     start "fabric:$MC_VERSION:$LOADER_VERSION" \
     -u "$USERNAME" -s 127.0.0.1 -p 25565 \
-    --resolution 1280x720 --jvm-args=-Xmx4G \
+    --resolution 1280x720 "--jvm-args=$JVM_ARGS" \
     > "$WORK_DIR/client.log" 2>&1 &
   CLIENT_PID=$!
 
@@ -173,6 +199,12 @@ attempt() {
     1) REASON="client exited before joining the world"; return 1 ;;
     2) REASON="client never joined the world within ${JOIN_TIMEOUT}s"; return 1 ;;
   esac
+
+  grep -oE "Using graphics backend .*" "$WORK_DIR/client.log" | head -n 1 || true
+  if [ -n "$BACKEND" ] && ! grep -qi "Using graphics backend $BACKEND," "$WORK_DIR/client.log"; then
+    REASON="client did not run on $BACKEND"
+    return 1
+  fi
 
   echo "== joined, soaking for ${SOAK_SECONDS}s"
   sleep "$SOAK_SECONDS"
