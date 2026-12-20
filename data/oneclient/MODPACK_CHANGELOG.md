@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Fixed a crash on startup on Vulkan on 26.4.1 by updating Polydium to 1.4.48.
+
 ## [2.0.717] - 2026-12-19
 
 ### Added
