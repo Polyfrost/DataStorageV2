@@ -2,15 +2,15 @@ id = "GbTwnB48"
 enabled = true
 hidden = false
 name = "BetterGamma"
-filename = "bettergamma-2.4.0+26.1.jar"
+filename = "bettergamma-2.4.1+26.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/GbTwnB48/versions/xmPuFkP1/bettergamma-2.4.0%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/GbTwnB48/versions/w9WxCPXH/bettergamma-2.4.1%2B26.1.jar"
 hash-format = "sha512"
-hash = "e53c80113c40911d7f1a46509cdf4006c6f412c7b00cb6505c7d889fbd73aa432815b0f8ae942a717975428a411eb30d043ab7bd835ae308bcc91e030abde123"
+hash = "af218616cc86077ec827a7b7a46cbbc856418524a24d199238d7a74d882396eb2125dfaae40be41be007bd4e932f96d40bc7c44dbbb0f196290838480fffe5b0"
 
 [update]
 [update.modrinth]
 mod-id = "GbTwnB48"
-version = "xmPuFkP1"
+version = "w9WxCPXH"
