@@ -2,16 +2,16 @@ id = "61g97TVF"
 enabled = true
 hidden = false
 name = "OverflowParticles"
-filename = "overflowparticles-1.2.11+26.4.jar"
+filename = "overflowparticles-1.3.0+26.4.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/61g97TVF/versions/jMhdXiXQ/overflowparticles-1.2.11%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/61g97TVF/versions/onRsh6eu/overflowparticles-1.3.0%2B26.4.jar"
 hash-format = "sha512"
-hash = "d909aa3337937a81367ed192430da1d74c8d984a1f7823b5f2ddf697aa6744beaba5a307581301478e65fee1ea768985cfabd97b2364b92a86570fa2f34318d1"
+hash = "7dd87e26240af8a87766c486a271a71a71fec34f3117432cbbb43c1ffa08f6977047490e9998e33b5e6f34b84434b917275577a6ee192ac8e388bc4b7cce1a3d"
 
 [update]
 [update.modrinth]
 mod-id = "61g97TVF"
-version = "jMhdXiXQ"
+version = "onRsh6eu"

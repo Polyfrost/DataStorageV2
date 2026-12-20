@@ -2,16 +2,16 @@ id = "Mptc0jo6"
 enabled = true
 hidden = false
 name = "PolyHitbox"
-filename = "polyhitbox-1.4.8+26.4.jar"
+filename = "polyhitbox-1.5.0+26.4.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/Mptc0jo6/versions/OVjys8ga/polyhitbox-1.4.8%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/Mptc0jo6/versions/h0yZ2tzA/polyhitbox-1.5.0%2B26.4.jar"
 hash-format = "sha512"
-hash = "93cf17948edee73db0a5cdbe4ed8576765cbddc8bea1119554c797166e1a8e37e2c2c7af389af105a6c82d3be3a4c8ac984f0d2f48f6ea5577d2011949683656"
+hash = "d250067d9d1eb847e333c20e155236cec9df19c3460512bfccdd67d57ff4cbe08b65e87d8797c7f3f8b2ff90be8eeea08506684c6d41d3d08360e93a5c9cb8b6"
 
 [update]
 [update.modrinth]
 mod-id = "Mptc0jo6"
-version = "OVjys8ga"
+version = "h0yZ2tzA"
