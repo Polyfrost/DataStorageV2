@@ -2,16 +2,16 @@ id = "Gapz72zt"
 enabled = true
 hidden = false
 name = "Redaction"
-filename = "REDACTION-2.2.0+26.3.jar"
+filename = "REDACTION-2.3.0+26.3.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/Gapz72zt/versions/44nr4Fma/REDACTION-2.2.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/Gapz72zt/versions/oNx5VHJU/REDACTION-2.3.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "d16f620dd804d3395c1b2fd9b1ed8b46b7780e2d91ba8dc4feb0948e29f933117b2a8b1950109dd706b6bc08b3c30e45c14b5db535ec227b6dfe5fc895ed9668"
+hash = "bcc0c099931eb55956f029c3e30dbe091be575d0b8d05808b021c19bbba8654cb42001b38645adebcbe75dedcd33eda81fe724420b021d31d4880ecc76cf14eb"
 
 [update]
 [update.modrinth]
 mod-id = "Gapz72zt"
-version = "44nr4Fma"
+version = "oNx5VHJU"
