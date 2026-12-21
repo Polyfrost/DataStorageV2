@@ -66,6 +66,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: ./scripts/generate-nightly.sh
 
+      # The mod index reads each jar's mod id; jars the compatibility check
+      # already downloaded are read from disk instead of over the network.
+      - name: Restore mod jars
+        uses: actions/cache/restore@v4
+        with:
+          path: scripts/.cache/jars
+          key: mod-jars-${{ hashFiles('data/oneclient/bundles/.mrpacks/**/*.pw.toml') }}
+          restore-keys: |
+            mod-jars-
+
       - name: Generate mod index
         run: node ./scripts/generate-mods-json.js
 
