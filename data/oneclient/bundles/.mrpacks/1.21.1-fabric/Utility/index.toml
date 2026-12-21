@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "673653b6dbba21b4ec1479947fd2b9957fdd984771bbb388a58073726c0f161b"
+hash = "121710815fa5cba359158bda4ef4383308208acd76c002cc7c975dc7c3da8a5f"
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
@@ -11,7 +11,7 @@ metafile = true
 
 [[files]]
 file = "mods/behindyou.pw.toml"
-hash = "91d813c5665abd0ba6836af02baaa50c4df9a9625c651384f77249d12f991cf7"
+hash = "db999873a1728d7b4a2d67e3df6eab1caadb32ec6d46010de6e808d25417459f"
 metafile = true
 
 [[files]]
@@ -31,12 +31,12 @@ metafile = true
 
 [[files]]
 file = "mods/bettergamma.pw.toml"
-hash = "b60cb3757d4ffb87f95a4180fe2971959ea6633c39761c7befe5aaccc5612435"
+hash = "a3bc6590106f21bbe8327ec6eae1c87bdb5fdaebc02b0aa839c25cb48f2fcd6a"
 metafile = true
 
 [[files]]
 file = "mods/betternightvision.pw.toml"
-hash = "6c1783fa867b9acc15d2207b9082a4913c677f75d3da722fbf5c2387bc9c339a"
+hash = "db0bac955a46baac3431844c94d3177677dc563c513365d5316af0934be67a9d"
 metafile = true
 
 [[files]]
@@ -66,7 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-block-highlight.pw.toml"
-hash = "98c925832440f1d535eeb5bba23da64f0e005abd3b45bf99599b59a18749291c"
+hash = "f85aa36cdf1ecd0e15bd539f24012c91122c59bf892db3ac8957af83abfb48f3"
 metafile = true
 
 [[files]]
@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/hitbox.pw.toml"
-hash = "0641924e4f3284656f109b79a93f95d8494e0804676ea02f2dab7edb7ab7118b"
+hash = "13707d24e70575cf3abfe747d2c51a521cb3c6b9682ff110059fcfb2e5e2a71a"
 metafile = true
 
 [[files]]
@@ -126,7 +126,7 @@ metafile = true
 
 [[files]]
 file = "mods/polysprint.pw.toml"
-hash = "2c439f559d4f8eca8deca09bf18baa790af177a882cdaf2aa0e51bfe51213918"
+hash = "977895c975842c67ee3bcebb285df119450dc6660422e2c4745d0355908d1844"
 metafile = true
 
 [[files]]
@@ -191,5 +191,5 @@ metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "268e3bb52ad375974082133eb71d7c0a971e4a0bc402fc3b86cf9b831859f3fc"
+hash = "ff591c41e22988d6fab14d9a3c2e8fc7a462513b12c8c32553605950439430a5"
 metafile = true

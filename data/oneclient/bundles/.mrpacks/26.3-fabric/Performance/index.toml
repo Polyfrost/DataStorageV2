@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "5c39ce58e69c56e52d52df3db2c16d0730b88486a517107251f912a288a1bfa5"
+hash = "fbc4c73ba404beb50584041ca9eb6559af590a4e34132c055be816be5d490614"
 
 [[files]]
 file = "mods/asynclogger.pw.toml"
@@ -51,7 +51,7 @@ metafile = true
 
 [[files]]
 file = "mods/faster-shadow-mapper.pw.toml"
-hash = "ee39b599ba4c121f9989b5920114f35b7bad2990ef60cc56b713078ed0203b05"
+hash = "d550471149bec8d6ff6a59bc11d3e1f7f61d0db5619320cf879e943b7f284542"
 metafile = true
 
 [[files]]
@@ -171,7 +171,7 @@ metafile = true
 
 [[files]]
 file = "mods/sciophobia.pw.toml"
-hash = "8e33695f71c0e34c3aa0fc142faf63cf6c8bd63c69a00bf7b603bafd6b8462c5"
+hash = "5605a485e9e7002cdcca22fcf931087455b57f357a97fca7fc41bbfa59d609b4"
 metafile = true
 
 [[files]]
@@ -206,7 +206,7 @@ metafile = true
 
 [[files]]
 file = "mods/tekst.pw.toml"
-hash = "c3efe218a71f5da193f71153898e2bcec3dab0a2530758c6c52617d2ce761e67"
+hash = "024c68e4a1bec97dbfaffee802cecff20a968d79ceecf7dcb14a4c5cc2feccb6"
 metafile = true
 
 [[files]]
@@ -216,7 +216,7 @@ metafile = true
 
 [[files]]
 file = "mods/windows-priority-boost.pw.toml"
-hash = "228322d53b6db044dd2ff1bb6604c7c525f942ddad6eebf520bc223a6adc0c73"
+hash = "42fa15b7821db00e22290f2d2b1944fed4ec5b8b1bae1dfb15cc60e896b1f9c7"
 metafile = true
 
 [[files]]

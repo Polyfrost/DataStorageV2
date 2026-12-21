@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "673653b6dbba21b4ec1479947fd2b9957fdd984771bbb388a58073726c0f161b"
+hash = "121710815fa5cba359158bda4ef4383308208acd76c002cc7c975dc7c3da8a5f"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
-hash = "6a9874ea1fa8c043450619454c42a08d36cb542e8d291932313c902e050f2209"
+hash = "b5b83be554c9a3d77c615dfb50a7d924e18cbf49fc089fcc3a53865c9e7ca66e"
 metafile = true
 
 [[files]]
@@ -26,12 +26,12 @@ metafile = true
 
 [[files]]
 file = "mods/detail-armor-bar.pw.toml"
-hash = "fd940a91a84b576c7d8e4a2e363e9bff8c74ef98199954e8c665339e46577885"
+hash = "7319baa53c595f24e1c6fcbf3b11873bc277db1b58b218e6ffd328e8de2f6f1e"
 metafile = true
 
 [[files]]
 file = "mods/evergreenhud.pw.toml"
-hash = "a09c1808236f8d00a18276ade5536ca62a6b5a32fca4c8263c9611d229ee1e5c"
+hash = "5b0c1e6e2085847fb015011216308285540af9396a4b1d695e92c3a9930b1623"
 metafile = true
 
 [[files]]
@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillahud.pw.toml"
-hash = "700f594e4049fc0ea9baf55fbd74f55bee99875aa4ccefda3473f2204568eafe"
+hash = "2c713463b0649d0f500a60e3882e9e59053ccce628543466d697a89bd6e4f0e0"
 metafile = true
 
 [[files]]

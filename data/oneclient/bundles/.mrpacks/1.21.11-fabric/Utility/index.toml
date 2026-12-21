@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "baba97876e547a360a90e25913a6d7819ee1b83a86a79861cb088e297546b0e3"
+hash = "fe9788a2876c6a92ad2a06ed0f08bd0c6d340d6f44ba196e02bea6c82fd4b8fb"
 
 [[files]]
 file = "mods/animations.pw.toml"
@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/behindyou.pw.toml"
-hash = "2ca5b05f30f2efd1aa082be491203495a3915d365a59d9dc5aeeb4dd5eea9064"
+hash = "58eeceaa3811f0a89dd636098360aaff33546c4d1da93228ece71f7d60995c84"
 metafile = true
 
 [[files]]
@@ -36,12 +36,12 @@ metafile = true
 
 [[files]]
 file = "mods/bettergamma.pw.toml"
-hash = "1733dd85fa932d9e2b5fc8e610267745b89ff5515d8974ae47d061ef511b4efa"
+hash = "2fe47cce0c07c64eda997cfb6e43eda7d0cfd5b43e18b000c54e66cfccdd1d4c"
 metafile = true
 
 [[files]]
 file = "mods/betternightvision.pw.toml"
-hash = "6c1783fa867b9acc15d2207b9082a4913c677f75d3da722fbf5c2387bc9c339a"
+hash = "db0bac955a46baac3431844c94d3177677dc563c513365d5316af0934be67a9d"
 metafile = true
 
 [[files]]
@@ -71,7 +71,7 @@ metafile = true
 
 [[files]]
 file = "mods/custom-block-highlight.pw.toml"
-hash = "2e6fb36f9a81e2e69b4ee3e3163d45737009fb57fbe89f46f60becb9a36b8ee5"
+hash = "e2ad80ca0621903b22326ee669f2a15893e43fe0dd638c7d92216f6fd732f767"
 metafile = true
 
 [[files]]
@@ -86,7 +86,7 @@ metafile = true
 
 [[files]]
 file = "mods/hitbox.pw.toml"
-hash = "3202cf126ec32c0603c613b058b3eee600a296984ab3874ce23f5811e67ae923"
+hash = "251f409e79f29125602f04dc8f22c78ff4b0d76317ac86be81c0a17d330de13b"
 metafile = true
 
 [[files]]
@@ -131,7 +131,7 @@ metafile = true
 
 [[files]]
 file = "mods/polysprint.pw.toml"
-hash = "0ce64b9283a6faa5ffad4cab5dff2fd8e18722fa242083eec0b62ad326f4d141"
+hash = "0dd9528d05901bfdb665bbe80d6c66cdfebc4d25066117ee9d9da9270bbae82a"
 metafile = true
 
 [[files]]
@@ -196,5 +196,5 @@ metafile = true
 
 [[files]]
 file = "mods/zoomify.pw.toml"
-hash = "d6d3f58708ae4f6477685d24e884f0b2f21cfc700ed0aae87e5999dd2b54a7b8"
+hash = "361655ffbb742b086ee7872c3e8930cdca1e01b5aae70e14443ef1c65af12875"
 metafile = true

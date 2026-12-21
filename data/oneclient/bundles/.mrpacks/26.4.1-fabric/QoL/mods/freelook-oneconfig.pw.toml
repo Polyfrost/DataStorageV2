@@ -4,6 +4,7 @@ hidden = false
 name = "Freelook (Perspective Mod)"
 filename = "freelook-fabric-3.0.0+26.4.jar"
 side = "client"
+type = "advanced"
 
 [download]
 url = "https://cdn.modrinth.com/data/S1v2ASLQ/versions/91Y4O4Nn/freelook-fabric-3.0.0%2B26.4.jar"

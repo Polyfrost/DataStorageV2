@@ -4,6 +4,7 @@ hidden = false
 name = "Screencapper"
 filename = "screencapper-2.6.1+26.1.jar"
 side = "client"
+type = "advanced"
 
 [download]
 url = "https://cdn.modrinth.com/data/yzNFLSqx/versions/lJJim1A6/screencapper-2.6.1%2B26.1.jar"

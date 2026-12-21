@@ -4,6 +4,7 @@ hidden = false
 name = "LootBeams (Fabric)"
 filename = "lootbeams-26.4-fabric.jar"
 side = "client"
+type = "advanced"
 
 [download]
 url = "https://cdn.modrinth.com/data/9hBcHk2a/versions/kecsknjI/lootbeams-26.4-fabric.jar"

@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- Moved most HUD, QoL and Utility mods and some Performance mods into each bundle's Advanced section, so the default mod list is shorter.
+
 ## [2.0.726] - 2026-12-20
 
 ### Added
