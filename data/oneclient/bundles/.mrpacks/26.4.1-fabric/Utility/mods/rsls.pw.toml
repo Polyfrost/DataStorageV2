@@ -1,0 +1,17 @@
+id = "SKW62Pht"
+enabled = true
+hidden = false
+name = "Raise Sound Limit Simplified"
+filename = "rsls-1.5.0.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/SKW62Pht/versions/Vu2VXiBo/rsls-1.5.0.jar"
+hash-format = "sha512"
+hash = "ee9085c6bcffb5a0ff8c9696ca75c2a708a352961bee2d5acdf3551677882bfc357dce3abb0d338488453299951e0c5f4e5cd76f68f1b5af4d79ee83d3d1b4fb"
+
+[update]
+[update.modrinth]
+mod-id = "SKW62Pht"
+version = "Vu2VXiBo"

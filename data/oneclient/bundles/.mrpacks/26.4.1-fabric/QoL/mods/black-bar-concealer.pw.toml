@@ -1,0 +1,17 @@
+id = "OpQzuo63"
+enabled = true
+hidden = false
+name = "Black Bar Concealer"
+filename = "blackbarconcealer-1.0.11.jar"
+side = "client"
+type = "advanced"
+
+[download]
+url = "https://cdn.modrinth.com/data/OpQzuo63/versions/Ubh7ZhWy/blackbarconcealer-1.0.11.jar"
+hash-format = "sha512"
+hash = "59c2dcbb72822bb35bc1cf0ed23634a13070512abcd160c783a5af23a4f70fd675fc710f36ab0bf0b5896ad76546f24b8be1da6b363c332fb90bea5b71be3503"
+
+[update]
+[update.modrinth]
+mod-id = "OpQzuo63"
+version = "Ubh7ZhWy"

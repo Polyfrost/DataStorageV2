@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Black Bar Concealer and Raise Sound Limit Simplified to the 26.4.1 bundles now that they support 26.4.1.
+
 ## [2.0.730] - 2026-12-21
 
 ### Removed

@@ -25,6 +25,11 @@ hash = "f111e82f51717840b8d60ba7c623722fc847fbee0048849ff7a9ba3cb7b395b3"
 metafile = true
 
 [[files]]
+file = "mods/black-bar-concealer.pw.toml"
+hash = "d8e57bed05479b852f0696f056ca16e542ae3035d66c5030679a95bf73453e51"
+metafile = true
+
+[[files]]
 file = "mods/chatblock.pw.toml"
 hash = "ebd79603d8cc4e698c446a442d94117f0166c481baac11b948e11cfe169a7a59"
 metafile = true
