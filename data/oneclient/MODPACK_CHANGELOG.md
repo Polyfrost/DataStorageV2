@@ -6,11 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.729] - 2026-12-21
+
 ### Added
 
 - Added Stream Hider, which hides your nickname, server, coordinates and lobby IDs while you stream.
 - Added Held Item Tweaks, which lets you move, turn and resize the items in your hand.
 - Added OptiGUI to the 26.4.1 bundles now that it supports 26.4.1.
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.7.8 to 2.7.9. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/gD47ZYR3))
+- Updated Better Night Vision from 1.0.7 to 1.0.8. ([Changelog](https://modrinth.com/project/CaQ3SZNi/version/YeUNIxHx))
 
 ## [2.0.727] - 2026-12-21
 
@@ -2296,7 +2303,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/637728594bab0f26921fc5a96a290f863a211ff5...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/bee5a1c5d1a8fa3f8fd25a86ca3931582105788b...HEAD
+[2.0.729]: https://github.com/Polyfrost/DataStorageV2/compare/637728594bab0f26921fc5a96a290f863a211ff5...bee5a1c5d1a8fa3f8fd25a86ca3931582105788b
 [2.0.727]: https://github.com/Polyfrost/DataStorageV2/compare/a6f402465277638b5f7f8f3bb6ef5e5eaf51b0a4...637728594bab0f26921fc5a96a290f863a211ff5
 [2.0.726]: https://github.com/Polyfrost/DataStorageV2/compare/89fa605e64de445b863464a5ec10d21f86ba64cf...a6f402465277638b5f7f8f3bb6ef5e5eaf51b0a4
 [2.0.720]: https://github.com/Polyfrost/DataStorageV2/compare/9ee492e18810d37b08698010c3a0b814f224521c...89fa605e64de445b863464a5ec10d21f86ba64cf
