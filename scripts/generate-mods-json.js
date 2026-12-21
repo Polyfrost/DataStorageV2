@@ -92,13 +92,15 @@ function readBundle(bundleDir) {
   return records;
 }
 
-function bundleCategory(bundleDir) {
+function readPack(bundleDir) {
   const packFile = path.join(bundleDir, "pack.toml");
-  if (fs.existsSync(packFile)) {
-    const parsed = toml.parse(fs.readFileSync(packFile, "utf-8"));
-    if (parsed.category) return String(parsed.category);
-  }
-  return path.basename(bundleDir);
+  const parsed = fs.existsSync(packFile)
+    ? toml.parse(fs.readFileSync(packFile, "utf-8"))
+    : {};
+  return {
+    category: parsed.category ? String(parsed.category) : path.basename(bundleDir),
+    enabled: parsed.enabled !== false,
+  };
 }
 
 function collect() {
@@ -127,7 +129,7 @@ function collect() {
     for (const entry of fs.readdirSync(versionPath, { withFileTypes: true })) {
       if (!entry.isDirectory()) continue;
       const bundleDir = path.join(versionPath, entry.name);
-      const category = bundleCategory(bundleDir);
+      const { category, enabled: packEnabled } = readPack(bundleDir);
       allCategories.add(category);
 
       for (const record of readBundle(bundleDir)) {
@@ -168,6 +170,7 @@ function collect() {
         if (url && !mod.builds.has(buildKey)) {
           mod.builds.set(buildKey, { minecraft, loader, url, pwMod: record.pwMod });
         }
+        if (url && packEnabled && record.enabled) mod.builds.get(buildKey).shipped = true;
       }
     }
   }
@@ -235,7 +238,7 @@ async function mapLimit(items, limit, fn) {
 /**
  * The Fabric mod id of every jar, so the support backend can tell bundled mods
  * from ones the player added in a log's mod list. Returns false when any jar
- * couldn't be read, since the list is then incomplete.
+ * an enabled pack ships couldn't be read, since the list is then incomplete.
  */
 async function resolveModIds(mods) {
   const jars = new Map(); // cache key -> builds sharing that jar
@@ -251,7 +254,8 @@ async function resolveModIds(mods) {
     const { primary, warnings: jarWarnings } = await loadMod(builds[0].pwMod);
     if (!primary && jarWarnings.some((w) => w.includes("no fabric.mod.json"))) return;
     if (typeof primary?.id !== "string" || !primary.id) {
-      complete = false;
+      // Disabled builds aren't in the bundle index, so they can't make it incomplete.
+      if (builds.some((build) => build.shipped)) complete = false;
       warn(
         `No mod id for ${builds[0].url}${jarWarnings.length ? `: ${jarWarnings.join("; ")}` : ""}`
       );
