@@ -80,11 +80,6 @@ hash = "3472e6b2abaa5294b0aa4c19a8b85c434c02f9ead2d5d7ac5a6f8095ac52bf5d"
 metafile = true
 
 [[files]]
-file = "mods/controlling.pw.toml"
-hash = "ff35176e67f0485f22359b34de4f9c4c3b891bf924e130b4d63cc028b39aa454"
-metafile = true
-
-[[files]]
 file = "mods/crosshair.pw.toml"
 hash = "90fe2d4a4168571bba9e4b7d6c8c1c644bb427f7bcf188b1cb93ac232dabee22"
 metafile = true
@@ -297,11 +292,6 @@ metafile = true
 [[files]]
 file = "mods/scrolltweaks.pw.toml"
 hash = "20f02d17dd3ad2da1450bb746c1b1eea7dc6f33c4e257c05d396dc538ed84e1e"
-metafile = true
-
-[[files]]
-file = "mods/searchables.pw.toml"
-hash = "c59f0acb17d4202efa4365c7b017e57c34c38449da49bbad454796817ed61333"
 metafile = true
 
 [[files]]

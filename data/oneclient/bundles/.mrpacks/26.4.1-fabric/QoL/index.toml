@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "c22d4a519fca3f3810c1f5ee41cabaf6315605433478b44e5c043d7785aac813"
+hash = "6ebbf017f369f42e799366b7105ddc36af6d1aa8c83afdb256b8a182e8afe246"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -62,11 +62,6 @@ metafile = true
 [[files]]
 file = "mods/continuity.pw.toml"
 hash = "f31d885f8cdef4a708086fe26646faa3111621455aaf43c55bd1cc5d8e33c91f"
-metafile = true
-
-[[files]]
-file = "mods/controlling.pw.toml"
-hash = "d8e6878658f5b03ac0d8c52159a8665ec67d129de4ffc8e9bdb9f5d11c149713"
 metafile = true
 
 [[files]]
@@ -272,11 +267,6 @@ metafile = true
 [[files]]
 file = "mods/scrolltweaks.pw.toml"
 hash = "20f02d17dd3ad2da1450bb746c1b1eea7dc6f33c4e257c05d396dc538ed84e1e"
-metafile = true
-
-[[files]]
-file = "mods/searchables.pw.toml"
-hash = "1df484c01f8a456f771f6ccb47b8d21f41c3be3e0be07d0edf5990ba7b44c604"
 metafile = true
 
 [[files]]
