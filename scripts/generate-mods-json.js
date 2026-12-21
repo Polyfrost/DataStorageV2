@@ -3,6 +3,7 @@ const path = require("path");
 
 const toml = require("@iarna/toml");
 const { readPriorities, priorityFor } = require("./lib/mod-priority.js");
+const { loadMod, cacheKeyFor } = require("./lib/modmeta.js");
 
 const REPO_ROOT = path.join(__dirname, "..");
 const MRPACKS_DIR = path.join(
@@ -21,6 +22,7 @@ const USER_AGENT =
   "Polyfrost/DataStorageV2 (data-v2.polyfrost.org) generate-mods-json";
 const BATCH_SIZE = 100;
 const FETCH_ATTEMPTS = 5;
+const JAR_CONCURRENCY = 16;
 
 const DIR_TYPES = {
   mods: "mod",
@@ -83,19 +85,22 @@ function readBundle(bundleDir) {
         hidden: parsed.hidden === true,
         enabled: parsed.enabled !== false,
         fallbackType,
+        pwMod: parsed,
       });
     }
   }
   return records;
 }
 
-function bundleCategory(bundleDir) {
+function readPack(bundleDir) {
   const packFile = path.join(bundleDir, "pack.toml");
-  if (fs.existsSync(packFile)) {
-    const parsed = toml.parse(fs.readFileSync(packFile, "utf-8"));
-    if (parsed.category) return String(parsed.category);
-  }
-  return path.basename(bundleDir);
+  const parsed = fs.existsSync(packFile)
+    ? toml.parse(fs.readFileSync(packFile, "utf-8"))
+    : {};
+  return {
+    category: parsed.category ? String(parsed.category) : path.basename(bundleDir),
+    enabled: parsed.enabled !== false,
+  };
 }
 
 function collect() {
@@ -124,7 +129,7 @@ function collect() {
     for (const entry of fs.readdirSync(versionPath, { withFileTypes: true })) {
       if (!entry.isDirectory()) continue;
       const bundleDir = path.join(versionPath, entry.name);
-      const category = bundleCategory(bundleDir);
+      const { category, enabled: packEnabled } = readPack(bundleDir);
       allCategories.add(category);
 
       for (const record of readBundle(bundleDir)) {
@@ -145,6 +150,7 @@ function collect() {
             fallbackType: record.fallbackType,
             hiddenEverywhere: true,
             enabledAnywhere: false,
+            builds: new Map(), // "minecraft/loader/url/packwiz id" -> build
           };
           mods.set(record.projectId, mod);
         }
@@ -159,6 +165,12 @@ function collect() {
         if (loader) mod.loaders.add(loader);
         if (!record.hidden) mod.hiddenEverywhere = false;
         if (record.enabled) mod.enabledAnywhere = true;
+        const url = record.pwMod.download?.url;
+        const buildKey = `${minecraft}/${loader}/${url}/${record.pwMod.id}`;
+        if (url && !mod.builds.has(buildKey)) {
+          mod.builds.set(buildKey, { minecraft, loader, url, pwMod: record.pwMod });
+        }
+        if (url && packEnabled && record.enabled) mod.builds.get(buildKey).shipped = true;
       }
     }
   }
@@ -215,6 +227,67 @@ async function fetchProjects(ids) {
   return byId;
 }
 
+async function mapLimit(items, limit, fn) {
+  let next = 0;
+  const workers = Array.from({ length: Math.min(limit, items.length) }, async () => {
+    while (next < items.length) await fn(items[next++]);
+  });
+  await Promise.all(workers);
+}
+
+/**
+ * The Fabric mod id of every jar, so the support backend can tell bundled mods
+ * from ones the player added in a log's mod list. Returns false when any jar
+ * an enabled pack ships couldn't be read, since the list is then incomplete.
+ */
+async function resolveModIds(mods) {
+  const jars = new Map(); // cache key -> builds sharing that jar
+  for (const mod of mods) {
+    for (const build of mod.builds.values()) {
+      const key = cacheKeyFor(build.pwMod);
+      if (!jars.has(key)) jars.set(key, []);
+      jars.get(key).push(build);
+    }
+  }
+  let complete = true;
+  await mapLimit([...jars.values()], JAR_CONCURRENCY, async (builds) => {
+    const { primary, warnings: jarWarnings } = await loadMod(builds[0].pwMod);
+    if (!primary && jarWarnings.some((w) => w.includes("no fabric.mod.json"))) return;
+    if (typeof primary?.id !== "string" || !primary.id) {
+      // Disabled builds aren't in the bundle index, so they can't make it incomplete.
+      if (builds.some((build) => build.shipped)) complete = false;
+      warn(
+        `No mod id for ${builds[0].url}${jarWarnings.length ? `: ${jarWarnings.join("; ")}` : ""}`
+      );
+      return;
+    }
+    for (const build of builds) build.modId = primary.id;
+  });
+  console.log(`Read mod ids from ${jars.size} jar(s)`);
+  return complete;
+}
+
+function modIdFields(mod) {
+  const builds = [...mod.builds.values()]
+    .sort(
+      (a, b) =>
+        compareVersions(a.minecraft, b.minecraft) ||
+        (a.loader ?? "").localeCompare(b.loader ?? "") ||
+        a.url.localeCompare(b.url)
+    )
+    .map((build) => ({
+      minecraftVersion: build.minecraft,
+      loader: build.loader,
+      url: build.url,
+      // The bundle .mrpack lists a file under its packwiz id, which isn't always the
+      // Modrinth project id in its url (e.g. betterhurtcam), so readers match on this.
+      id: build.pwMod.id ?? null,
+      modIds: build.modId ? [build.modId] : [],
+    }));
+  const modIds = [...new Set(builds.flatMap((build) => build.modIds))].sort();
+  return { modIds, builds };
+}
+
 async function main() {
   const outputFile = process.argv[2]
     ? path.resolve(process.argv[2])
@@ -233,6 +306,7 @@ async function main() {
     mods.filter((mod) => !mod.githubSlug).map((mod) => mod.projectId)
   );
   const priorities = readPriorities(warn);
+  const modIdsComplete = await resolveModIds(allMods);
 
   const allEntries = mods.map((mod) => {
     const project = mod.githubSlug ? null : projects.get(mod.projectId);
@@ -267,6 +341,7 @@ async function main() {
       loaders: [...mod.loaders].sort(),
       priority,
       enabledByDefault: mod.enabledAnywhere,
+      ...modIdFields(mod),
       // Only used for the stale-key warning below; stripped from the output.
       _priorityKey: matched,
     };
@@ -292,11 +367,20 @@ async function main() {
     (a, b) => b.priority - a.priority || a.name.localeCompare(b.name)
   );
 
+  const keptIds = new Set(entries.map((entry) => entry.id));
+  // Mods left out of the list still ship in bundles, so their ids are listed too.
+  const unlisted = allMods
+    .filter((mod) => !keptIds.has(mod.projectId))
+    .map((mod) => ({ id: mod.projectId, ...modIdFields(mod) }))
+    .sort((a, b) => a.id.localeCompare(b.id));
+
   const output = {
     minecraftVersions: versions,
     loaders,
     categories,
+    modIdsComplete,
     mods: entries,
+    unlisted,
   };
 
   fs.mkdirSync(path.dirname(outputFile), { recursive: true });
