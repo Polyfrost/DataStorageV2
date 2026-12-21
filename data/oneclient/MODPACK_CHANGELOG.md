@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Stream Hider, which hides your nickname, server, coordinates and lobby IDs while you stream.
+- Added Held Item Tweaks, which lets you move, turn and resize the items in your hand.
+- Added OptiGUI to the 26.4.1 bundles now that it supports 26.4.1.
+
 ## [2.0.727] - 2026-12-21
 
 ### Changed

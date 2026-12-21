@@ -135,6 +135,11 @@ hash = "6c636f8639dd608c0ef21e175fa5fcd7a88b720ad0defd2305bd5ccdf110e151"
 metafile = true
 
 [[files]]
+file = "mods/held-item-tweaks.pw.toml"
+hash = "844f3b97f878adb4f2ed04bb3202293e470715946bb6aa1382797679ff4b644d"
+metafile = true
+
+[[files]]
 file = "mods/itemphysic-lite.pw.toml"
 hash = "2d4346b84ef82d685880805412a86d66818972cbe10e62d9b147be7b937344bc"
 metafile = true
@@ -202,6 +207,11 @@ metafile = true
 [[files]]
 file = "mods/oofmod.pw.toml"
 hash = "7ec47ea5cd445f4af2f44dd3a5c87b4bf59abf15b832ba0d2b9caa7af6a996c8"
+metafile = true
+
+[[files]]
+file = "mods/optigui.pw.toml"
+hash = "4976bb627ef83230a7be34b49f36aad53a2f2b82dfb95e712be78e9f13789c43"
 metafile = true
 
 [[files]]
@@ -317,6 +327,11 @@ metafile = true
 [[files]]
 file = "mods/status-effect-bars.pw.toml"
 hash = "c8b692d9b669193b7c324183fcffc2eb659654c5042f59a92ad9022185509459"
+metafile = true
+
+[[files]]
+file = "mods/stream-hider.pw.toml"
+hash = "ef5ab84d236cb0c2fa2fc1d35aedf0f6c3c80127b3e5239c45bf812f852e0a1a"
 metafile = true
 
 [[files]]

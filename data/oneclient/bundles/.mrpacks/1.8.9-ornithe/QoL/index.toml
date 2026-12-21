@@ -100,6 +100,11 @@ hash = "e7e3790c05d15e3214fe0f1fe3d19435288355c53b448dcfb857a3e4b809c258"
 metafile = true
 
 [[files]]
+file = "mods/held-item-tweaks.pw.toml"
+hash = "827c6268ea6f01a12a4b4610f2d7a43332c2ad44826bec4e2a2809e35fa846d7"
+metafile = true
+
+[[files]]
 file = "mods/hybedwars.pw.toml"
 hash = "05f440836717244a434cc1f2a3a937455e42f321b8d24a824b0e2486b3af27a5"
 metafile = true
@@ -262,6 +267,11 @@ metafile = true
 [[files]]
 file = "mods/smooth-skies.pw.toml"
 hash = "de7067b8616b3f690e4332eef311692a9091369a83463b7d7b1fa59deac20164"
+metafile = true
+
+[[files]]
+file = "mods/stream-hider.pw.toml"
+hash = "fed2dfb3241cad68a998fc3c59fed6a73c8300493bd31468c8a1685539998ee0"
 metafile = true
 
 [[files]]

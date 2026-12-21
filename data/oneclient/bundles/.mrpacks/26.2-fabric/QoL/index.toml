@@ -155,6 +155,11 @@ hash = "4ff9085ffababafd3f7fcc72aa4ada940fe24693555e15de5a4c6eeae2d01014"
 metafile = true
 
 [[files]]
+file = "mods/held-item-tweaks.pw.toml"
+hash = "bdd02de5ae76a2e9454ad4b37e358a92d527f0a7fb389533b1cf5890f3bd36a0"
+metafile = true
+
+[[files]]
 file = "mods/itemphysic-lite.pw.toml"
 hash = "2a5c04c019e0555fa289bb2e1ecd64a5c3550312b677a559a5f86b8c626f6d3a"
 metafile = true
@@ -342,6 +347,11 @@ metafile = true
 [[files]]
 file = "mods/status-effect-bars.pw.toml"
 hash = "d6e930d7050dec3af693ec4cbf26f7628ff8a262c644bbad5a9ae37c43389f40"
+metafile = true
+
+[[files]]
+file = "mods/stream-hider.pw.toml"
+hash = "3aab0cd39588b3d15dc24db94110c2598e3d095361506b45d8798e3fce3bda2e"
 metafile = true
 
 [[files]]

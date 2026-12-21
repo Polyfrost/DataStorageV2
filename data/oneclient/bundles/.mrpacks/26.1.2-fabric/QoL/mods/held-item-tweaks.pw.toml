@@ -1,0 +1,16 @@
+id = "v4kgcGji"
+enabled = true
+hidden = false
+name = "Held Item Tweaks"
+filename = "helditemtweaks-1.0.1+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/v4kgcGji/versions/P2N13XI6/helditemtweaks-1.0.1%2B26.1.jar"
+hash-format = "sha512"
+hash = "9927703cd0d80e47c0284b74b71b5c69c4c81ea159647161869812b4be338366a5b51d8ba053b7fa236b8f14f3059ecc87c40728784edb77c8636d0d009b2aa9"
+
+[update]
+[update.modrinth]
+mod-id = "v4kgcGji"
+version = "P2N13XI6"

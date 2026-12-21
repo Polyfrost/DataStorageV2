@@ -145,6 +145,11 @@ hash = "61b40bd206970b024395dc2f433a09ba51e013f330501b63bd0dbb9abb9dbda5"
 metafile = true
 
 [[files]]
+file = "mods/held-item-tweaks.pw.toml"
+hash = "6c70f2684f75f883961747be1b1d7fc7fc1fb91e3e20f52ac3c5d0129647e342"
+metafile = true
+
+[[files]]
 file = "mods/hold-that-chunk-v2.pw.toml"
 hash = "c94c136b635a6b890cec69842097704844f7dc779bf05177319ef1a28a547ede"
 metafile = true
@@ -352,6 +357,11 @@ metafile = true
 [[files]]
 file = "mods/status-effect-bars.pw.toml"
 hash = "8427c171cabf055c9d46d61e99049781013d84e5cd16aecbc212abe36f6260f9"
+metafile = true
+
+[[files]]
+file = "mods/stream-hider.pw.toml"
+hash = "9649b058e2ca13fabd916a699dce19a4378a038bbd3ac337b1c592b0907b8bba"
 metafile = true
 
 [[files]]
