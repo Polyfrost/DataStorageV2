@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Removed
+
+- Removed Simple Nick Hider, since Stream Hider now covers it.
+
 ## [2.0.729] - 2026-12-21
 
 ### Added
