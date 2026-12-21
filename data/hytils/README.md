@@ -55,3 +55,21 @@ This file stores an object that maps game aliases, used for the "Auto-Complete P
 ## `chat_emotes.json`
 
 This file stores an object that maps chat shortcuts to JSON-serialized [Minecraft text components](https://minecraft.wiki/w/Text_component_format) of their full emotes, used for the "Replace Chat Emotes" setting.
+
+## `commands.json`
+
+This file stores an object of Hypixel commands, used by [HyChatter](https://github.com/TomekoYT/HyChatter) for tab completion.
+
+```ts
+{
+  "format": 1,
+  "commands": {
+    [name: string]: {
+      "aliases"?: string[],
+      "takes"?: ("player" | "players" | "game" | "word" | "text")[], // In order, "players" and "text" are greedy
+      "remember"?: boolean, // Save the typed player names to suggest them later
+      "sub"?: object        // Subcommands in the same form, ["player"] is short for {"takes": ["player"]}
+    }
+  }
+}
+```
