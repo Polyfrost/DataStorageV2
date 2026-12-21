@@ -2,16 +2,16 @@ id = "CaQ3SZNi"
 enabled = true
 hidden = false
 name = "Better Night Vision"
-filename = "betternightvision-1.0.7+26.3-fabric.jar"
+filename = "betternightvision-1.0.8+26.3-fabric.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/CaQ3SZNi/versions/yRezyV2P/betternightvision-1.0.7%2B26.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/CaQ3SZNi/versions/YeUNIxHx/betternightvision-1.0.8%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "ec19a650e891ccf0e7e7adbab469a262a64209018cd8b169716e6b082ab0507c0d5dbe7f29f86c46b642c64dd026ad0ffff5ce1017b06e5b9a6e72efd02b74f5"
+hash = "f9101b37cd9de5c96d67fe2a0700a7fcf9f250ec0a5995df69372ea8551648feb66b706d3c17bcff6a6bdfd96a08fdfefacb885e11e0308483099905dd55f7ae"
 
 [update]
 [update.modrinth]
 mod-id = "CaQ3SZNi"
-version = "yRezyV2P"
+version = "YeUNIxHx"
