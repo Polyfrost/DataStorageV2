@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.730] - 2026-12-21
+
 ### Removed
 
 - Removed Simple Nick Hider, since Stream Hider now covers it.
@@ -2307,7 +2309,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/bee5a1c5d1a8fa3f8fd25a86ca3931582105788b...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/acdfa0c901fe8786cdff21e28bd8a7c5fe51890f...HEAD
+[2.0.730]: https://github.com/Polyfrost/DataStorageV2/compare/bee5a1c5d1a8fa3f8fd25a86ca3931582105788b...acdfa0c901fe8786cdff21e28bd8a7c5fe51890f
 [2.0.729]: https://github.com/Polyfrost/DataStorageV2/compare/637728594bab0f26921fc5a96a290f863a211ff5...bee5a1c5d1a8fa3f8fd25a86ca3931582105788b
 [2.0.727]: https://github.com/Polyfrost/DataStorageV2/compare/a6f402465277638b5f7f8f3bb6ef5e5eaf51b0a4...637728594bab0f26921fc5a96a290f863a211ff5
 [2.0.726]: https://github.com/Polyfrost/DataStorageV2/compare/89fa605e64de445b863464a5ec10d21f86ba64cf...a6f402465277638b5f7f8f3bb6ef5e5eaf51b0a4
