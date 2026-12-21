@@ -2,16 +2,16 @@ id = "slipstream"
 enabled = true
 hidden = false
 name = "Slipstream"
-filename = "slipstream-1.8.9-fabric-0.3.0.jar"
+filename = "slipstream-1.8.9-fabric-0.3.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/XDGYMuZ6/versions/pvfQPN1C/slipstream-1.8.9-fabric-0.3.0.jar"
+url = "https://cdn.modrinth.com/data/XDGYMuZ6/versions/LvjrLQ4H/slipstream-1.8.9-fabric-0.3.1.jar"
 hash-format = "sha512"
-hash = "8ae482ff2314e02af515cf5d6622884da74b5575cc88824d7becceb29381302f576d8a484cec040cbb0673a0b66dd445c98186e83767baf18c2c0aff047638b7"
+hash = "345f7bb0104278886baaff6e52405d2aee6fa705e65fd0bb418088b2c5a3d6af07c2396c75522eb33d4b4f6220ab56ea83f8e38b26bf35b1fc4a3ca9cdccd601"
 
 [update]
 [update.modrinth]
 mod-id = "XDGYMuZ6"
-version = "pvfQPN1C"
+version = "LvjrLQ4H"

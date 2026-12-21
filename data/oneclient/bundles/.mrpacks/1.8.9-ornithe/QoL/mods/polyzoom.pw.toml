@@ -2,15 +2,15 @@ id = "KRkUREPv"
 enabled = true
 hidden = false
 name = "PolyZoom"
-filename = "PolyZoom-1.0.5.jar"
+filename = "PolyZoom-1.0.6.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/KRkUREPv/versions/1mlAtEYW/PolyZoom-1.0.5.jar"
+url = "https://cdn.modrinth.com/data/KRkUREPv/versions/Difq6vJ8/PolyZoom-1.0.6.jar"
 hash-format = "sha512"
-hash = "08d09b1821af5e814dda77e1acdd5c6b4ab191560700c6263674a22ce28c5f1b052ddd46673e47bb44f6f4756b6728f06d60d635c41c3d19b1bf78461a9fda00"
+hash = "a037dbeef0fa802217d8000e1ef56c0bdd7920efebfc71be85f64d23f736399b715cb9f66f225eb1abb905fcc7577a83b7d6cbe1fe6482579308c3ea8edf814e"
 
 [update]
 [update.modrinth]
 mod-id = "KRkUREPv"
-version = "1mlAtEYW"
+version = "Difq6vJ8"
