@@ -6,9 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.732] - 2026-12-21
+
 ### Added
 
 - Added Black Bar Concealer and Raise Sound Limit Simplified to the 26.4.1 bundles now that they support 26.4.1.
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.7.9 to 2.7.10. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/5KMWjKL4))
+- Updated Debugify from 26.4.0.0 to 26.4.1.0. ([Changelog](https://modrinth.com/project/QwxR6Gcd/version/FIckfIc3))
 
 ## [2.0.730] - 2026-12-21
 
@@ -2313,7 +2320,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/acdfa0c901fe8786cdff21e28bd8a7c5fe51890f...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/4713e57a252c4eb6c0048774dae30e7569f9a4e5...HEAD
+[2.0.732]: https://github.com/Polyfrost/DataStorageV2/compare/acdfa0c901fe8786cdff21e28bd8a7c5fe51890f...4713e57a252c4eb6c0048774dae30e7569f9a4e5
 [2.0.730]: https://github.com/Polyfrost/DataStorageV2/compare/bee5a1c5d1a8fa3f8fd25a86ca3931582105788b...acdfa0c901fe8786cdff21e28bd8a7c5fe51890f
 [2.0.729]: https://github.com/Polyfrost/DataStorageV2/compare/637728594bab0f26921fc5a96a290f863a211ff5...bee5a1c5d1a8fa3f8fd25a86ca3931582105788b
 [2.0.727]: https://github.com/Polyfrost/DataStorageV2/compare/a6f402465277638b5f7f8f3bb6ef5e5eaf51b0a4...637728594bab0f26921fc5a96a290f863a211ff5
