@@ -6,11 +6,6 @@
         "firstt": "*"
       }
     },
-    "controlling": {
-      "-depends": {
-        "minecraft": "IGNORED"
-      }
-    },
     "debugify": {
       "-depends": {
         "minecraft": "IGNORED"
@@ -39,11 +34,6 @@
     "quick-pack": {
       "+breaks": {
         "caxton": "*"
-      }
-    },
-    "searchables": {
-      "-depends": {
-        "minecraft": "IGNORED"
       }
     },
     "shieldstatus": {

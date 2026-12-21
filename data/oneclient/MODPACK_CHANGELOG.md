@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Removed
+
+- Removed Controlling and Searchables. Poly+ now has its own Key Binds screen with search, filters and per-mod groups.
+
 ## [2.0.726] - 2026-12-20
 
 ### Added
