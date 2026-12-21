@@ -148,7 +148,7 @@ function collect() {
             fallbackType: record.fallbackType,
             hiddenEverywhere: true,
             enabledAnywhere: false,
-            builds: new Map(), // "minecraft/loader/url" -> build
+            builds: new Map(), // "minecraft/loader/url/packwiz id" -> build
           };
           mods.set(record.projectId, mod);
         }
@@ -164,7 +164,7 @@ function collect() {
         if (!record.hidden) mod.hiddenEverywhere = false;
         if (record.enabled) mod.enabledAnywhere = true;
         const url = record.pwMod.download?.url;
-        const buildKey = `${minecraft}/${loader}/${url}`;
+        const buildKey = `${minecraft}/${loader}/${url}/${record.pwMod.id}`;
         if (url && !mod.builds.has(buildKey)) {
           mod.builds.set(buildKey, { minecraft, loader, url, pwMod: record.pwMod });
         }
@@ -249,6 +249,7 @@ async function resolveModIds(mods) {
   let complete = true;
   await mapLimit([...jars.values()], JAR_CONCURRENCY, async (builds) => {
     const { primary, warnings: jarWarnings } = await loadMod(builds[0].pwMod);
+    if (!primary && jarWarnings.some((w) => w.includes("no fabric.mod.json"))) return;
     if (typeof primary?.id !== "string" || !primary.id) {
       complete = false;
       warn(
