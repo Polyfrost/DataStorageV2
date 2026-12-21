@@ -148,7 +148,7 @@ function collect() {
             fallbackType: record.fallbackType,
             hiddenEverywhere: true,
             enabledAnywhere: false,
-            builds: new Map(), // download url -> build
+            builds: new Map(), // "minecraft/loader/url" -> build
           };
           mods.set(record.projectId, mod);
         }
@@ -164,8 +164,9 @@ function collect() {
         if (!record.hidden) mod.hiddenEverywhere = false;
         if (record.enabled) mod.enabledAnywhere = true;
         const url = record.pwMod.download?.url;
-        if (url && !mod.builds.has(url)) {
-          mod.builds.set(url, { minecraft, loader, url, pwMod: record.pwMod });
+        const buildKey = `${minecraft}/${loader}/${url}`;
+        if (url && !mod.builds.has(buildKey)) {
+          mod.builds.set(buildKey, { minecraft, loader, url, pwMod: record.pwMod });
         }
       }
     }
@@ -273,6 +274,9 @@ function modIdFields(mod) {
       minecraftVersion: build.minecraft,
       loader: build.loader,
       url: build.url,
+      // The bundle .mrpack lists a file under its packwiz id, which isn't always the
+      // Modrinth project id in its url (e.g. betterhurtcam), so readers match on this.
+      id: build.pwMod.id ?? null,
       modIds: build.modId ? [build.modId] : [],
     }));
   const modIds = [...new Set(builds.flatMap((build) => build.modIds))].sort();
