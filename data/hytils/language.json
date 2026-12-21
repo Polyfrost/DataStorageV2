@@ -261,6 +261,16 @@
             "suffix": ")"
         },
         "GL_MESSAGES": "(?i)(?!.+: )(gl|glhf|good luck|have a good game|autogl by sk1er)",
+        "POPUP_FRIEND_REQUEST": "(?m)^\\s*Friend request from (?:\\[.+?] )?(?<player>\\S{1,16})",
+        "POPUP_PARTY_INVITE": "(?m)^\\s*(?:\\[.*?] )?(?<player>\\S{1,16}) has invited you to join (?:their|(?:\\[.*?] ?)?\\w{1,16}'s)? party!",
+        "POPUP_GUILD_INVITE": "(?m)^\\s*Click here to accept or type (?<command>/guild accept (?<player>\\w+))!",
+        "POPUP_GUILD_PARTY_INVITE": "(?m)^\\s*(?:\\[.*?] )?(?<player>\\S{1,16}) has invited all members of (?<guild>\\S+) to their party!",
+        "POPUP_DUEL_REQUEST": "(?m)^\\s*(?:\\[.*?] )?(?<player>\\S{1,16}) has invited you to (?<game>.+?) Duels!",
+        "POPUP_SKYBLOCK_TRADE": "(?m)^\\s*(?<player>\\S{1,16}) has sent you a trade request\\. Click here to accept!",
+        "AUTO_AFK_REPLY": "^From (\\[.+?] )?(.+?): .+$",
+        "AUTO_CHAT_SWAPPER_PARTY_LEAVE": "^(?:You have been kicked from the party by (?:\\[.+] )?\\w{1,16}|(?:\\[.+] )?\\w{1,16} has disbanded the party!|You left the party.)$",
+        "AUTO_CHAT_SWAPPER_PARTY_JOIN": "^(?:You have joined (?:\\[.+] )?(?:.*)|Party Members(?:\\[.+] )?\\w{1,100}|(?:\\[.+] )?\\w{1,100} joined the(?:.*) party(?:.*))$",
+        "AUTO_CHAT_SWAPPER_CHANNEL_SWAP": "^You are now in the (?<channel>ALL|GUILD|OFFICER) channel$",
         "GAME_BOSSBAR_ADVERTISEMENT": "§e§lPlaying §f§l.+ §e§lon §\\S§lMC\\.HYPIXEL\\.NET"
     },
     "components": {
