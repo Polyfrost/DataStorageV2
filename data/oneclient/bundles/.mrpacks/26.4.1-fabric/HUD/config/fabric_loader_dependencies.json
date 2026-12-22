@@ -36,6 +36,11 @@
         "itemphysic": "*"
       }
     },
+    "minecraft": {
+      "+breaks": {
+        "a_good_place": "<26.4-"
+      }
+    },
     "overlaytweaks": {
       "-depends": {
         "minecraft": "IGNORED"
