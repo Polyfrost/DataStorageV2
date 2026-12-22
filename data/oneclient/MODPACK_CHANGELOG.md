@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Tier Tagger to the 26.4.1 bundles as an optional mod now that it supports 26.4.1.
+
 ## [2.0.732] - 2026-12-21
 
 ### Added

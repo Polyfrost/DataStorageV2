@@ -335,6 +335,11 @@ hash = "ef5ab84d236cb0c2fa2fc1d35aedf0f6c3c80127b3e5239c45bf812f852e0a1a"
 metafile = true
 
 [[files]]
+file = "mods/tiertagger.pw.toml"
+hash = "2ee097a44e6e819028231c152db73c0ffe6518adb43230a998a76293182e17b5"
+metafile = true
+
+[[files]]
 file = "mods/tooltip-scroll.pw.toml"
 hash = "e5fae3d2c87c79da981a43b20ef5da28db0126510ee9a49c0fa7931a2e2d4063"
 metafile = true
