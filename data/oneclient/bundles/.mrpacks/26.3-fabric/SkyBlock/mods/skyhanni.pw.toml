@@ -2,15 +2,15 @@ id = "byNkmv5G"
 enabled = true
 hidden = false
 name = "SkyHanni for Hypixel SkyBlock"
-filename = "SkyHanni-9.9.0-mc26.3.jar"
+filename = "SkyHanni-9.10.0-mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/byNkmv5G/versions/dJiF6aUe/SkyHanni-9.9.0-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/byNkmv5G/versions/gb2q388T/SkyHanni-9.10.0-mc26.3.jar"
 hash-format = "sha512"
-hash = "f7663027294d613bdf25cad63f754f489bca44b7ae8b04030083b256066d73fbfba4cd880637d8fbb8704efbb981090d134ec538d8ea86fb90d9cbf79b41b194"
+hash = "bc14bf6d51521dedb1bacef90fff8d106a13d05f4992a9e503c07f4a7bbd9359722f24c1145f5c4c95e081f49d3ea5f76934cd050aafbaedc159332f317a58b9"
 
 [update]
 [update.modrinth]
 mod-id = "byNkmv5G"
-version = "dJiF6aUe"
+version = "gb2q388T"
