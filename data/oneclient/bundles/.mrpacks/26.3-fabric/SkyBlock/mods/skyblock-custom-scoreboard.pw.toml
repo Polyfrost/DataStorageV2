@@ -2,15 +2,15 @@ id = "fpb5uaJt"
 enabled = true
 hidden = false
 name = "Custom Scoreboard"
-filename = "CustomScoreboard-1.14.1-26.3.jar"
+filename = "CustomScoreboard-1.14.2-26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/fpb5uaJt/versions/M4deti2w/CustomScoreboard-1.14.1-26.3.jar"
+url = "https://cdn.modrinth.com/data/fpb5uaJt/versions/a29ueZ9E/CustomScoreboard-1.14.2-26.3.jar"
 hash-format = "sha512"
-hash = "db262becbc9d8697b39c50c658c7516d1c263483034fd71a48a8b702c73829caab3001b1e5b97fef4c974cd4fcc9d8759111890c63d6ac3ed8bfb8b36d8567ec"
+hash = "ac264e54a9aaa5258d79c7b98d0006a7a9ce29931cbe4e2693667ccdc2bb3dca7b5b1be8e4455c4cc749082c80e21e9500234de01cdb1fd7ea95fd3eefd1b132"
 
 [update]
 [update.modrinth]
 mod-id = "fpb5uaJt"
-version = "M4deti2w"
+version = "a29ueZ9E"
