@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- A Good Place no longer stops the 26.4.1 game from launching when you add it yourself.
+
 ## [2.0.732] - 2026-12-21
 
 ### Added
