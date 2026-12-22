@@ -6,9 +6,32 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.738] - 2026-12-22
+
 ### Added
 
 - Added Tier Tagger to the 26.4.1 bundles as an optional mod now that it supports 26.4.1.
+
+### Changed
+
+- Updated Poly+ (PolyPlus) from 2.7.10 to 2.7.12. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/40QvOygk))
+- Updated Architectury API from 20.2.19 to 20.2.20 on 26.1.2. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/Z2O4V9zk))
+- Updated Architectury API from 21.2.14 to 21.2.15 on 26.2. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/Kyy3yyZU))
+- Updated Architectury API from 22.1.7 to 22.1.8 on 26.3. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/5lqcSxzc))
+- Updated Architectury API from 23.3.4 to 23.3.5 on 26.4.1. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/xs4eFplq))
+- Updated Argentum from 1.3.1 to 1.3.2. ([Changelog](https://modrinth.com/project/QRMV06RW/version/Cwu0SPxm))
+- Updated Argentum Extras from 1.3.1 to 1.3.2. ([Changelog](https://modrinth.com/project/Tc8Lbsu7/version/KJeG66Gp))
+- Updated Cera from 1.3.1 to 1.3.2. ([Changelog](https://modrinth.com/project/z4ctq7MO/version/z9XqHPX4))
+- Updated ChatTweaks from 1.2.5 to 1.2.7 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/8LNT47ZH/version/RpY6gTAc))
+- Updated ChatTweaks from 1.2.6 to 1.2.7 on 26.4.1. ([Changelog](https://modrinth.com/project/8LNT47ZH/version/TMtrpR9c))
+- Updated Collective from 9.5 to 9.7 on 1.21.1. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/U8IXsFNj))
+- Updated Collective from 9.6 to 9.7 on 26.1.2, 26.3 and 26.4.1. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/XW40ozET))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.2-alpha.0.170 to 0.4.2-alpha.0.175. ([Changelog](https://modrinth.com/project/VSNURh3q/version/vzQuYLE3))
+- Updated Hotwire from 0.9.8.2-beta.4 to 0.9.8.2-beta.5. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/nIzLNu3k))
+- Updated Legacy SkinLayers from 1.0.2 to 1.1.0. ([Changelog](https://modrinth.com/project/Ni3Wk7yd/version/s93rClPj))
+- Updated Optimized Block Entities from 1.2.16 to 1.3.4 on 1.21.1. ([Changelog](https://modrinth.com/project/AtOSAunf/version/4kexyIkT))
+- Updated Optimized Block Entities from 1.3.2 to 1.3.3 on 1.21.11, 26.1.2, 26.2, 26.3 and 26.4.1. ([Changelog](https://modrinth.com/project/AtOSAunf/version/UMdJD4Iu))
+- Updated Polydium from 1.4.48 to 1.5.0. ([Changelog](https://modrinth.com/project/hbSfT032/version/oNUYO3o6))
 
 ## [2.0.732] - 2026-12-21
 
@@ -2324,7 +2347,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/4713e57a252c4eb6c0048774dae30e7569f9a4e5...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/1264cdbab6c0c703179e4046152e26bbe994ea57...HEAD
+[2.0.738]: https://github.com/Polyfrost/DataStorageV2/compare/4713e57a252c4eb6c0048774dae30e7569f9a4e5...1264cdbab6c0c703179e4046152e26bbe994ea57
 [2.0.732]: https://github.com/Polyfrost/DataStorageV2/compare/acdfa0c901fe8786cdff21e28bd8a7c5fe51890f...4713e57a252c4eb6c0048774dae30e7569f9a4e5
 [2.0.730]: https://github.com/Polyfrost/DataStorageV2/compare/bee5a1c5d1a8fa3f8fd25a86ca3931582105788b...acdfa0c901fe8786cdff21e28bd8a7c5fe51890f
 [2.0.729]: https://github.com/Polyfrost/DataStorageV2/compare/637728594bab0f26921fc5a96a290f863a211ff5...bee5a1c5d1a8fa3f8fd25a86ca3931582105788b
