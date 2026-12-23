@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Moved Custom Scoreboard back to 1.14.1 on 26.2 and 26.3, since 1.14.2 crashed the game on startup when SkyBlock Item List had a crafting recipe in its favorites.
+
 ## [2.0.738] - 2026-12-22
 
 ### Added
