@@ -31,6 +31,12 @@
         "itemphysic": "*"
       }
     },
+    "minecraft": {
+      "+breaks": {
+        "iris": "<1.12.5",
+        "lithium": "<0.27.1"
+      }
+    },
     "overlaytweaks": {
       "-depends": {
         "minecraft": "IGNORED"
