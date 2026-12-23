@@ -2,15 +2,15 @@ id = "dIczrQAR"
 enabled = true
 hidden = false
 name = "SkyOcean"
-filename = "SkyOcean-1.19.0-26.3.jar"
+filename = "SkyOcean-1.19.1-26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/dIczrQAR/versions/hlw0Lo2H/SkyOcean-1.19.0-26.3.jar"
+url = "https://cdn.modrinth.com/data/dIczrQAR/versions/gq1EBtBT/SkyOcean-1.19.1-26.3.jar"
 hash-format = "sha512"
-hash = "7f63753404730b587e64d348282a3fc6e05a379d6a6e80a1b82cfd012350b526f66509e8482b3c736ce70f6e51027d8f67c6ca6bf4b576fc41116388931376fa"
+hash = "2c85bc01d5f6759326086314856f7927f11205e4afd601f986517a035b0e409d36316b7b5caa581d9e07eb6bac25c7207a3df3540e404f1751a2a45a1a29dd39"
 
 [update]
 [update.modrinth]
 mod-id = "dIczrQAR"
-version = "hlw0Lo2H"
+version = "gq1EBtBT"
