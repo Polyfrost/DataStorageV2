@@ -4,6 +4,7 @@ hidden = false
 name = "HyInfo"
 filename = "HyInfo-3.3.2-1.8.9_ornithe.jar"
 side = "client"
+pin = true
 
 [download]
 url = "https://cdn.modrinth.com/data/4dNGXeZO/versions/xo53eIeA/HyInfo-3.3.2-1.8.9_ornithe.jar"

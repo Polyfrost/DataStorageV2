@@ -2,15 +2,15 @@ id = "3hvXol1B"
 enabled = true
 hidden = false
 name = "Stream Hider (Nick Hider)"
-filename = "streamhider-1.0.2+26.3.jar"
+filename = "streamhider-1.1.0+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/3hvXol1B/versions/582ps7sG/streamhider-1.0.2%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/3hvXol1B/versions/bdWSDvBl/streamhider-1.1.0%2B26.3.jar"
 hash-format = "sha512"
-hash = "ffcf449529eda3a432d3e81fb07209ebf22a43044825debb70726ca1447583a35a6af25e4327439f20219516f9f7fe1390e50843087d60dd8541beff5b84705b"
+hash = "042d794b822b4e52e9b96d4ca1cfa68980a718d5424f496959104192bfe87aa67ebc6f158bf303ffc7d1227f5d1d3c0166891f40a28ae7104160a800ed4dfb73"
 
 [update]
 [update.modrinth]
 mod-id = "3hvXol1B"
-version = "582ps7sG"
+version = "bdWSDvBl"

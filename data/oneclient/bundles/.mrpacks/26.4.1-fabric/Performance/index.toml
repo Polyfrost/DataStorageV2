@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "c22d4a519fca3f3810c1f5ee41cabaf6315605433478b44e5c043d7785aac813"
+hash = "c301dc472bfa0d619475f83c8c49d7e888a75bf850521442062372652e3bc141"
 
 [[files]]
 file = "mods/asynclogger.pw.toml"
@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "3d89eac2d3f8c9c4242317e8fa5d0b06c2e5137f5ce6c227eddd1f5939c6b715"
+hash = "540759c55baa388bb986a2b976f19d27ef66b0ddc305ff840300a5450056e690"
 metafile = true
 
 [[files]]
@@ -171,7 +171,7 @@ metafile = true
 
 [[files]]
 file = "mods/servercore.pw.toml"
-hash = "2d0edf67b606e1c0785173d7a9701f595a6b1c121ce70e22b41f5bad2141e78c"
+hash = "995be9d5be3244d85584057d7ccbefffa4d836640be82a1b0d001ee4caf16cb4"
 metafile = true
 
 [[files]]

@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "c22d4a519fca3f3810c1f5ee41cabaf6315605433478b44e5c043d7785aac813"
+hash = "c301dc472bfa0d619475f83c8c49d7e888a75bf850521442062372652e3bc141"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillahud.pw.toml"
-hash = "011b7be5dca2eaf939f0d74599b7601d5fe6913b59e23aa36953198ed35dba00"
+hash = "134ca76ac42e7322e5c7cc1b6a301fad558b54419afa621ed53b4ca28e9bba99"
 metafile = true
 
 [[files]]

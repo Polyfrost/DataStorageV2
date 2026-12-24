@@ -12,7 +12,7 @@ java-version-override = 25
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5dd55ed27519c08d6b9faccbd457dd42e42b05bfe08d6a1419cdd5ed9e5b093e"
+hash = "162c8df923f502e3407e194234b10ede81ceb040e50108bc649bc63cfafc86ac"
 
 [versions]
 fabric = "0.20.1"

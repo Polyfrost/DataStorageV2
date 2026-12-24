@@ -1,0 +1,16 @@
+id = "tk06RdIN"
+enabled = true
+hidden = false
+name = "OneClient"
+filename = "oneclient-0.1.0+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tk06RdIN/versions/QvlP4fLj/oneclient-0.1.0%2B26.4.jar"
+hash-format = "sha512"
+hash = "8f978af84b8664c36a8c7ee9952e5529d2f3b567c958d9f7d2649e1a7500bbb41ece6f184c21777d92f09e1e7655f5b5e74ad400cfb1425d806410882a250529"
+
+[update]
+[update.modrinth]
+mod-id = "tk06RdIN"
+version = "QvlP4fLj"

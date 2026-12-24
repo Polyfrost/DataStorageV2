@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "c22d4a519fca3f3810c1f5ee41cabaf6315605433478b44e5c043d7785aac813"
+hash = "c301dc472bfa0d619475f83c8c49d7e888a75bf850521442062372652e3bc141"
 
 [[files]]
 file = "mods/animations.pw.toml"
@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/bettergamma.pw.toml"
-hash = "ac613da8256a48ba4f4f577055fec30a46ada56598f1a3114d01d8991270a186"
+hash = "ed55453bb5e4225e837bf4e269fc2b01c5e7008c508fab0d5869538453ea5d00"
 metafile = true
 
 [[files]]
@@ -166,7 +166,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "14bb5bb4b05d3237391637b3a3b827d8cd9420a62dab97cf76c09e5b21482b02"
+hash = "382e6300d79bc92a6dc3409a8b5ed92c42d50f1c579d86dd98eef2b4f0c8edda"
 metafile = true
 
 [[files]]
