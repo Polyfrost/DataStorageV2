@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added the OneClient mod, which keeps your bundles up to date and lets you pick optional mods from inside the game.
+
 ## [2.0.738] - 2026-12-22
 
 ### Added

@@ -3,6 +3,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 MRPACKS_DIR="$SCRIPT_DIR/../data/oneclient/bundles/.mrpacks"
+MODRINTH_ONLY_DIR="$SCRIPT_DIR/../data/oneclient/bundles/.modrinth-only"
 OUTPUT_DIR="${1:-$SCRIPT_DIR/../data/oneclient/bundles/generated}"
 
 SKYBLOCK_CATEGORY="skyblock"
@@ -135,6 +136,7 @@ for version in "$MRPACKS_DIR"/*; do
       local_base+=("$category")
     fi
   done
+  [ -d "$MODRINTH_ONLY_DIR/$parsed" ] && local_base+=("$MODRINTH_ONLY_DIR/$parsed")
 
   if [ "${#local_base[@]}" -eq 0 ]; then
     echo "Warning: no non-SkyBlock categories for $parsed, skipping" >&2

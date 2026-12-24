@@ -1,0 +1,18 @@
+name = "OneClient 26.2-fabric [Modrinth only]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = ""
+enabled = false
+category = ""
+id = ""
+update-url = ""
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "aa74e40fedee50bd39fffba6f77f48a5e9b2c4dfce0435794d653818bf9ca737"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.2"
