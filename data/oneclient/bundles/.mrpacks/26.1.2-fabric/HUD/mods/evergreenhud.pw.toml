@@ -2,16 +2,16 @@ id = "1yIQcc2b"
 enabled = true
 hidden = false
 name = "EvergreenHUD"
-filename = "evergreenhud-3.10.5+26.1.jar"
+filename = "evergreenhud-3.10.6+26.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/1yIQcc2b/versions/qqqKjyJe/evergreenhud-3.10.5%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/1yIQcc2b/versions/gznV1MVo/evergreenhud-3.10.6%2B26.1.jar"
 hash-format = "sha512"
-hash = "5677833dbf9282d538530850d2061a90322d121128a91db0ce448b6d9be8d34c7dab6c67a91a3c65fd46889c696294b65859113c2d90b0606a30d93f759d0820"
+hash = "7374951daae7ab497f507e84bfd57ccb4e6520ed481cb85e14dbff6feff5a1c11e6c20b5fc3f81b13cfaf97d80e7af08a8230cc95d6e6eb36af46313039b4a1a"
 
 [update]
 [update.modrinth]
 mod-id = "1yIQcc2b"
-version = "qqqKjyJe"
+version = "gznV1MVo"

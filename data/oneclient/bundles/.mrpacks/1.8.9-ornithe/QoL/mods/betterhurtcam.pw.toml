@@ -2,7 +2,7 @@ id = "betterhurtcam"
 enabled = true
 hidden = false
 name = "BetterHurtCam"
-filename = "BetterHurtCam-1.15.3+mc1.8.9-ornithe.jar"
+filename = "BetterHurtCam-1.15.4+mc1.8.9-ornithe.jar"
 side = "client"
 type = "normal"
 
@@ -13,11 +13,11 @@ authors = ["uku", "thecount"]
 description = "Removes or reduces the screen shake when you take damage."
 
 [download]
-url = "https://cdn.modrinth.com/data/DQKdq5re/versions/LkOyvGps/BetterHurtCam-1.15.3%2Bmc1.8.9-ornithe.jar"
+url = "https://cdn.modrinth.com/data/DQKdq5re/versions/8BCdnKYx/BetterHurtCam-1.15.4%2Bmc1.8.9-ornithe.jar"
 hash-format = "sha512"
-hash = "9494b13347ac84f829e567154feb2dfef25dd2ab3adf404c47c73d39d3a92907b2d3cfc2b0804af2a10a4e91c0c988d41a32aa832aed20e0ca673976f4771f5d"
+hash = "75644a7c62d4f662c4a880ac95f81fb913d5a57ed423ded034754caa70a291a62a3c3da242cf6168b5cc8ab2345f619127738d37627c10e903923424aa33f6f4"
 
 [update]
 [update.modrinth]
 mod-id = "DQKdq5re"
-version = "LkOyvGps"
+version = "8BCdnKYx"

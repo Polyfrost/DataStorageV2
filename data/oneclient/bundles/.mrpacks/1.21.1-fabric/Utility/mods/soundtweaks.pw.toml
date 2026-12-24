@@ -2,16 +2,16 @@ id = "7hJZhArg"
 enabled = true
 hidden = false
 name = "SoundTweaks"
-filename = "soundtweaks-1.0.2+1.21.1.jar"
+filename = "soundtweaks-1.0.4+1.21.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/7hJZhArg/versions/9dmeqUMF/soundtweaks-1.0.2%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/7hJZhArg/versions/REZUhVFZ/soundtweaks-1.0.4%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "2fab88ec2aa15d8c59ac453b714f0219352a3eef882d9bceb0903f197cd79f3241afd1798caf3d553b62f383fe8782af244f86fcb0a0cc759af45679fe35b71d"
+hash = "6680e6f599f795189cf39315d8ac8b28a59cab58e3a4f0309ae6626d53b250ce8644ace9915e8a9a966e027845750b59ed521165c23e54a91a8b1502a2a36a7a"
 
 [update]
 [update.modrinth]
 mod-id = "7hJZhArg"
-version = "9dmeqUMF"
+version = "REZUhVFZ"

@@ -2,16 +2,16 @@ id = "m3kNp1iP"
 enabled = true
 hidden = false
 name = "PolyTime"
-filename = "polytime-1.3.5+26.2.jar"
+filename = "polytime-1.4.0+26.2.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/m3kNp1iP/versions/RQ2Mr9WI/polytime-1.3.5%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/m3kNp1iP/versions/FZNYwLOI/polytime-1.4.0%2B26.2.jar"
 hash-format = "sha512"
-hash = "d55302a4355e29041d4c84d81519ee2df385d077218b1f33702b17ed88ca06155c1e377b3fc3866fea78d8731d8b6baaf9664fa9670516a94f60506b924f3972"
+hash = "c5da78e4a14aaef20c47ffc7615c2951c2c86ed6d5f9e910b1aa3147b76d5121a48586fb8d7da5b425dbe4aae3350357309a6bbf65818b318c9246fc7042747d"
 
 [update]
 [update.modrinth]
 mod-id = "m3kNp1iP"
-version = "RQ2Mr9WI"
+version = "FZNYwLOI"

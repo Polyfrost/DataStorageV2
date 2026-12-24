@@ -2,15 +2,15 @@ id = "Hmd9emlf"
 enabled = true
 hidden = false
 name = "Legacy WaveyCapes"
-filename = "LegacyWaveyCapes-1.1.0.jar"
+filename = "LegacyWaveyCapes-1.1.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/Hmd9emlf/versions/JxNMEpSC/LegacyWaveyCapes-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/Hmd9emlf/versions/HcroIaeB/LegacyWaveyCapes-1.1.1.jar"
 hash-format = "sha512"
-hash = "7d8cf658f4d25dbc2bda9d708cd42c0176aea9a748f4a37eabb6af82f67fb420b910f24e7588d60d1cd09459ac4448387e90d804ee197ebec1261064117ce91c"
+hash = "5147e605d874ef0ff4036bcf7528c1194bc8757b142bf8e97b1c3c25021217081c464fe853aa9bda7206555c3b80b08c69ded0f35910b1a46458fa3dcf53a2f2"
 
 [update]
 [update.modrinth]
 mod-id = "Hmd9emlf"
-version = "JxNMEpSC"
+version = "HcroIaeB"

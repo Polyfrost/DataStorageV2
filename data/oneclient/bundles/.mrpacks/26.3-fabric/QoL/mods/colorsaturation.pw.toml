@@ -2,16 +2,16 @@ id = "fLNnSWgM"
 enabled = true
 hidden = false
 name = "ColorSaturation"
-filename = "colorsaturation-1.3.5+26.3.jar"
+filename = "colorsaturation-1.3.7+26.3.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/fLNnSWgM/versions/GrCA8VCU/colorsaturation-1.3.5%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/fLNnSWgM/versions/yhSiNZZD/colorsaturation-1.3.7%2B26.3.jar"
 hash-format = "sha512"
-hash = "53176b785983755e5f3ba79359e58205519a9a8d9e7dfddda0e4e7a60a5b63bdf29c7f18b3e6df866d7ddeb8e8c2b5a2af74f8c9fb19f942ba94f79da12cd765"
+hash = "14c0775b9cf08249d60ae107ab7f6fca0e67e21ab430ce737b240766878bd12aab2fc6ed849e0c92d148f16b363d6689c1a50c275591ad0752b1b656c5a1bf25"
 
 [update]
 [update.modrinth]
 mod-id = "fLNnSWgM"
-version = "GrCA8VCU"
+version = "yhSiNZZD"

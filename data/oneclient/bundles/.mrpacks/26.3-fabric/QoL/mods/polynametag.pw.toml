@@ -2,16 +2,16 @@ id = "HK3p7LMj"
 enabled = true
 hidden = false
 name = "PolyNametag"
-filename = "polynametag-1.5.2+26.3.jar"
+filename = "polynametag-1.5.3+26.3.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/HK3p7LMj/versions/pCDWr0jX/polynametag-1.5.2%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/HK3p7LMj/versions/cVqMwxRQ/polynametag-1.5.3%2B26.3.jar"
 hash-format = "sha512"
-hash = "32027c9eddeeeec7233ed5b05cca9e226540ef7ba9d80d48cba7921ffc72c7959596dca4afee3e4d1ed6c1448b29a1ffc3da71e61b92862745c7b8ca4d329b72"
+hash = "109d9096b86d2382b567380df0a9b21aa7c12281ec21d592912c01a92de329a54e072933594838408c8973bb026801b7e45f8b1bf0ea8b624c621f67cc7f725a"
 
 [update]
 [update.modrinth]
 mod-id = "HK3p7LMj"
-version = "pCDWr0jX"
+version = "cVqMwxRQ"

@@ -2,16 +2,16 @@ id = "sAFPANmp"
 enabled = true
 hidden = false
 name = "BehindYouV3"
-filename = "behindyouv3-3.5.4+26.4.jar"
+filename = "behindyouv3-3.5.5+26.4.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/sAFPANmp/versions/jfjZIdwJ/behindyouv3-3.5.4%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/sAFPANmp/versions/uMZK51qJ/behindyouv3-3.5.5%2B26.4.jar"
 hash-format = "sha512"
-hash = "605e2291b4a25deede8df081f0a04f09acd30f0b4f2a2e426e5bca5c4547f17b54f5af88ae104164cea2783ef4979e5f6273b734b2a2df6cf019ea703e7027e8"
+hash = "dc39d57ea1a582a6d0615b587b22dd0fc0114c0a724d1d482cd5232a7da8e1347e890960b29f238d6fd1feafae0c99f58d0082a675745bbe04fea6ef86f04cb6"
 
 [update]
 [update.modrinth]
 mod-id = "sAFPANmp"
-version = "jfjZIdwJ"
+version = "uMZK51qJ"

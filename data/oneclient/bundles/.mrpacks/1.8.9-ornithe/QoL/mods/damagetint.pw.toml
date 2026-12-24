@@ -2,16 +2,16 @@ id = "6zatK8W5"
 enabled = true
 hidden = false
 name = "DamageTint"
-filename = "damagetint-3.8.0+1.8.9.jar"
+filename = "damagetint-3.9.0+1.8.9.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/6zatK8W5/versions/2RCPd5sp/damagetint-3.8.0%2B1.8.9.jar"
+url = "https://cdn.modrinth.com/data/6zatK8W5/versions/4UK7xNMP/damagetint-3.9.0%2B1.8.9.jar"
 hash-format = "sha512"
-hash = "ba7b7fd67eae69666e5fa0534e67332df8ec5695ca5a10edbcc5d99487fd41304eb47350a2abb92fc0ca9784d3bb39eac340479ad0239457edd71efc2983101e"
+hash = "abf3262b021a6887bff228edba454e2aae649f40160af4ccb95f14b4c977ebf8cae153a1a2e0daee08a29044b6682b0521c9e39830a7cb954c4daf50206d4e05"
 
 [update]
 [update.modrinth]
 mod-id = "6zatK8W5"
-version = "2RCPd5sp"
+version = "4UK7xNMP"

@@ -2,15 +2,15 @@ id = "NKspqYSQ"
 enabled = true
 hidden = false
 name = "ForgeCompat"
-filename = "forgecompat-1.1.11+1.8.9.jar"
+filename = "forgecompat-1.1.12+1.8.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/NKspqYSQ/versions/5HBTqsUu/forgecompat-1.1.11%2B1.8.9.jar"
+url = "https://cdn.modrinth.com/data/NKspqYSQ/versions/BCMLfCzA/forgecompat-1.1.12%2B1.8.9.jar"
 hash-format = "sha512"
-hash = "bc61d5085a696a61a812165cc6d306696b05e639506b88c8f2bbb9d58c30f51a6ab830b2244d78033758a6f0682015cf24d06990702b3853a5e134257051eefa"
+hash = "de6eba35ac9605e4d82f5261495e3fe75505d0af7cda98054abcb3b45ba059f36d2c05c229a2a5596cabb54049acee99df64e61c3fffa2a0a64b5d6ceac3b893"
 
 [update]
 [update.modrinth]
 mod-id = "NKspqYSQ"
-version = "5HBTqsUu"
+version = "BCMLfCzA"
