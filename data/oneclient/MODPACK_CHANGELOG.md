@@ -10,6 +10,41 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - A Good Place no longer stops the 26.4.1 game from launching when you add it yourself.
 
+## [2.0.747] - 2026-12-24
+
+### Added
+
+- Added the OneClient mod, which keeps your bundles up to date and lets you pick optional mods from inside the game.
+
+### Changed
+
+- Updated PolyNametag from 1.5.0 to 1.5.1. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/dVQd87J1))
+- Updated VanillaHUD from 3.5.25 to 3.5.26. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/HADRsEyR))
+- Updated SkyOcean from 1.19.0 to 1.19.1. ([Changelog](https://modrinth.com/project/dIczrQAR/version/gq1EBtBT))
+- Updated Better Screens from 4.1.1 to 4.1.2 on 1.8.9. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/M4dJFASd))
+- Updated Better Screens from 4.1.0 to 4.1.3 on 26.3 and 26.4.1. ([Changelog](https://modrinth.com/project/PBbfPJZN/version/h8bAs8Yy))
+- Updated BetterGamma from 2.4.1 to 2.5.0. ([Changelog](https://modrinth.com/project/GbTwnB48/version/374U1KYe))
+- Updated Collective from 9.7 to 9.8. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/UpLICQcr))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.0-alpha.0.78 to 0.4.0-alpha.0.84 on 26.1.2. ([Changelog](https://modrinth.com/project/VSNURh3q/version/D6ABDldg))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.2-alpha.0.73 to 0.4.2-alpha.0.79 on 26.2. ([Changelog](https://modrinth.com/project/VSNURh3q/version/AwlLBKzp))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.2-alpha.0.126 to 0.4.2-alpha.0.134 on 26.3. ([Changelog](https://modrinth.com/project/VSNURh3q/version/JlCCrfKD))
+- Updated Custom Scoreboard from 1.14.1 to 1.14.2. ([Changelog](https://modrinth.com/project/fpb5uaJt/version/a29ueZ9E))
+- Updated Fabric API from 0.170.0 to 0.170.1. ([Changelog](https://modrinth.com/project/P7dR8mSH/version/PBs6hru1))
+- Updated Favorita from 1.3.1 to 1.4.0. ([Changelog](https://modrinth.com/project/XLpX6IPW/version/cV6AmlOz))
+- Updated Held Item Tweaks from 1.0.1 to 1.1.0. ([Changelog](https://modrinth.com/project/v4kgcGji/version/G90aSQrY))
+- Updated Hotwire from 0.9.8.2-beta.5 to 0.9.8.2-beta.6. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/blUc1hlh))
+- Updated HyChatter from 1.1.3 to 1.2.0. ([Changelog](https://modrinth.com/project/Kgbfmh7g/version/Gyvmu51b))
+- Updated HyInfo from 3.3.2 to 3.4.0. ([Changelog](https://modrinth.com/project/4dNGXeZO/version/Ie9ibtAk))
+- Updated Noteable from 3.4.0 to 3.5.0. ([Changelog](https://modrinth.com/project/8CZovXCd/version/YZ2uR6EZ))
+- Updated Oof Mod from 5.0.1 to 5.1.0. ([Changelog](https://modrinth.com/project/9TE1LEsK/version/LzMPkjeD))
+- Updated Optimized Block Entities from 1.3.3 to 1.3.5. ([Changelog](https://modrinth.com/project/AtOSAunf/version/qFueWbjq))
+- Updated Screencapper from 2.6.1 to 2.7.0. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/53docY40))
+- Updated Secure Skins from 1.0.1 to 1.0.2. ([Changelog](https://modrinth.com/project/4C4XkPCE/version/wtE8qpWE))
+- Updated ServerCore from 1.6.1 to 1.6.2. ([Changelog](https://modrinth.com/project/4WWQxlQP/version/7kwNUF94))
+- Updated SkyHanni for Hypixel SkyBlock from 9.9.0 to 9.10.0. ([Changelog](https://modrinth.com/project/byNkmv5G/version/gb2q388T))
+- Updated spark from 1.10.201 to 1.10.203. ([Changelog](https://modrinth.com/project/l6YH9Als/version/oFdLOql0))
+- Updated Stream Hider (Nick Hider) from 1.0.2 to 1.1.0. ([Changelog](https://modrinth.com/project/3hvXol1B/version/Xo6liET8))
+
 ## [2.0.738] - 2026-12-22
 
 ### Added
@@ -2351,7 +2386,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/1264cdbab6c0c703179e4046152e26bbe994ea57...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/8b1be6f44a5118e2304d154fec250d7b9db4d2cf...HEAD
+[2.0.747]: https://github.com/Polyfrost/DataStorageV2/compare/1264cdbab6c0c703179e4046152e26bbe994ea57...8b1be6f44a5118e2304d154fec250d7b9db4d2cf
 [2.0.738]: https://github.com/Polyfrost/DataStorageV2/compare/4713e57a252c4eb6c0048774dae30e7569f9a4e5...1264cdbab6c0c703179e4046152e26bbe994ea57
 [2.0.732]: https://github.com/Polyfrost/DataStorageV2/compare/acdfa0c901fe8786cdff21e28bd8a7c5fe51890f...4713e57a252c4eb6c0048774dae30e7569f9a4e5
 [2.0.730]: https://github.com/Polyfrost/DataStorageV2/compare/bee5a1c5d1a8fa3f8fd25a86ca3931582105788b...acdfa0c901fe8786cdff21e28bd8a7c5fe51890f
