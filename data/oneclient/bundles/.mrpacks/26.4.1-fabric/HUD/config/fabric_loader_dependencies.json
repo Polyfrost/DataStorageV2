@@ -1,6 +1,11 @@
 {
   "version": 1,
   "overrides": {
+    "a_good_place": {
+      "-depends": {
+        "minecraft": "IGNORED"
+      }
+    },
     "centered-crosshair": {
       "+breaks": {
         "firstt": "*"
@@ -33,6 +38,7 @@
     },
     "minecraft": {
       "+breaks": {
+        "a_good_place": "<26.4-",
         "iris": "<1.12.5",
         "lithium": "<0.27.1"
       }
