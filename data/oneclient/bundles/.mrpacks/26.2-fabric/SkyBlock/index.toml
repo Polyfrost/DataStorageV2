@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "d77fc5aebb473eff8fa79370e0e90a479b3d5dc18afe5a7e327135268cba5413"
+hash = "6100cb6412945578141f6b05eca0de0e426d4a8fc206402f316c6a70464d52cc"
 
 [[files]]
 file = "mods/catharsis.pw.toml"
@@ -56,7 +56,7 @@ metafile = true
 
 [[files]]
 file = "mods/skyblock-custom-scoreboard.pw.toml"
-hash = "e4882ca97b8c32301d361258546c3eac172ebe4b59e7f7e3e1d1f505cb99217f"
+hash = "d948dc832180530b9c597a0c98fffce65662f8af5c794758f8f343508681d5e5"
 metafile = true
 
 [[files]]
