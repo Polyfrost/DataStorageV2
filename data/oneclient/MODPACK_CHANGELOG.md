@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.749] - 2026-12-24
+
+### Changed
+
+- Updated PolyNametag from 1.5.1 to 1.5.2. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/KuM8PXCP))
+- Changed Custom Scoreboard from 1.14.2 to 1.14.1. ([Changelog](https://modrinth.com/project/fpb5uaJt/version/M4deti2w))
+- Changed HyInfo from 3.4.0 to 3.3.2. ([Changelog](https://modrinth.com/project/4dNGXeZO/version/xo53eIeA))
+
 ### Fixed
 
 - Moved Custom Scoreboard back to 1.14.1 on 26.2 and 26.3, since 1.14.2 crashed the game on startup when SkyBlock Item List had a crafting recipe in its favorites.
@@ -2387,7 +2395,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/8b1be6f44a5118e2304d154fec250d7b9db4d2cf...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/d1faf6a33604c2ea37b904945b42fcbb66664b57...HEAD
+[2.0.749]: https://github.com/Polyfrost/DataStorageV2/compare/8b1be6f44a5118e2304d154fec250d7b9db4d2cf...d1faf6a33604c2ea37b904945b42fcbb66664b57
 [2.0.747]: https://github.com/Polyfrost/DataStorageV2/compare/1264cdbab6c0c703179e4046152e26bbe994ea57...8b1be6f44a5118e2304d154fec250d7b9db4d2cf
 [2.0.738]: https://github.com/Polyfrost/DataStorageV2/compare/4713e57a252c4eb6c0048774dae30e7569f9a4e5...1264cdbab6c0c703179e4046152e26bbe994ea57
 [2.0.732]: https://github.com/Polyfrost/DataStorageV2/compare/acdfa0c901fe8786cdff21e28bd8a7c5fe51890f...4713e57a252c4eb6c0048774dae30e7569f9a4e5
