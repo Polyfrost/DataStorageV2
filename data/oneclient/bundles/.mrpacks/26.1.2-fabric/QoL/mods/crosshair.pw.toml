@@ -2,16 +2,16 @@ id = "obfJASPU"
 enabled = true
 hidden = false
 name = "PolyCrosshair"
-filename = "polycrosshair-2.1.0+26.1.jar"
+filename = "polycrosshair-2.1.1+26.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/obfJASPU/versions/raaaNJpT/polycrosshair-2.1.0%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/obfJASPU/versions/O85eKPFU/polycrosshair-2.1.1%2B26.1.jar"
 hash-format = "sha512"
-hash = "451d079de84080672fd7d165433a02ac53fe74e6739bbb25767d4ebe152075b59881e241244bdf29913c97dbd91a2e4ed9db8e7850f5ed74d59089dadeef2fa6"
+hash = "63ba6c0c279dd98a9ec009e9cde4d536f80f75ce641b9f56889430b594e2e6f1887580be83c1c46458b6ef0697d76362100efbcda4545d97c9d48eb47ad1c72c"
 
 [update]
 [update.modrinth]
 mod-id = "obfJASPU"
-version = "raaaNJpT"
+version = "O85eKPFU"
