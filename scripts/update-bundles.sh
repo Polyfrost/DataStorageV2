@@ -7,6 +7,7 @@ set -euo pipefail
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 MRPACKS_DIR="${MRPACKS_DIR:-$SCRIPT_DIR/../data/oneclient/bundles/.mrpacks}"
+MODRINTH_ONLY_DIR="${MODRINTH_ONLY_DIR:-$SCRIPT_DIR/../data/oneclient/bundles/.modrinth-only}"
 CHANNEL="${CHANNEL:-stable}"
 
 # shellcheck source=setup-packwiz.sh
@@ -80,7 +81,7 @@ update_bundle() {
 
 for version in "$MRPACKS_DIR"/*; do
   [ -d "$version" ] || continue
-  for bundle in "$version"/*; do
+  for bundle in "$version"/* "$MODRINTH_ONLY_DIR/$(basename "$version")"; do
     [ -d "$bundle" ] || continue
     echo "Updating $bundle"
     update_bundle "$bundle"

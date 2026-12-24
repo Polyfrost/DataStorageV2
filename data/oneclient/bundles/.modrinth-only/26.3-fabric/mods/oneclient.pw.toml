@@ -1,0 +1,16 @@
+id = "tk06RdIN"
+enabled = true
+hidden = false
+name = "OneClient"
+filename = "oneclient-0.1.0+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tk06RdIN/versions/LDXTI92e/oneclient-0.1.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "a0c8a5cd6fa99108c20a25f985dc98c47068fe11c8ee81bab043fe39433acccd66e1341d98f01f1f336c4007abe54e301156be0b34512ba1729264e439091e12"
+
+[update]
+[update.modrinth]
+mod-id = "tk06RdIN"
+version = "LDXTI92e"
