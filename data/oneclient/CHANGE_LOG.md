@@ -1,3 +1,14 @@
+# 2.16.1
+
+- chore: add changelog entry for the startup memory fix
+- fix: keep bundle mods updating after an instance changes version
+- feat: tell the OneClient mod when the launcher manages bundles
+- fix: fixed OneClient taking all the memory on startup (sometimes)
+- fix: keep a user's mod on until its bundle replacement is installed
+- fix: download bundle updates before launch and ask when they run late
+- fix: name the page the back button goes to after going back
+- ci(release): wait for Windows artifact listing and upload downloads manifest
+
 # 2.16.0
 
 - fix: restore and update bundle mods on retired game versions
