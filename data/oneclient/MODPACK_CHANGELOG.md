@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Fixed a crash on Vulkan while starting the game or changing the window size or fullscreen mode on 26.2 and newer, by updating Polydium to 1.5.1.
+
 ## [2.0.758] - 2026-12-25
 
 ### Changed
