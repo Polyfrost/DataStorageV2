@@ -145,11 +145,6 @@ hash = "b010e0859f85607a213c126999e46df53ef68ae6a747d3f2625ede592f4a4534"
 metafile = true
 
 [[files]]
-file = "mods/flashback.pw.toml"
-hash = "e75a1039278057567209c5b18367bc3c84328c55ec72d35049ef4278b7bd6334"
-metafile = true
-
-[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "e02bc53cafd301c48a07f48bb6012bfdcb9962cf88f03673c6c27fbb54a6f564"
 metafile = true
