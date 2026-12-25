@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.758] - 2026-12-25
+
+### Changed
+
+- Updated Keyframe from 1.0.0 to 1.0.1. ([Changelog](https://modrinth.com/project/qNzq73p0/version/F2VLGkiI))
+
 ### Removed
 
 - Removed Wavey Capes and Legacy Wavey Capes, since Better Cloaks now animates capes.
@@ -2449,7 +2455,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72...HEAD
+[2.0.758]: https://github.com/Polyfrost/DataStorageV2/compare/ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d...b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72
 [2.0.756]: https://github.com/Polyfrost/DataStorageV2/compare/a71f44764f49b9b5b550a8f9387f62620152be1b...ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d
 [2.0.755]: https://github.com/Polyfrost/DataStorageV2/compare/d1faf6a33604c2ea37b904945b42fcbb66664b57...a71f44764f49b9b5b550a8f9387f62620152be1b
 [2.0.749]: https://github.com/Polyfrost/DataStorageV2/compare/8b1be6f44a5118e2304d154fec250d7b9db4d2cf...d1faf6a33604c2ea37b904945b42fcbb66664b57
