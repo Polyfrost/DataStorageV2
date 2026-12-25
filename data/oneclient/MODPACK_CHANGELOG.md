@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.756] - 2026-12-25
+
 ### Added
 
 - Added Better Cloaks, which makes capes move like cloth, shows capes from other cape services and adds an in-game cape editor.
@@ -2443,7 +2445,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/a71f44764f49b9b5b550a8f9387f62620152be1b...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d...HEAD
+[2.0.756]: https://github.com/Polyfrost/DataStorageV2/compare/a71f44764f49b9b5b550a8f9387f62620152be1b...ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d
 [2.0.755]: https://github.com/Polyfrost/DataStorageV2/compare/d1faf6a33604c2ea37b904945b42fcbb66664b57...a71f44764f49b9b5b550a8f9387f62620152be1b
 [2.0.749]: https://github.com/Polyfrost/DataStorageV2/compare/8b1be6f44a5118e2304d154fec250d7b9db4d2cf...d1faf6a33604c2ea37b904945b42fcbb66664b57
 [2.0.747]: https://github.com/Polyfrost/DataStorageV2/compare/1264cdbab6c0c703179e4046152e26bbe994ea57...8b1be6f44a5118e2304d154fec250d7b9db4d2cf
