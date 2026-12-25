@@ -6,9 +6,49 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.755] - 2026-12-25
+
 ### Added
 
 - Added Keyframe to the Utility bundle. It records your game exactly as you saw it and lets you edit and export videos without leaving Minecraft.
+
+### Changed
+
+- Updated Chatting from 3.2.8 to 3.2.11 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/8pJYUDNi/version/BU9OGhAm))
+- Updated Chatting from 3.2.9 to 3.2.11 on 26.4.1. ([Changelog](https://modrinth.com/project/8pJYUDNi/version/yhrrvNIk))
+- Updated EvergreenHUD from 3.10.5 to 3.10.6. ([Changelog](https://modrinth.com/project/1yIQcc2b/version/CkdR9hZX))
+- Updated Poly+ (PolyPlus) from 2.7.12 to 2.7.13. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/UaO0pJiX))
+- Updated PolyNametag from 1.5.2 to 1.5.3. ([Changelog](https://modrinth.com/project/HK3p7LMj/version/vmDD4qxp))
+- Updated PolySprint from 1.3.8 to 1.3.9. ([Changelog](https://modrinth.com/project/i9xRThb3/version/cIlC2zpD))
+- Updated PolyTime from 1.3.5 to 1.4.0 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/m3kNp1iP/version/BCMfIDgu))
+- Updated PolyTime from 1.3.6 to 1.4.0 on 26.4.1. ([Changelog](https://modrinth.com/project/m3kNp1iP/version/jOYBb1Gp))
+- Updated VanillaHUD from 3.5.26 to 3.5.27. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/Q3NuOUPM))
+- Updated ImmediatelyFast from 1.18.0 to 1.18.1. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/kzVmBemv))
+- Updated SkyOcean from 1.19.1 to 1.19.3. ([Changelog](https://modrinth.com/project/dIczrQAR/version/eWqsH9XU))
+- Updated Architectury API from 20.2.20 to 20.2.21 on 26.1.2. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/RSbNgLMV))
+- Updated Architectury API from 21.2.15 to 21.2.16 on 26.2. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/18DoQW5j))
+- Updated Architectury API from 22.1.8 to 22.1.9 on 26.3. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/YfNEFRMS))
+- Updated Architectury API from 23.3.5 to 23.3.6 on 26.4.1. ([Changelog](https://modrinth.com/project/lhGA9TYQ/version/QlKFQWl8))
+- Updated AutoText from 0.1.2 to 0.1.3.
+- Updated BehindYouV3 from 3.5.3 to 3.5.5 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/sAFPANmp/version/X5lWxplr))
+- Updated BehindYouV3 from 3.5.4 to 3.5.5 on 26.4.1. ([Changelog](https://modrinth.com/project/sAFPANmp/version/uMZK51qJ))
+- Updated BetterHurtCam from 1.15.3 to 1.15.4. ([Changelog](https://modrinth.com/project/DQKdq5re/version/8BCdnKYx))
+- Updated ChatTweaks from 1.2.7 to 1.2.9. ([Changelog](https://modrinth.com/project/8LNT47ZH/version/KYrGGLac))
+- Updated ColorSaturation from 1.3.5 to 1.3.7 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/fLNnSWgM/version/yhSiNZZD))
+- Updated ColorSaturation from 1.3.6 to 1.3.7 on 26.4.1. ([Changelog](https://modrinth.com/project/fLNnSWgM/version/2tJWMNJj))
+- Updated DamageTint from 3.8.0 to 3.9.0. ([Changelog](https://modrinth.com/project/6zatK8W5/version/c3efIEzW))
+- Updated Fast Server Pings from 1.1.5 to 1.1.6. ([Changelog](https://modrinth.com/project/5eVpQJSP/version/2rMo4j05))
+- Updated ForgeCompat from 1.1.11 to 1.1.12. ([Changelog](https://modrinth.com/project/NKspqYSQ/version/BCMLfCzA))
+- Updated Hypixel AutoTip from 1.5.1 to 1.5.2. ([Changelog](https://modrinth.com/project/6ekmo61Y/version/agWJZQ61))
+- Updated Legacy SkinLayers from 1.1.0 to 1.1.1. ([Changelog](https://modrinth.com/project/Ni3Wk7yd/version/RUUWWrjV))
+- Updated Legacy WaveyCapes from 1.1.0 to 1.1.1. ([Changelog](https://modrinth.com/project/Hmd9emlf/version/HcroIaeB))
+- Updated PolyCrosshair from 2.1.0 to 2.1.1. ([Changelog](https://modrinth.com/project/obfJASPU/version/ZhwgHvff))
+- Updated PolyHitbox from 1.5.0 to 1.5.1. ([Changelog](https://modrinth.com/project/Mptc0jo6/version/bHK9eG1r))
+- Updated Screencapper from 2.7.0 to 2.8.0. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/xErOg3vv))
+- Updated SoundTweaks from 1.0.2 to 1.0.4 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/7hJZhArg/version/GZeMZG6h))
+- Updated SoundTweaks from 1.0.3 to 1.0.4 on 26.4.1. ([Changelog](https://modrinth.com/project/7hJZhArg/version/5wPqCfLk))
+- Updated Starlight from 1.0.0 to 1.0.1.
+- Updated Stream Hider (Nick Hider) from 1.1.0 to 1.1.1. ([Changelog](https://modrinth.com/project/3hvXol1B/version/nbPbqIXD))
 
 ## [2.0.749] - 2026-12-24
 
@@ -2399,7 +2439,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/d1faf6a33604c2ea37b904945b42fcbb66664b57...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/a71f44764f49b9b5b550a8f9387f62620152be1b...HEAD
+[2.0.755]: https://github.com/Polyfrost/DataStorageV2/compare/d1faf6a33604c2ea37b904945b42fcbb66664b57...a71f44764f49b9b5b550a8f9387f62620152be1b
 [2.0.749]: https://github.com/Polyfrost/DataStorageV2/compare/8b1be6f44a5118e2304d154fec250d7b9db4d2cf...d1faf6a33604c2ea37b904945b42fcbb66664b57
 [2.0.747]: https://github.com/Polyfrost/DataStorageV2/compare/1264cdbab6c0c703179e4046152e26bbe994ea57...8b1be6f44a5118e2304d154fec250d7b9db4d2cf
 [2.0.738]: https://github.com/Polyfrost/DataStorageV2/compare/4713e57a252c4eb6c0048774dae30e7569f9a4e5...1264cdbab6c0c703179e4046152e26bbe994ea57
