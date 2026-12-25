@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Removed
+
+- Removed Wavey Capes and Legacy Wavey Capes, since Better Cloaks now animates capes.
+
 ## [2.0.756] - 2026-12-25
 
 ### Added
