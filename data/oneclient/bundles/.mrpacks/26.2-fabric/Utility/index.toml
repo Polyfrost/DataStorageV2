@@ -105,6 +105,11 @@ hash = "bd2e697c65513f0faadd99e8fe5df4d5ea88d976b9bdf3677834ee4f603f7c96"
 metafile = true
 
 [[files]]
+file = "mods/keyframe.pw.toml"
+hash = "5311bd4396253a3bbc9e03415f02a3a3e242bbd4157d062dadb7c0a507cf10dc"
+metafile = true
+
+[[files]]
 file = "mods/libjf.pw.toml"
 hash = "cc32859257441e28f5e028ef3ccafb406525c38a781b868ffa70b743c45d9b59"
 metafile = true
@@ -131,7 +136,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "ca83479c4446a211e459d4830635da597f336928c7da001c599e7164b1e489ab"
+hash = "ee5b438981b315c549a275121e73a854ff72698b7b0917bbd3f1a7c98628a6e7"
 metafile = true
 
 [[files]]

@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Keyframe to the Utility bundle. It records your game exactly as you saw it and lets you edit and export videos without leaving Minecraft.
+
 ## [2.0.749] - 2026-12-24
 
 ### Changed

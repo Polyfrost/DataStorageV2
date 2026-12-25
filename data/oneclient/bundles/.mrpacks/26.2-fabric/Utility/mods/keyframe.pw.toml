@@ -1,0 +1,16 @@
+id = "qNzq73p0"
+enabled = true
+hidden = false
+name = "Keyframe"
+filename = "keyframe-1.0.0+26.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/qNzq73p0/versions/M7TRQJF5/keyframe-1.0.0%2B26.2.jar"
+hash-format = "sha512"
+hash = "47b7bd5969df6dc9932bbd922e8fe85237384b7c6bf51d9d34c8db25718a0e55ab74320bddc7cddffe5f54b900cdde4c5efe01b71ed0305e2ebd02b6df80301c"
+
+[update]
+[update.modrinth]
+mod-id = "qNzq73p0"
+version = "M7TRQJF5"

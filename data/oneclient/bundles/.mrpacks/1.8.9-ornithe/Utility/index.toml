@@ -45,6 +45,11 @@ hash = "65e363575a3a54ef6115df1d7af7d940d3eb717b9b385fd776a0de74d04bc1d4"
 metafile = true
 
 [[files]]
+file = "mods/keyframe.pw.toml"
+hash = "4f199c3eeb9f2031cca93ba59638ff06afc676a89f6243d2f803733e7e8c5a26"
+metafile = true
+
+[[files]]
 file = "mods/oneconfig.pw.toml"
 hash = "9dc798f3c91482766b233bc3ba1ca435643ad84dc31deb2b0d23488fe620d712"
 metafile = true
@@ -61,7 +66,7 @@ metafile = true
 
 [[files]]
 file = "mods/polyplus.pw.toml"
-hash = "a51f60005908cafd5f2622ca338fc7579d3dcd707dcbc5aac5ce8ffcdfff9833"
+hash = "c84dfa389e8b11d7becbcd2858402f051ae3b2ffbba272033f08af5695125ebe"
 metafile = true
 
 [[files]]

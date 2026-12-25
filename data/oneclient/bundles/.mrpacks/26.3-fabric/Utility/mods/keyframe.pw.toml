@@ -1,0 +1,16 @@
+id = "qNzq73p0"
+enabled = true
+hidden = false
+name = "Keyframe"
+filename = "keyframe-1.0.0+26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/qNzq73p0/versions/JvjDGDcp/keyframe-1.0.0%2B26.3.jar"
+hash-format = "sha512"
+hash = "86f8b0ae9b104253c15362023138059d1a0da0bb5fe473af6d24c58243ce84434feaf166132e6a226c7f7ee4ceb5e851abccafbe82752ad1435168391b2de673"
+
+[update]
+[update.modrinth]
+mod-id = "qNzq73p0"
+version = "JvjDGDcp"
