@@ -2,16 +2,16 @@ id = "6ekmo61Y"
 enabled = true
 hidden = false
 name = "Hypixel AutoTip"
-filename = "hypixelautotip-1.5.1+26.1.jar"
+filename = "hypixelautotip-1.5.2+26.1.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/6ekmo61Y/versions/rWsfCwAK/hypixelautotip-1.5.1%2B26.1.jar"
+url = "https://cdn.modrinth.com/data/6ekmo61Y/versions/6cMMQXRh/hypixelautotip-1.5.2%2B26.1.jar"
 hash-format = "sha512"
-hash = "8ec56bb963eda5bb106649701cdb66dc31d4fc7e83a45e41d7493f2ca5e0b8d384563f289a34621f49384c38fa4fcc26ae26f6faf03567226df8baca1e4f7c72"
+hash = "9e27d19d75f2cb404f120b95154d48aeb1e38f0a2df9dac3015b7773c2c19f32d9900245e9e52e9ef533ef59147d47de89d12eff4e36fadcbfbe6cf212dd14e7"
 
 [update]
 [update.modrinth]
 mod-id = "6ekmo61Y"
-version = "rWsfCwAK"
+version = "6cMMQXRh"

@@ -2,16 +2,16 @@ id = "dIczrQAR"
 enabled = true
 hidden = false
 name = "SkyOcean"
-filename = "SkyOcean-1.19.1-26.2.jar"
+filename = "SkyOcean-1.19.3-26.2.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/dIczrQAR/versions/xEouLAAn/SkyOcean-1.19.1-26.2.jar"
+url = "https://cdn.modrinth.com/data/dIczrQAR/versions/dTluSkpn/SkyOcean-1.19.3-26.2.jar"
 hash-format = "sha512"
-hash = "454b8c3926c9536d2c0d256325b8a1e2ef3bdfdb07647e89aabf4cf60e1ba9b59c5243465c23e8fd0b4f1e4860c95066fb246e6af586a8ea7d90c33b7680e264"
+hash = "68fa3ebfb0e5c475a491196535d3c4517b791154a301fcc1fd076ebf6a03fc0084d010c7beb6d124daea28c0258a853b7c0f3b7b1f438073e9cda58e57947487"
 
 [update]
 [update.modrinth]
 mod-id = "dIczrQAR"
-version = "xEouLAAn"
+version = "dTluSkpn"
