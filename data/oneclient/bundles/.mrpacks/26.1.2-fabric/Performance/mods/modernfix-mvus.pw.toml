@@ -2,7 +2,7 @@ id = "TjSm1wrD"
 enabled = true
 hidden = false
 name = "ModernFix-mVUS"
-filename = "modernfix-fabric-5.29.1+mc26.1.2.jar"
+filename = "modernfix-fabric-5.29.1-build.2+mc26.1.2.jar"
 side = "both"
 type = "advanced"
 
@@ -11,11 +11,11 @@ authors = ["embeddedt"]
 description = "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods!"
 
 [download]
-url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/11J32pOF/modernfix-fabric-5.29.1%2Bmc26.1.2.jar"
+url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/nQJGvgw7/modernfix-fabric-5.29.1-build.2%2Bmc26.1.2.jar"
 hash-format = "sha512"
-hash = "d013bf856d4470266fa6bcc4bbde5e993b788c01bd7ff240f67cf5a019266492f510e62af65f649c615fec4a189098c6c8d1aa0e952bf51c90c66f7b054de074"
+hash = "e46cbf6bad4c95ca7460a9815204f14b321cabc0e93fa4f84629effeb3c8757f9523170ad31bc97e28e721c498e4168acd519fd749b8584edfb3182882674560"
 
 [update]
 [update.modrinth]
 mod-id = "TjSm1wrD"
-version = "11J32pOF"
+version = "nQJGvgw7"
