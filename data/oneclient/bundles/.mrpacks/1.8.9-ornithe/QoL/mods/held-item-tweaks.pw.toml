@@ -2,15 +2,15 @@ id = "v4kgcGji"
 enabled = true
 hidden = false
 name = "Held Item Tweaks"
-filename = "helditemtweaks-1.1.0+1.8.9.jar"
+filename = "helditemtweaks-1.1.1+1.8.9.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/v4kgcGji/versions/Y0R00WI7/helditemtweaks-1.1.0%2B1.8.9.jar"
+url = "https://cdn.modrinth.com/data/v4kgcGji/versions/T5AiOIhF/helditemtweaks-1.1.1%2B1.8.9.jar"
 hash-format = "sha512"
-hash = "20b3d73a5c9eb5e771d3502fc84b0c7fb7338cf2945388bbb1f170ad03f0fa0442a4b7e862803081df6b5a444989e6880336f00eca4abc31710fe7e87a55981b"
+hash = "aca7c117298723de692eee3d73b6fdd6e9dfbf66b6092613e19a16dbce04a49e6cea12afd005a68c84cce5a9e907e11aff4fc2ea08317411a80320976e5bdd7e"
 
 [update]
 [update.modrinth]
 mod-id = "v4kgcGji"
-version = "Y0R00WI7"
+version = "T5AiOIhF"

@@ -2,15 +2,15 @@ id = "8CZovXCd"
 enabled = false
 hidden = false
 name = "Noteable"
-filename = "noteable-3.5.0+26.3.jar"
+filename = "noteable-3.5.1+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/8CZovXCd/versions/YHylBI6L/noteable-3.5.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/8CZovXCd/versions/cg867zgk/noteable-3.5.1%2B26.3.jar"
 hash-format = "sha512"
-hash = "a8c718e01f0cca8893133e993479d979fb4ce1a83389c73ef3c989be10b57ae663e83ac8d26f6924920a46a69e3ff155f04607a3307953297e2a672cfe2ec8f7"
+hash = "72a2b0440efe16cd560da404982211d799ae89d9dfb9aaeb1543579ad6114be2639e8b05cdf2b3d5e6ace21009779ab708208f0b48083df176264b55826e73c8"
 
 [update]
 [update.modrinth]
 mod-id = "8CZovXCd"
-version = "YHylBI6L"
+version = "cg867zgk"

@@ -2,16 +2,16 @@ id = "yzNFLSqx"
 enabled = true
 hidden = false
 name = "Screencapper"
-filename = "screencapper-2.8.0+1.21.11.jar"
+filename = "screencapper-2.8.1+1.21.11.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/yzNFLSqx/versions/3CoMXTRA/screencapper-2.8.0%2B1.21.11.jar"
+url = "https://cdn.modrinth.com/data/yzNFLSqx/versions/4amfBAzD/screencapper-2.8.1%2B1.21.11.jar"
 hash-format = "sha512"
-hash = "8ac86ea044466a4e34210f6b9c3f5998a942077b7281a7c69334c1b58e1010d3e66e8565c7e12a1ea6dedc3af15402a91850ccfdbabfa4b345f325efb692ff69"
+hash = "9d109b57736fbd86d702eac89ae77e026115abe9604b3d765f72aaccc8738c61be717859db42ee6663083fb6275aa70f8a3084646103d640792cb61240c66414"
 
 [update]
 [update.modrinth]
 mod-id = "yzNFLSqx"
-version = "3CoMXTRA"
+version = "4amfBAzD"

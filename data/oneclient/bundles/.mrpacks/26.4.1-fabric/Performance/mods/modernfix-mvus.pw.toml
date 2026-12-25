@@ -2,16 +2,16 @@ id = "TjSm1wrD"
 enabled = true
 hidden = false
 name = "ModernFix-mVUS"
-filename = "modernfix-5.27.21-build.3.jar"
+filename = "modernfix-fabric-5.29.1+mc26.4.1.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/TUEDNfZl/modernfix-5.27.21-build.3.jar"
+url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/ssKVH8E0/modernfix-fabric-5.29.1%2Bmc26.4.1.jar"
 hash-format = "sha512"
-hash = "f56abbd1b2e5c3a1936862e37e7ee6fc6b649b34ffb3c48e269b982164a7b76f8a44aec758e4381943cff17b841b80805a0d8566d908b13afbfc2b90e86ecf00"
+hash = "c329fc126a1f1c211eb04fa6514f2b410bc4b0d0f84e0c4fc059b36c144249193e05758a09bb7be1577fbe266a759ccf067bc9bcfc1740a09523faa31a7c587c"
 
 [update]
 [update.modrinth]
 mod-id = "TjSm1wrD"
-version = "TUEDNfZl"
+version = "ssKVH8E0"
