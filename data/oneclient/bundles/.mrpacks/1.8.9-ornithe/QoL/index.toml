@@ -15,6 +15,11 @@ hash = "97b7de802f8fd21b20ad7a29e601243a6154137c2dd0bd12afdf5c3d0db6577b"
 metafile = true
 
 [[files]]
+file = "mods/bettercloaks.pw.toml"
+hash = "d6b6f14a52506c58219ce93a60dba320ce4040e2e2c39f89350f5292c2d8647a"
+metafile = true
+
+[[files]]
 file = "mods/betterhurtcam.pw.toml"
 hash = "32ed885d7ac4154d789c5908481f8660595dcae9b09413f35b38e288070ee1ea"
 metafile = true

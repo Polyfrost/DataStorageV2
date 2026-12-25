@@ -1,0 +1,25 @@
+id = "bettercloaks"
+enabled = true
+hidden = false
+name = "Better Cloaks"
+filename = "bettercloaks-1.0.1+1.21.11.jar"
+side = "client"
+type = "normal"
+
+[overrides]
+name = "Better Cloaks"
+authors = ["Deftu"]
+description = "Makes capes move like cloth, shows capes from other cape services, and adds an in-game cape editor."
+icon = "https://raw.githubusercontent.com/Deftu/BetterCloaks/main/src/main/resources/assets/bettercloaks/logo.png"
+
+[download]
+url = "https://github.com/Deftu/BetterCloaks/releases/download/v1.0.1/bettercloaks-1.0.1%2B1.21.11.jar"
+hash-format = "sha256"
+hash = "88880c333ca0f6a929175ef611ea37a16d5ac823ba3b07a670f2848a5eb738dd"
+
+[update]
+[update.github]
+branch = "main"
+slug = "Deftu/BetterCloaks"
+tag = "v1.0.1"
+regex = "^bettercloaks-[0-9.]+\\+1\\.21\\.11\\.jar$"

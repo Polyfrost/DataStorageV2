@@ -25,6 +25,11 @@ hash = "5809865bb6007cbfb86c13f9da7768542413f51f0a3b72dccc0c63265b59fd07"
 metafile = true
 
 [[files]]
+file = "mods/bettercloaks.pw.toml"
+hash = "0a5dd2c9d32519cce52cfbb417e369804d1bbe9c6dba91f18a8c1fe986c37d1c"
+metafile = true
+
+[[files]]
 file = "mods/black-bar-concealer.pw.toml"
 hash = "8a661b6f8e63d960b4bf93370406318290d7bdfc64960fb6102d7c84f966be38"
 metafile = true

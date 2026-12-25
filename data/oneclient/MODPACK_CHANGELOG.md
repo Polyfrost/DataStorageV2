@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added Better Cloaks, which makes capes move like cloth, shows capes from other cape services and adds an in-game cape editor.
+
 ## [2.0.755] - 2026-12-25
 
 ### Added
