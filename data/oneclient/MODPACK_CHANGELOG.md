@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Fixed a crash on Vulkan when drawing Essential's cosmetics on 1.21.11 and 26.1.2, by updating Polydium to 1.5.2.
+
 ## [2.0.764] - 2026-12-26
 
 ### Changed
