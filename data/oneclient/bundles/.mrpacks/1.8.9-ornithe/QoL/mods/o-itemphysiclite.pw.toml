@@ -2,16 +2,16 @@ id = "hEEywddE"
 enabled = true
 hidden = false
 name = "OrnitheItemPhysicLite"
-filename = "O-ItemPhysicLite-1.1.2.jar"
+filename = "O-ItemPhysicLite-1.1.3.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/hEEywddE/versions/hoSq7gXa/O-ItemPhysicLite-1.1.2.jar"
+url = "https://cdn.modrinth.com/data/hEEywddE/versions/7f0X3IvU/O-ItemPhysicLite-1.1.3.jar"
 hash-format = "sha512"
-hash = "33996abc9c49b3d1947bb47931b220a4c2d88788a9905c71b915cf9920d14b5c66ffe76a6bc5ce0323c228a3187688cd039869479ceaa7952d8003b86eee6f9d"
+hash = "68ee4770441b35a71a6720948cfa9ce88b1f3c41d4dc64ab231e8c9787fb1642051b87afb0e3262219121ff71c50b578c41daacb0225f038042376c014ac8a81"
 
 [update]
 [update.modrinth]
 mod-id = "hEEywddE"
-version = "hoSq7gXa"
+version = "7f0X3IvU"
