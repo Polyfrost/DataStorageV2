@@ -6,6 +6,28 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.764] - 2026-12-26
+
+### Changed
+
+- Updated OneConfig from 1.12.1 to 1.13.0. ([Changelog](https://modrinth.com/project/AibBIVmj/version/ZUjCY6x3))
+- Updated Poly+ (PolyPlus) from 2.7.13 to 2.8.0. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/gio44w6o))
+- Updated BetterGamma from 2.5.0 to 2.5.1. ([Changelog](https://modrinth.com/project/GbTwnB48/version/Ew50659p))
+- Updated Favorita from 1.4.0 to 1.4.1. ([Changelog](https://modrinth.com/project/XLpX6IPW/version/KSOgAbtP))
+- Updated Held Item Tweaks from 1.1.0 to 1.1.2. ([Changelog](https://modrinth.com/project/v4kgcGji/version/bQzkwkEw))
+- Updated Hotwire from 0.9.8.2-beta.6 to 0.9.8.3-beta.3. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/3oHE2VsS))
+- Updated ModernFix-mVUS from 5.27.21-build.1 to 5.29.1-build.2 on 26.1.2 and 26.2. ([Changelog](https://modrinth.com/project/TjSm1wrD/version/Z67ZNR4L))
+- Updated ModernFix-mVUS from 5.27.21-build.2 to 5.29.1-build.2 on 26.3. ([Changelog](https://modrinth.com/project/TjSm1wrD/version/ePSrE1Ng))
+- Updated ModernFix-mVUS from 5.27.21-build.3 to 5.29.1-build.2 on 26.4.1. ([Changelog](https://modrinth.com/project/TjSm1wrD/version/YwmIRr00))
+- Updated Noteable from 3.5.0 to 3.5.2. ([Changelog](https://modrinth.com/project/8CZovXCd/version/r19qsmec))
+- Updated Oof Mod from 5.1.0 to 5.1.1. ([Changelog](https://modrinth.com/project/9TE1LEsK/version/hZCERIS3))
+- Updated Overlay Tweaks from 2.0.5 to 2.0.7 on 1.21.11. ([Changelog](https://modrinth.com/project/wql2D9Gj/version/79uB5BlI))
+- Updated Overlay Tweaks from 2.0.6 to 2.0.7 on 26.3 and 26.4.1. ([Changelog](https://modrinth.com/project/wql2D9Gj/version/O9iOFLCa))
+- Updated PolyCompose from 3.2.2 to 3.3.0. ([Changelog](https://modrinth.com/project/eHe8QhtD/version/TOT05yvE))
+- Updated Polydium from 1.5.0 to 1.5.1. ([Changelog](https://modrinth.com/project/hbSfT032/version/d6l36Ebl))
+- Updated Screencapper from 2.8.0 to 2.8.1. ([Changelog](https://modrinth.com/project/yzNFLSqx/version/uhRALOyd))
+- Updated Stream Hider (Nick Hider) from 1.1.1 to 1.1.2. ([Changelog](https://modrinth.com/project/3hvXol1B/version/W28WrOIr))
+
 ### Fixed
 
 - Fixed a crash on Vulkan while starting the game or changing the window size or fullscreen mode on 26.2 and newer, by updating Polydium to 1.5.1.
@@ -2459,7 +2481,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1...HEAD
+[2.0.764]: https://github.com/Polyfrost/DataStorageV2/compare/b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72...dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1
 [2.0.758]: https://github.com/Polyfrost/DataStorageV2/compare/ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d...b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72
 [2.0.756]: https://github.com/Polyfrost/DataStorageV2/compare/a71f44764f49b9b5b550a8f9387f62620152be1b...ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d
 [2.0.755]: https://github.com/Polyfrost/DataStorageV2/compare/d1faf6a33604c2ea37b904945b42fcbb66664b57...a71f44764f49b9b5b550a8f9387f62620152be1b
