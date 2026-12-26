@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.766] - 2026-12-26
+
+### Changed
+
+- Updated Hotwire from 0.9.8.3-beta.3 to 0.9.8.3-beta.4. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/XP0xPtPV))
+- Updated Keyframe from 1.0.1 to 1.0.2. ([Changelog](https://modrinth.com/project/qNzq73p0/version/AEiwiscE))
+- Updated OrnitheItemPhysicLite from 1.1.2 to 1.1.3. ([Changelog](https://modrinth.com/project/hEEywddE/version/7f0X3IvU))
+- Updated Polydium from 1.5.1 to 1.5.2. ([Changelog](https://modrinth.com/project/hbSfT032/version/QHoT8wq2))
+
 ### Fixed
 
 - Fixed a crash on Vulkan when drawing Essential's cosmetics on 1.21.11 and 26.1.2, by updating Polydium to 1.5.2.
@@ -2485,7 +2494,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/2ba5a08e07596a8d9e8160bbad618d6242c6d764...HEAD
+[2.0.766]: https://github.com/Polyfrost/DataStorageV2/compare/dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1...2ba5a08e07596a8d9e8160bbad618d6242c6d764
 [2.0.764]: https://github.com/Polyfrost/DataStorageV2/compare/b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72...dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1
 [2.0.758]: https://github.com/Polyfrost/DataStorageV2/compare/ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d...b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72
 [2.0.756]: https://github.com/Polyfrost/DataStorageV2/compare/a71f44764f49b9b5b550a8f9387f62620152be1b...ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d
