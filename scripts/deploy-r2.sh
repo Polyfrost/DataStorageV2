@@ -25,6 +25,7 @@ export AWS_RESPONSE_CHECKSUM_VALIDATION="when_required"
 export AWS_RETRY_MODE="adaptive"
 export AWS_MAX_ATTEMPTS="10"
 
+PUBLIC_HOST="data-v2.polyfrost.org"
 ENDPOINT="https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com"
 BUCKET="s3://$R2_BUCKET"
 STAGING="$BUCKET/_staging/"
@@ -96,6 +97,23 @@ remove_stale() {
   done 3< <(LC_ALL=C comm -13 <(cut -f1 <<<"$site") <(cut -f1 <<<"$live"))
 }
 
+# Bundles are overwritten at the same URL, so a cached one would fail the SHA-1 in fresh metadata.
+# Never fails the deploy: the files are already live and cached copies expire on their own.
+purge_cache() {
+  if [ -z "${CLOUDFLARE_ZONE_ID:-}" ] || [ -z "${CLOUDFLARE_PURGE_TOKEN:-}" ]; then
+    echo "::warning::CLOUDFLARE_ZONE_ID or CLOUDFLARE_PURGE_TOKEN is not set, skipping the cache purge" >&2
+    return 0
+  fi
+  if curl -fsS --retry 3 --max-time 30 -o /dev/null \
+    "https://api.cloudflare.com/client/v4/zones/$CLOUDFLARE_ZONE_ID/purge_cache" \
+    -H "Authorization: Bearer $CLOUDFLARE_PURGE_TOKEN" \
+    --json "{\"hosts\":[\"$PUBLIC_HOST\"]}"; then
+    echo "Purged the cache for $PUBLIC_HOST"
+  else
+    echo "::warning::Could not purge the cache for $PUBLIC_HOST, old files may be served until they expire" >&2
+  fi
+}
+
 clear_staging
 trap clear_staging EXIT
 export -f retry copy_live
@@ -114,6 +132,7 @@ echo "Staged $SITE_DIR at $STAGE, going live"
 live_ok=1
 promote ! -name "*.json" || live_ok=0
 promote -name "*.json" || live_ok=0
+purge_cache
 if [ "$live_ok" = 0 ]; then
   echo "Error: some files failed to go live, see above. Old files were kept. Run Force Deploy again." >&2
   exit 1
