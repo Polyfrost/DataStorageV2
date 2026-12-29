@@ -2,17 +2,17 @@ id = "EHGtwpJv"
 enabled = true
 hidden = true
 name = "Ornithe Standard Libraries"
-filename = "ornithe-standard-libraries-0.22.2.jar"
+filename = "ornithe-standard-libraries-0.29.0.jar"
 side = "client"
 pin = true
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/EHGtwpJv/versions/hZiJswqZ/ornithe-standard-libraries-0.22.2.jar"
+url = "https://cdn.modrinth.com/data/EHGtwpJv/versions/bR0aayod/ornithe-standard-libraries-0.29.0.jar"
 hash-format = "sha512"
-hash = "fb51948c30a15a4693fb8e511c4cd57007c5233b73652af3e884ff99ad0ba29658aa6d2814a3695d7093bfb4bb905351d20470bd311259640e9f1bdeea865725"
+hash = "95f762c83fc0f3a90e856220416d7ddc90f3639c7070691123f1d9d0cb13fc0686c942f4bddfab253223d67b2ff826fce13ea952efb959a219dc2c526add8e1b"
 
 [update]
 [update.modrinth]
 mod-id = "EHGtwpJv"
-version = "hZiJswqZ"
+version = "bR0aayod"
