@@ -2,16 +2,16 @@ id = "Tc8Lbsu7"
 enabled = true
 hidden = false
 name = "Argentum Extras"
-filename = "argentum-extras-1.3.2.jar"
+filename = "argentum-extras-1.3.3.jar"
 side = "client"
 type = "normal"
 
 [download]
-url = "https://cdn.modrinth.com/data/Tc8Lbsu7/versions/KJeG66Gp/argentum-extras-1.3.2.jar"
+url = "https://cdn.modrinth.com/data/Tc8Lbsu7/versions/giNtZPqK/argentum-extras-1.3.3.jar"
 hash-format = "sha512"
-hash = "6450f6cf89be1c77d61ea178888a167cc5cf8173943f22681f56143c754a681bf38848255bb045a7a63f7c7cfb93e0400473b08d343437ba1e2a380ca52ef285"
+hash = "bb98fc1dff171869ebb149c91995270cbf2e0b4f98f80f87a9933ec8a3c951e5cbf941b6ee41a633bdeda0efa3c44253361845d931c66dccaa51f40cd5185d70"
 
 [update]
 [update.modrinth]
 mod-id = "Tc8Lbsu7"
-version = "KJeG66Gp"
+version = "giNtZPqK"
