@@ -2,15 +2,15 @@ id = "jrPpQCNN"
 enabled = true
 hidden = false
 name = "Iconographic"
-filename = "iconographic-1.0.0-beta.7-26.3+c8ef76e7.jar"
+filename = "iconographic-1.0.0-beta.8-26.3+e1a2ee81.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/jrPpQCNN/versions/QGHNqRYz/iconographic-1.0.0-beta.7-26.3%2Bc8ef76e7.jar"
+url = "https://cdn.modrinth.com/data/jrPpQCNN/versions/keOlSTNh/iconographic-1.0.0-beta.8-26.3%2Be1a2ee81.jar"
 hash-format = "sha512"
-hash = "7ed90bb1cfc4416faca37ee837ee17205dc8e8a388673654206c8b2cc858208ce1f3f29afa8502a03eb5557bbb543638e55af66f276144a82b06ebbbb3725220"
+hash = "9f2609ea51f6187c2cc4679261b2144f02cebf5416ed90768f8141d03d3249543e5ece91c28de37ce8e180970572aebdff7caf62381710eacdac369c887f2516"
 
 [update]
 [update.modrinth]
 mod-id = "jrPpQCNN"
-version = "QGHNqRYz"
+version = "keOlSTNh"
