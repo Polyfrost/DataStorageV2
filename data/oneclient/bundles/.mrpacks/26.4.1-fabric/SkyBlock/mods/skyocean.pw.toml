@@ -1,0 +1,16 @@
+id = "dIczrQAR"
+enabled = true
+hidden = false
+name = "SkyOcean"
+filename = "SkyOcean-1.19.3-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/dIczrQAR/versions/PB39s6jM/SkyOcean-1.19.3-26.4.jar"
+hash-format = "sha512"
+hash = "37778a40380fe76f1b9158f38d4e69d30a8678d1f661a5839d5c017530083c936c32553bb88c816981dd26a3fb8937c62f977384636cfe9a3f3cf2a212d2b5fb"
+
+[update]
+[update.modrinth]
+mod-id = "dIczrQAR"
+version = "PB39s6jM"

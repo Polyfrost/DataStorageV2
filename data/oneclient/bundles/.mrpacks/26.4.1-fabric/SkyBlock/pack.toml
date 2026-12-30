@@ -1,0 +1,22 @@
+name = "OneClient 26.4.1 Fabric [SkyBlock]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = "1"
+enabled = false
+category = "SkyBlock"
+id = "skyblock-26.4.1-fabric"
+update-url = "oneclient/generated/skyblock-26.4.1-fabric.mrpack"
+java-version-override = 25
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b7651aa39c8c5d9d8945919fcb4ad1ac2b1a3e7b3cff85706a11f87472fcd8c6"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4.1"
+
+[options]
+acceptable-game-versions = ["26.4"]

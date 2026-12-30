@@ -1,0 +1,16 @@
+id = "61aTg1r5"
+enabled = true
+hidden = false
+name = "Legacy Skyblock"
+filename = "LegacySkyblock-2.11.0-26.4+_fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/61aTg1r5/versions/gZoCpTnU/LegacySkyblock-2.11.0-26.4%2B_fabric.jar"
+hash-format = "sha512"
+hash = "dc4e95d442c6e2658f99cb404a95e66c16e7280cd7dad18feb1cb70e820c928b7de545eaf8d60de3beca0440c8503c6397b50fa9c48e226be005112aadf0f216"
+
+[update]
+[update.modrinth]
+mod-id = "61aTg1r5"
+version = "gZoCpTnU"

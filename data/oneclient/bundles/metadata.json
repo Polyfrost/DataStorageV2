@@ -143,6 +143,10 @@
                     "sha1": "${sha1(this.path)}"
                 },
                 {
+                    "path": "/oneclient/bundles/stable/skyblock-26.4.1-fabric.mrpack",
+                    "sha1": "${sha1(this.path)}"
+                },
+                {
                     "path": "/oneclient/bundles/stable/utility-26.4.1-fabric.mrpack",
                     "sha1": "${sha1(this.path)}"
                 }

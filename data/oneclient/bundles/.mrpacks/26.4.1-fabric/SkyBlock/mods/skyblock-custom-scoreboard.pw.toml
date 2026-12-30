@@ -1,0 +1,16 @@
+id = "fpb5uaJt"
+enabled = true
+hidden = false
+name = "Custom Scoreboard"
+filename = "CustomScoreboard-1.14.2-26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/fpb5uaJt/versions/K0rUWE6x/CustomScoreboard-1.14.2-26.4.jar"
+hash-format = "sha512"
+hash = "5f437414260dec34a366524fc870d3d28bca1e04b4959ea14e19ced958bbadec157ff8495b90d446297a023c0cff7d54bb5cf85eec0a24bf4fe98b6480d71377"
+
+[update]
+[update.modrinth]
+mod-id = "fpb5uaJt"
+version = "K0rUWE6x"
