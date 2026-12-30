@@ -2,16 +2,16 @@ id = "RLzHAoZe"
 enabled = true
 hidden = false
 name = "Resourcify"
-filename = "Resourcify (1.21.11-fabric)-1.8.9.jar"
+filename = "Resourcify (1.21.11-fabric)-1.8.10.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/RLzHAoZe/versions/rZ8tUPbb/Resourcify%20%281.21.11-fabric%29-1.8.9.jar"
+url = "https://cdn.modrinth.com/data/RLzHAoZe/versions/aSAk4Nks/Resourcify%20%281.21.11-fabric%29-1.8.10.jar"
 hash-format = "sha512"
-hash = "34f30e30e0abbef099e4c85df8a897e23a3c37f5126769e6e4cf02bd0d3c207cdba6830f5211c3fba2d14ef857e123ac36bc7bbe6b473df84f6cddb8ab4fbf31"
+hash = "da7b92d4c83209a8cb5512eec108bf209f029248c0949de179926f44a6a9001f2c2423dc78209fa0edc68a4c97a90023d2fb14cabebb987801f826f56f319d88"
 
 [update]
 [update.modrinth]
 mod-id = "RLzHAoZe"
-version = "rZ8tUPbb"
+version = "aSAk4Nks"

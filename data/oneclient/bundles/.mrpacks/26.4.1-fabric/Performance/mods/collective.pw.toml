@@ -2,16 +2,16 @@ id = "e0M1UDsY"
 enabled = true
 hidden = true
 name = "Collective"
-filename = "collective-26.4.1-9.9.jar"
+filename = "collective-26.4.1-9.11.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/zUxvh1Kq/collective-26.4.1-9.9.jar"
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/qz77gxbs/collective-26.4.1-9.11.jar"
 hash-format = "sha512"
-hash = "daebf0daf21c3f4f49a76bd3d3cae3fb56ddd71a759ec56b9ebfc192c947cbc0d9bb214ee406ac1e8cd98c331855aaf4970f7269fe67d937c733b8afe0f338a2"
+hash = "94c21d81908bfdf4303e1a6df1e2ecff624d92a4f429cee535c5bf132a7c51c5b4318ac535468d84adbf5605630ff517afa18d000d393528bdd007f4cc0b0ab1"
 
 [update]
 [update.modrinth]
 mod-id = "e0M1UDsY"
-version = "zUxvh1Kq"
+version = "qz77gxbs"
