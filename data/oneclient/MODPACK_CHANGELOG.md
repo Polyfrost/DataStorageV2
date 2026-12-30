@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Updated Polytone from 5.10.2 to 6.11.0 on 26.2. ([Changelog](https://modrinth.com/project/3qAYkBMB/version/7umVUVy9))
+
+### Fixed
+
+- Fixed resource packs with Polytone sky shaders (such as Sunbathing Godrays) failing to load on Vulkan on 26.2, by updating Polytone to 6.11.0.
+
 ## [2.0.766] - 2026-12-26
 
 ### Changed
