@@ -2,17 +2,17 @@ id = "3qAYkBMB"
 enabled = true
 hidden = false
 name = "Polytone"
-filename = "polytone-fabric-26.2-5.10.2.jar"
+filename = "polytone-26.2-6.8.6-fabric.jar"
 side = "client"
 pin = true
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/3qAYkBMB/versions/YKRCWbYF/polytone-fabric-26.2-5.10.2.jar"
+url = "https://cdn.modrinth.com/data/3qAYkBMB/versions/nGj7e92E/polytone-26.2-6.8.6-fabric.jar"
 hash-format = "sha512"
-hash = "7eaa586783b8c63856bb454b518cd3fc123f146b1cd57506de363878a4a6da0e71d7e05adaaee016bd2f04c80042c54a7985cd0c5752118ad068334a352e0475"
+hash = "c00da4ede96e332fcfe2d47bba907eead3731fb33692afc98ef49108e0eaa822e07a2c9e6a3c4d0effa5fd791ee801f21335993c3afa94d7e70d85ef302af9b4"
 
 [update]
 [update.modrinth]
 mod-id = "3qAYkBMB"
-version = "YKRCWbYF"
+version = "nGj7e92E"
