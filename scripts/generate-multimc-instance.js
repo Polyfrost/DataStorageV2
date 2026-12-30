@@ -8,6 +8,7 @@ const toml = require("@iarna/toml");
 const { zipSync } = require("fflate");
 
 const VERSION_DIR = path.join(__dirname, "../data/oneclient/bundles/.mrpacks/1.8.9-ornithe");
+const MODRINTH_ONLY_DIR = path.join(__dirname, "../data/oneclient/bundles/.modrinth-only", path.basename(VERSION_DIR));
 const OUTPUT = path.resolve(process.argv[2] || path.join(__dirname, ".cache/oneclient-1.8.9-ornithe-multimc.zip"));
 // Polyfrost's mirror of Ornithe meta and maven, so publishing survives Ornithe outages.
 const META = "https://meta.polyfrost.org/ornithe/v1";
@@ -47,6 +48,7 @@ async function main() {
     .readdirSync(VERSION_DIR, { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .map((entry) => path.join(VERSION_DIR, entry.name));
+  if (fs.existsSync(MODRINTH_ONLY_DIR)) categories.push(MODRINTH_ONLY_DIR);
   const pack = toml.parse(fs.readFileSync(path.join(categories[0], "pack.toml"), "utf8"));
   const mc = pack.versions.minecraft;
   const loader = pack.versions.fabric;

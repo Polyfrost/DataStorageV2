@@ -1,0 +1,16 @@
+id = "tk06RdIN"
+enabled = true
+hidden = false
+name = "OneClient"
+filename = "oneclient-0.1.0+1.8.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tk06RdIN/versions/cbpsZBAD/oneclient-0.1.0%2B1.8.9.jar"
+hash-format = "sha512"
+hash = "f3c1115209108b429faf3ecfe470eb59144d25d4c46fab3be91891c2ca1205afba12c704bf4b1f7046d486af4741d615fb09821f44ded56699a309ad7f265949"
+
+[update]
+[update.modrinth]
+mod-id = "tk06RdIN"
+version = "cbpsZBAD"

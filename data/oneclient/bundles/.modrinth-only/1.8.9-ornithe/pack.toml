@@ -1,0 +1,21 @@
+name = "OneClient 1.8.9-ornithe [Modrinth only]"
+author = "Polyfrost"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+poly-format = ""
+enabled = false
+category = ""
+id = ""
+update-url = ""
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "850dc3237c517b10bd2d627943562fc9811efcf61036a671b5216a2a329c56ee"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.8.9"
+
+[options]
+acceptable-game-versions = []
