@@ -2,15 +2,15 @@ id = "xT45UG5o"
 enabled = true
 hidden = false
 name = "PolyBlur"
-filename = "polyblur-2.2.11+26.2.jar"
+filename = "polyblur-2.2.13+26.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/xT45UG5o/versions/VMVE58SL/polyblur-2.2.11%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/xT45UG5o/versions/ZHqHuRU2/polyblur-2.2.13%2B26.2.jar"
 hash-format = "sha512"
-hash = "a7eb8a461f953cf5fe8b35e1b35ab8f54d71bd0e454b248ada0aa0aa82f9101d73c5dc25549976bf245a6af8271cca0112a48cea587ae615bb8c9559025431c5"
+hash = "b22e2464f3a6de98fb80ca762e249396f0e3580b8d3eb30bfdc5267349405f65aae98bed21049287ea6f69913d49b5c361a9bed2d3f9914854644bf67cd23481"
 
 [update]
 [update.modrinth]
 mod-id = "xT45UG5o"
-version = "VMVE58SL"
+version = "ZHqHuRU2"
