@@ -22,7 +22,7 @@ on:
       - scripts/lib/config-ids.js
   # Mod config ids come from jars that can change outside this repo
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "55 6 * * *"
   workflow_dispatch:
 
 jobs:

@@ -1,8 +1,7 @@
 name: "Update Changelog"
 on:
   schedule:
-    # :30 so this does not queue behind Update Bundles, which runs on the hour.
-    - cron: "30 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 permissions:
