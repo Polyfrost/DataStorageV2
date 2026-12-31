@@ -6,11 +6,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Changed
-
-- Updated Skyblocker from 6.11.0 to 6.12.0-beta.3 on 26.2. ([Changelog](https://modrinth.com/project/y6DuFGwJ/version/QrTzE4Hz))
-- Updated Skyblocker from 6.12.0-beta.1 to 6.12.0-beta.3 on 26.3. ([Changelog](https://modrinth.com/project/y6DuFGwJ/version/NcQFWNZc))
-
 ### Fixed
 
 - Fixed a black screen with the SkyBlock bundle when using OpenGL on Apple Silicon Macs on 26.2 and 26.3, by updating Skyblocker to 6.12.0-beta.3.
