@@ -295,6 +295,11 @@ hash = "34c90dd516a50301e1a22ca702106cd743a9b0165537abdfdf0cec53e3f7074a"
 metafile = true
 
 [[files]]
+file = "mods/wwaypoints.pw.toml"
+hash = "8f10c89cae5ecf56975e4c5ef00b8f5225974f00c6e69fe908f2ad0593b33edf"
+metafile = true
+
+[[files]]
 file = "resourcepacks/newdefault.pw.toml"
 hash = "68c6171a0131b0a52d39b08480e8bf8aca0a44f28cd2c27262f04f7e387866f3"
 metafile = true
