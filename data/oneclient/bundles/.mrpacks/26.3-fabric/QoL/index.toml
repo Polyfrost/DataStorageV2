@@ -20,6 +20,11 @@ hash = "ff49610f33bf62291bea28c2031df94c8a09ac18289f047f0d64eb38d859457d"
 metafile = true
 
 [[files]]
+file = "mods/better-cloaks.pw.toml"
+hash = "72fbee61daa08bfedcab2b1a37900189f4347068d770361ce2a87f85a93f24a6"
+metafile = true
+
+[[files]]
 file = "mods/better-screens.pw.toml"
 hash = "19837f3625b34d007e6ff1372f990e1e909a7ac73e6917361e16d05a722a36f8"
 metafile = true
@@ -27,11 +32,6 @@ metafile = true
 [[files]]
 file = "mods/better-selection.pw.toml"
 hash = "cb302a27534018e1524a44bffdcfc0648959ee3cd5c1c2be1c6974c8a854cf77"
-metafile = true
-
-[[files]]
-file = "mods/bettercloaks.pw.toml"
-hash = "33e6cebdf7c57611414771879f5dad73ec61df1ae4659ecb931ba0565854671b"
 metafile = true
 
 [[files]]

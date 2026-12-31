@@ -1,0 +1,16 @@
+id = "lAvoAzea"
+enabled = true
+hidden = false
+name = "Better Cloaks"
+filename = "bettercloaks-1.0.1+26.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lAvoAzea/versions/gp92CHGa/bettercloaks-1.0.1%2B26.1.jar"
+hash-format = "sha512"
+hash = "75cd69acbf788b70e0895dc8a02414a0b1f0d3cd0a3b1fc2abc6592f5ba4a04960c1e97e0db4c08c43efee05be88cebb3618acb4b8242f36c51801da141b8a5f"
+
+[update]
+[update.modrinth]
+mod-id = "lAvoAzea"
+version = "gp92CHGa"
