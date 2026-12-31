@@ -6,9 +6,60 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.786] - 2026-12-31
+
 ### Added
 
 - Added wWaypoints to 1.8.9.
+
+### Changed
+
+- Updated EvergreenHUD from 3.10.6 to 3.10.7 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/1yIQcc2b/version/uBUoVSMn))
+- Updated EvergreenHUD from 3.10.4 to 3.10.7 on 26.4.1. ([Changelog](https://modrinth.com/project/1yIQcc2b/version/iXPdgib2))
+- Updated Poly+ (PolyPlus) from 2.8.0 to 2.8.1. ([Changelog](https://modrinth.com/project/Iw9mZi4a/version/r7RUU7h7))
+- Updated PolyBlur from 2.2.11 to 2.2.13 on 1.8.9, 1.21.1, 1.21.11, 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/xT45UG5o/version/fq6stdfS))
+- Updated PolyBlur from 2.2.12 to 2.2.13 on 26.4.1. ([Changelog](https://modrinth.com/project/xT45UG5o/version/tUI0Qsy7))
+- Updated ImmediatelyFast from 1.6.15 to 1.6.16 on 1.21.1. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/ttpvWBTI))
+- Updated ImmediatelyFast from 1.14.4 to 1.14.5 on 1.21.11. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/cXgZrUSN))
+- Updated ImmediatelyFast from 1.15.4 to 1.15.5 on 26.1.2. ([Changelog](https://modrinth.com/project/5ZwdcRci/version/as4aVtoY))
+- Updated Mod Menu from 22.0.0-rc.1 to 22.0.0. ([Changelog](https://modrinth.com/project/mOgUt4GM/version/Rs4sM3lN))
+- Updated Argentum from 1.3.2 to 1.3.3. ([Changelog](https://modrinth.com/project/QRMV06RW/version/FXrRlDI5))
+- Updated Argentum Extras from 1.3.2 to 1.3.3. ([Changelog](https://modrinth.com/project/Tc8Lbsu7/version/giNtZPqK))
+- Updated Better Statistics Screen from 5.5.6 to 5.11.1 on 26.2. ([Changelog](https://modrinth.com/project/n6PXGAoM/version/VfRbMBGe))
+- Updated Better Statistics Screen from 5.10.0 to 5.11.1 on 26.3. ([Changelog](https://modrinth.com/project/n6PXGAoM/version/GPzPZBOM))
+- Updated Better Statistics Screen from 5.11.0 to 5.11.1 on 26.4.1. ([Changelog](https://modrinth.com/project/n6PXGAoM/version/5HOrK2RE))
+- Updated Blur+ from 6.3.1 to 6.4.1. ([Changelog](https://modrinth.com/project/NK39zBp2/version/taOcLRVr))
+- Updated Cera from 1.3.2 to 1.3.3. ([Changelog](https://modrinth.com/project/z4ctq7MO/version/f1ivKgPr))
+- Updated Collective from 9.8 to 9.13. ([Changelog](https://modrinth.com/project/e0M1UDsY/version/rNioylpJ))
+- Updated Concurrent Chunk Management Engine (Fabric) from 0.4.2-alpha.0.175 to 0.4.2-alpha.0.184. ([Changelog](https://modrinth.com/project/VSNURh3q/version/Yx4AoSKy))
+- Updated Detail Armor Bar Reconstructed from 5.3.2 to 5.5.0 on 26.1.2, 26.2 and 26.3. ([Changelog](https://modrinth.com/project/Si9Uim4y/version/yQqXEyY4))
+- Updated Detail Armor Bar Reconstructed from 5.3.3-beta.1 to 5.5.0 on 26.4.1. ([Changelog](https://modrinth.com/project/Si9Uim4y/version/TTwBD8Jb))
+- Updated EclipseUI from 1.0.6 to 1.1.1. ([Changelog](https://modrinth.com/project/99cGtHRy/version/ij9kKdpN))
+- Updated ForgeCompat from 1.1.12 to 1.1.13. ([Changelog](https://modrinth.com/project/NKspqYSQ/version/UM2TX6C5))
+- Updated Gnetum from 4.7.0 to 4.8.0. ([Changelog](https://modrinth.com/project/7MoE34WK/version/a4PTr0jt))
+- Updated Hotwire from 0.9.8.3-beta.4 to 0.9.8.3-beta.10. ([Changelog](https://modrinth.com/project/6CCeZxnF/version/jYxIXZGs))
+- Updated HyBedWars from 1.2.3 to 2.0.0. ([Changelog](https://modrinth.com/project/PpCuCnXh/version/4QI6e42U))
+- Updated Iconographic from 1.0.0-beta.7 to 1.0.0-beta.9. ([Changelog](https://modrinth.com/project/jrPpQCNN/version/aqd0upH5))
+- Updated Keyframe from 1.0.2 to 1.1.0. ([Changelog](https://modrinth.com/project/qNzq73p0/version/VmckxC7n))
+- Updated Legacy Skyblock from 2.10.2 to 2.11.0. ([Changelog](https://modrinth.com/project/61aTg1r5/version/RIz6yPUU))
+- Updated Ornithe Standard Libraries from 0.22.2 to 0.29.0. ([Changelog](https://modrinth.com/project/EHGtwpJv/version/bR0aayod))
+- Updated Polydium from 1.4.47 to 1.6.1 on 1.8.9. ([Changelog](https://modrinth.com/project/hbSfT032/version/YJAHUKzy))
+- Updated Polydium from 1.5.2 to 1.5.3 on 1.21.1, 1.21.11, 26.1.2, 26.2, 26.3 and 26.4.1. ([Changelog](https://modrinth.com/project/hbSfT032/version/g8XY3xdj))
+- Updated Resourcify from 1.8.8 to 1.8.10. ([Changelog](https://modrinth.com/project/RLzHAoZe/version/R4lzzDDG))
+- Updated Sarcio from 1.2.1 to 1.2.2. ([Changelog](https://modrinth.com/project/VIiRf1ei/version/xpkJyO2n))
+- Updated Shield Statuses from 4.2.1 to 4.3.1 on 1.21.1, 1.21.11, 26.1.2 and 26.2. ([Changelog](https://modrinth.com/project/GfoMZ9Ly/version/7qTGcj8C))
+- Updated Shield Statuses from 4.2.2 to 4.3.1 on 26.3 and 26.4.1. ([Changelog](https://modrinth.com/project/GfoMZ9Ly/version/DUhCMVFG))
+- Updated SkyBlock Item List from 0.0.26 to 0.0.27. ([Changelog](https://modrinth.com/project/OaKmV2nB/version/BR8mapdW))
+- Updated SkyBlock Profile Viewer from 1.10.1 to 1.10.2. ([Changelog](https://modrinth.com/project/8yqXwFLl/version/YRQC8PLo))
+- Updated SkyHanni for Hypixel SkyBlock from 9.10.0 to 9.13.0. ([Changelog](https://modrinth.com/project/byNkmv5G/version/3wRNvDae))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 6.0.1 to 6.0.2 on 1.21.11. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/yags0htX))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 7.0.1 to 7.0.2 on 26.1.2 and 26.2. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/yCplfEpZ))
+- Updated Sodium Shadowy Path Blocks (SSPB) from 8.1.0 to 8.1.1 on 26.3 and 26.4.1. ([Changelog](https://modrinth.com/project/EIa1eiMm/version/q6lJCOev))
+- Updated TCDCommons API from 5.5.6 to 5.11.0 on 26.2. ([Changelog](https://modrinth.com/project/Eldc1g37/version/zA865iDU))
+- Updated TCDCommons API from 5.10.0 to 5.11.0 on 26.3. ([Changelog](https://modrinth.com/project/Eldc1g37/version/e62heqM7))
+- Updated Urchin from 1.0.3 to 1.1.0.
+- Updated WalksyLib from 2.0.10 to 2.0.14. ([Changelog](https://modrinth.com/project/7P86n6Vg/version/uEabKPTZ))
+- Updated wWaypoints from 0.9.2 to 0.9.3. ([Changelog](https://modrinth.com/project/eQke7g17/version/Yd8l1Cxz))
 
 ## [2.0.766] - 2026-12-26
 
@@ -2498,7 +2549,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/2ba5a08e07596a8d9e8160bbad618d6242c6d764...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/bef38ed05b2f99b0e8352675aecdc23cf49b143f...HEAD
+[2.0.786]: https://github.com/Polyfrost/DataStorageV2/compare/2ba5a08e07596a8d9e8160bbad618d6242c6d764...bef38ed05b2f99b0e8352675aecdc23cf49b143f
 [2.0.766]: https://github.com/Polyfrost/DataStorageV2/compare/dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1...2ba5a08e07596a8d9e8160bbad618d6242c6d764
 [2.0.764]: https://github.com/Polyfrost/DataStorageV2/compare/b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72...dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1
 [2.0.758]: https://github.com/Polyfrost/DataStorageV2/compare/ae36b1ea9bba0b101d793a3db6847d4b0a6d4f7d...b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72
