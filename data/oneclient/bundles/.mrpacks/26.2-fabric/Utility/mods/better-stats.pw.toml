@@ -2,16 +2,16 @@ id = "n6PXGAoM"
 enabled = true
 hidden = true
 name = "Better Statistics Screen"
-filename = "betterstats-5.5.6+fn-26.2.jar"
+filename = "betterstats-5.11.1+fn-26.2.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/n6PXGAoM/versions/ga3HGfK0/betterstats-5.5.6%2Bfn-26.2.jar"
+url = "https://cdn.modrinth.com/data/n6PXGAoM/versions/VfRbMBGe/betterstats-5.11.1%2Bfn-26.2.jar"
 hash-format = "sha512"
-hash = "aa57b6f8893ff0f1dda8b79ce08e9cb369d245fad0ba26e65eb5a67f299172b3073f0e23080f8e648b32d27a0d68566516efb83498138754eef7544967f159a1"
+hash = "95d1f742a93605c132eb6c1889e34461f6be0d8ddeb54b0c647177cb83d3d0a8d8198375ef3609f05346dd283296a0a20bf97695b6c10ecbaa0a0fe218590d74"
 
 [update]
 [update.modrinth]
 mod-id = "n6PXGAoM"
-version = "ga3HGfK0"
+version = "VfRbMBGe"

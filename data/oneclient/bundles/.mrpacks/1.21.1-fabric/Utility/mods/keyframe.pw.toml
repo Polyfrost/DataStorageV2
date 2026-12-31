@@ -2,15 +2,15 @@ id = "qNzq73p0"
 enabled = true
 hidden = false
 name = "Keyframe"
-filename = "keyframe-1.0.2+1.21.1.jar"
+filename = "keyframe-1.1.0+1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/qNzq73p0/versions/au0G1W5L/keyframe-1.0.2%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/qNzq73p0/versions/xQgQxauY/keyframe-1.1.0%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "82a40a57bc03aee972ed87f869354e3a1f2ee630076d9ea58c21864a46aa2fd1cefe0403894240f4fe8e8d80239db0fd8dbf1c288f195c775d2b61703418cd91"
+hash = "476f9ffc047f7ffa01c423f271cf20e7c732736808274125c28e62afbacd0cbf86efe24281891f09d043b8441de5156950973e9d0ecf8b7b540bad82aa0af6ee"
 
 [update]
 [update.modrinth]
 mod-id = "qNzq73p0"
-version = "au0G1W5L"
+version = "xQgQxauY"
