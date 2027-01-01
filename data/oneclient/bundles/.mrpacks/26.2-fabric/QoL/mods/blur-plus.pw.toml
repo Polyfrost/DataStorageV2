@@ -2,17 +2,16 @@ id = "NK39zBp2"
 enabled = true
 hidden = false
 name = "Blur+"
-filename = "blur-fabric-6.3.1+26.2.jar"
+filename = "blur-fabric-6.4.1+26.2.jar"
 side = "client"
-pin = true
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/NK39zBp2/versions/gDZKYlR7/blur-fabric-6.3.1%2B26.2.jar"
+url = "https://cdn.modrinth.com/data/NK39zBp2/versions/2Mub2u7o/blur-fabric-6.4.1%2B26.2.jar"
 hash-format = "sha512"
-hash = "70eb925878f030901efc4aaa7212ed87f411bc4c7b25021c313724f5fddafc220c83383b68389d428be19ee01016cd17d8686ca7978fba8b769a43e5acd5643c"
+hash = "eb27a42106378338723cb53f0c4ac14ee08a86dda5610de8ebfcfa48d5286a37874ecd1dfa301da6ad44b73372ae47f2e7da77b0918e8a0a4716b52bf0edde4a"
 
 [update]
 [update.modrinth]
 mod-id = "NK39zBp2"
-version = "gDZKYlR7"
+version = "2Mub2u7o"
