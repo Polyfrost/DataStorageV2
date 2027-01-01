@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
-hash = "d56521aa8208ba78118f5123038c64803d69f421518d23936d1ddb1d31a5ea9b"
+hash = "7c16491bb1a1e6add2b08bd4daf0f78b609d15548bc59b04f546453caca437eb"
 
 [[files]]
 file = "mods/evergreenhud.pw.toml"
@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/osl.pw.toml"
-hash = "b3b73ee0c977fbd6ab3c25af0ad2f24001e28fca0769a715c066e32beeb4b77d"
+hash = "796860cf6772ce69f70d2b92e9a94c7366e088f283dc59a921dbcef14e46f57d"
 metafile = true
 
 [[files]]
