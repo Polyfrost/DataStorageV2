@@ -2,16 +2,16 @@ id = "N5EQhK31"
 enabled = true
 hidden = false
 name = "SmartSearch"
-filename = "smartsearch-1.2.2-ornithe.jar"
+filename = "smartsearch-1.2.3+ornithe.jar"
 side = "client"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/N5EQhK31/versions/93KATZ6d/smartsearch-1.2.2-ornithe.jar"
+url = "https://cdn.modrinth.com/data/N5EQhK31/versions/CjLje0kT/smartsearch-1.2.3%2Bornithe.jar"
 hash-format = "sha512"
-hash = "f09d9bee7a7047ce88b1701dea3d56861b5edec37fcacee964078d6edcfca91f100c05503a2d8684ebccdb56c6dd21801c2a8ec137e0d8bd9932ae06d4fefb91"
+hash = "b45c994d6adafd98d295a4458dd15c17cda3e42564fa93e2a2226402e33200f97d9afdc3d4f2c8e1247005ab0f772d899a404b2750741e2475d1811741cefd57"
 
 [update]
 [update.modrinth]
 mod-id = "N5EQhK31"
-version = "93KATZ6d"
+version = "CjLje0kT"

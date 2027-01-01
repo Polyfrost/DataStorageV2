@@ -2,16 +2,16 @@ id = "lhGA9TYQ"
 enabled = true
 hidden = true
 name = "Architectury API"
-filename = "architectury-fabric-22.1.9.jar"
+filename = "architectury-fabric-22.1.10.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/lhGA9TYQ/versions/YfNEFRMS/architectury-fabric-22.1.9.jar"
+url = "https://cdn.modrinth.com/data/lhGA9TYQ/versions/b5EGgCwl/architectury-fabric-22.1.10.jar"
 hash-format = "sha512"
-hash = "b998ddb828b1bb8d5f19bdecdf9c6bfa0c7020e2f3b8b69539421f2e5a2bd475fcf573383fbb9090cee67c1c717cda128a9619d0c974e3b819db4ed8597e4778"
+hash = "3cc5066035190fed4691f787b6544515e659eedabdd1f29386513f40568e8175bf716065d80d38d0faf5d4a7350e527bb637b7c653aee463bb695d13ca67f687"
 
 [update]
 [update.modrinth]
 mod-id = "lhGA9TYQ"
-version = "YfNEFRMS"
+version = "b5EGgCwl"
