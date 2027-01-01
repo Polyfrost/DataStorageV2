@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Updated Blur+ to 6.4.1 on 1.21.11, 26.1.2 and 26.2. It adds an option to keep the HUD sharp behind blurred screens.
+
 ## [2.0.786] - 2026-12-31
 
 ### Added
