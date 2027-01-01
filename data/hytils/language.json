@@ -123,7 +123,12 @@
                 "(?:➲ )?(?:Buy Network Boosters|Network Boosters are available) at https?://store\\.hypixel\\.net/?"
             ]
         },
-        "ONLINE_STATUS": "REMINDER: Your Online Status is currently set to (?:Appear Offline|Busy|Away)",
+        "ONLINE_STATUS": {
+            "patterns": [
+                "REMINDER: Your Online Status is currently set to (?:Appear Offline|Busy|Away)",
+                "You are currently (?:APPEARING OFFLINE|BUSY|AWAY)"
+            ]
+        },
         "GAME_TIPS": {
             "patterns": [
                 "If you get disconnected use /rejoin to join back in the game\\.",
