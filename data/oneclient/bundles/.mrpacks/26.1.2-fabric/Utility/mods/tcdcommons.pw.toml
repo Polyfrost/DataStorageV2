@@ -2,16 +2,16 @@ id = "Eldc1g37"
 enabled = true
 hidden = true
 name = "TCDCommons API"
-filename = "tcdcommons-5.5.6+fn-26.1.jar"
+filename = "tcdcommons-5.11.0+fn-26.1.jar"
 side = "both"
 type = "advanced"
 
 [download]
-url = "https://cdn.modrinth.com/data/Eldc1g37/versions/uSpV2sxA/tcdcommons-5.5.6%2Bfn-26.1.jar"
+url = "https://cdn.modrinth.com/data/Eldc1g37/versions/5F6JgmSl/tcdcommons-5.11.0%2Bfn-26.1.jar"
 hash-format = "sha512"
-hash = "61bb5d4c22fe9dc2d368c70da13af677d27ca5e914b0f81317e556dc482bc6ad5d5639a1fcd3217a7819c578bc15c97f3c4c562c64c3f11e70156eceb0fc01bf"
+hash = "2023bad2a24556ecdfa4eee4c4bef9a3b77ebade59b7ba9b7594d9de1118e45d80907546821b80da27273dfe0e3d0cbf0d0f5d26820955619fee22111daeb68a"
 
 [update]
 [update.modrinth]
 mod-id = "Eldc1g37"
-version = "uSpV2sxA"
+version = "5F6JgmSl"
