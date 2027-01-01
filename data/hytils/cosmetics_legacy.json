@@ -1,0 +1,39 @@
+{
+  "particles": [
+    "splash",
+    "mobSpell",
+    "mobSpellAmbient",
+    "witchMagic",
+    "note",
+    "lava",
+    "heart",
+    "reddust",
+    "slime",
+    "largesmoke",
+    "largeexplode",
+    "flame",
+    "happyVillager"
+  ],
+  "items": {
+    "equals": [
+      "minecraft:diamond_block",
+      "minecraft:iron_block",
+      "minecraft:gold_block",
+      "minecraft:redstone_block",
+      "minecraft:lapis_block",
+      "minecraft:coal_block",
+      "minecraft:pumpkin",
+      "minecraft:bone",
+      "minecraft:diamond",
+      "minecraft:gold_ingot",
+      "minecraft:gold_nugget",
+      "minecraft:slime_ball",
+      "minecraft:pumpkin_pie",
+      "minecraft:dye"
+    ],
+    "startsWith": [
+      "minecraft:record_"
+    ],
+    "endsWith": []
+  }
+}
