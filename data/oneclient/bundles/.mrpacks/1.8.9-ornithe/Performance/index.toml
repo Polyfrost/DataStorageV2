@@ -40,6 +40,11 @@ hash = "1661c522c008c8556bffebfe8c368375326882d255fc880384d6a14fef844a96"
 metafile = true
 
 [[files]]
+file = "mods/legacy-lwjgl3-shim.pw.toml"
+hash = "abf33eb48084fbdf6aa3831da4878bbfa6049f63c56e3e5b88833e1b63daa9fb"
+metafile = true
+
+[[files]]
 file = "mods/legacydynamicfps.pw.toml"
 hash = "23fafd6bf2eb43ba2bd03782d0b905ef33853de62818294fe8963aaaaaba5000"
 metafile = true
