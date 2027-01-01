@@ -140,6 +140,11 @@ hash = "d0fe3b85e33edd67889b04e6f0aac340adf7e302fb708e369829179acb16b9ca"
 metafile = true
 
 [[files]]
+file = "mods/legacy-lwjgl3-shim.pw.toml"
+hash = "abf33eb48084fbdf6aa3831da4878bbfa6049f63c56e3e5b88833e1b63daa9fb"
+metafile = true
+
+[[files]]
 file = "mods/legacyskinlayers.pw.toml"
 hash = "8d0f1cec7ba37c30f0e5488755156acb56c277f2252a440cacc8c7c40f6140bc"
 metafile = true

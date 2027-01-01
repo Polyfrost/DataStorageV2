@@ -1,0 +1,19 @@
+id = "legacy-lwjgl3-shim"
+enabled = true
+hidden = true
+name = "legacy-lwjgl3-shim"
+filename = "legacy-lwjgl3-shim-1.4.11.jar"
+side = "both"
+type = "advanced"
+
+[download]
+url = "https://github.com/Polyfrost/legacy-lwjgl3-shim/releases/download/v1.4.11/legacy-lwjgl3-shim-1.4.11.jar"
+hash-format = "sha256"
+hash = "6892b519c842b1b0b4d73ca972ada2a5af2c6a24f5ef5c2618220e2870c982b3"
+
+[update]
+[update.github]
+branch = "master"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "Polyfrost/legacy-lwjgl3-shim"
+tag = "v1.4.11"

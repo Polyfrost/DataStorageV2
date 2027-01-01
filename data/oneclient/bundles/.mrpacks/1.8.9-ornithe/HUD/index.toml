@@ -15,6 +15,11 @@ hash = "54f7c8060d0a79b235623c558c8bc07c480ab8e2995cc866768e117705da8192"
 metafile = true
 
 [[files]]
+file = "mods/legacy-lwjgl3-shim.pw.toml"
+hash = "abf33eb48084fbdf6aa3831da4878bbfa6049f63c56e3e5b88833e1b63daa9fb"
+metafile = true
+
+[[files]]
 file = "mods/oneconfig.pw.toml"
 hash = "3c94ba20c60121875f59a508bcf174eefa771a854e46e33a366c30a8180084e4"
 metafile = true
