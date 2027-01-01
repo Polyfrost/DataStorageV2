@@ -6,9 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2.0.788] - 2027-01-01
+
 ### Added
 
 - Added legacy-lwjgl3-shim to 1.8.9.
+
+### Changed
+
+- Updated VanillaHUD from 3.5.27 to 3.5.28. ([Changelog](https://modrinth.com/project/pWXJaKrX/version/zXevy0p8))
+- Updated Skyblocker • Hypixel Skyblock from 6.11.0 to 6.12.0 on 26.2. ([Changelog](https://modrinth.com/project/y6DuFGwJ/version/GNzZZOeT))
+- Updated Skyblocker • Hypixel Skyblock from 6.12.0-beta.1 to 6.12.0 on 26.3. ([Changelog](https://modrinth.com/project/y6DuFGwJ/version/WuQTTI6q))
+- Updated Better Statistics Screen from 5.5.6 to 5.11.1. ([Changelog](https://modrinth.com/project/n6PXGAoM/version/zDepRYm1))
+- Changed Ornithe Standard Libraries from 0.29.0 to 0.28.0. ([Changelog](https://modrinth.com/project/EHGtwpJv/version/k2srwhb5))
+- Updated Skyboxify from 3.6.2 to 3.6.3. ([Changelog](https://modrinth.com/project/DWuwk8aA/version/oOgq1Bj9))
+- Updated SkyHanni for Hypixel SkyBlock from 9.13.0 to 10.0.0. ([Changelog](https://modrinth.com/project/byNkmv5G/version/3QqWGsCS))
+- Updated TCDCommons API from 5.5.6 to 5.11.0. ([Changelog](https://modrinth.com/project/Eldc1g37/version/5F6JgmSl))
 
 ## [2.0.786] - 2026-12-31
 
@@ -2553,7 +2566,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Includes Simple Voice Chat, Controlify, Zoomify and Jade.
 - Includes SkyHanni, Skyblocker and Catharsis in the SkyBlock bundle.
 
-[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/bef38ed05b2f99b0e8352675aecdc23cf49b143f...HEAD
+[unreleased]: https://github.com/Polyfrost/DataStorageV2/compare/d3329f5b822be38fe20890c5ea1906778cd475fe...HEAD
+[2.0.788]: https://github.com/Polyfrost/DataStorageV2/compare/bef38ed05b2f99b0e8352675aecdc23cf49b143f...d3329f5b822be38fe20890c5ea1906778cd475fe
 [2.0.786]: https://github.com/Polyfrost/DataStorageV2/compare/2ba5a08e07596a8d9e8160bbad618d6242c6d764...bef38ed05b2f99b0e8352675aecdc23cf49b143f
 [2.0.766]: https://github.com/Polyfrost/DataStorageV2/compare/dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1...2ba5a08e07596a8d9e8160bbad618d6242c6d764
 [2.0.764]: https://github.com/Polyfrost/DataStorageV2/compare/b546cf81febc16bf27f6f95a1a5f4ad23f8cdf72...dc427b691f6bc1fce616e9ddc70ff6fdfa145ed1
