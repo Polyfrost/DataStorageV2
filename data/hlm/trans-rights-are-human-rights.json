@@ -1,6 +1,60 @@
 [
     {
         "gameType": "BEDWARS",
+        "pool": "BEDWARS_2TEAMS_FAST",
+        "name": "Cryptic",
+        "festival": "NONE",
+        "minBuild": -1,
+        "maxBuild": 105,
+        "buildRadius": -1
+    },
+    {
+        "gameType": "BEDWARS",
+        "pool": "BEDWARS_2TEAMS_FAST",
+        "name": "Frost",
+        "festival": "NONE",
+        "minBuild": -1,
+        "maxBuild": 122,
+        "buildRadius": -1
+    },
+    {
+        "gameType": "BEDWARS",
+        "pool": "BEDWARS_2TEAMS_FAST",
+        "name": "Gardens",
+        "festival": "NONE",
+        "minBuild": 65,
+        "maxBuild": 102,
+        "buildRadius": -1
+    },
+    {
+        "gameType": "BEDWARS",
+        "pool": "BEDWARS_2TEAMS_FAST",
+        "name": "Lions Temple",
+        "festival": "NONE",
+        "minBuild": 70,
+        "maxBuild": 104,
+        "buildRadius": -1
+    },
+    {
+        "gameType": "BEDWARS",
+        "pool": "BEDWARS_2TEAMS_FAST",
+        "name": "Picnic",
+        "festival": "NONE",
+        "minBuild": -1,
+        "maxBuild": 121,
+        "buildRadius": -1
+    },
+    {
+        "gameType": "BEDWARS",
+        "pool": "BEDWARS_2TEAMS_FAST",
+        "name": "Ruins",
+        "festival": "NONE",
+        "minBuild": 68,
+        "maxBuild": 92,
+        "buildRadius": -1
+    },
+    {
+        "gameType": "BEDWARS",
         "pool": "BEDWARS_4TEAMS_FAST",
         "name": "Antenna",
         "festival": "NONE",
