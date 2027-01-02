@@ -99,6 +99,10 @@ for dir in overrides client-overrides; do
   [ -d "$WORK_DIR/.mrpack/$dir" ] && cp -R "$WORK_DIR/.mrpack/$dir/." "$WORK_DIR/"
 done
 
+if [ -n "${SWAP_POLYTONE:-}" ]; then rm -f "$WORK_DIR"/mods/polytone*; fi
+for u in ${EXTRA_MODS:-} ${SWAP_POLYTONE:-}; do (cd "$WORK_DIR/mods" && curl -sSfLO --retry 3 "$u"); done
+ls "$WORK_DIR/mods" | grep -i -E 'polytone|moonlight|snowy|supplementaries'
+
 # Polydium records unfinished Vulkan starts in polydium/ and falls back to OpenGL on the
 # next launch, so a retry that kept this state would hide a Vulkan crash.
 reset_client_state() {

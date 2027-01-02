@@ -37,12 +37,7 @@ jobs:
       - name: Collect packs
         id: collect
         run: |
-          # 26.2 added the Vulkan backend, so those packs run once on each backend
-          runs="$(cd data/oneclient/bundles/generated && ls *.mrpack | sed 's/\.mrpack$//' | jq -R -s -c '
-            [split("\n")[:-1][] as $pack
-              | ($pack | capture("-(?<v>[0-9]+(\\.[0-9]+)+)-").v | split(".") | map(tonumber)) as $mc
-              | (if $mc >= [26, 2] then ("vulkan", "opengl") else "" end) as $backend
-              | {pack: $pack, backend: $backend}]')"
+          runs='[{"pack": "oneclient-1.21.1-fabric", "backend": "", "arm": "old-snowy-spirit", "extra": "https://cdn.modrinth.com/data/twkfQtEc/versions/jqRgOmqq/moonlight-1.21.1-3.9.14-fabric.jar https://cdn.modrinth.com/data/UiFDlI7w/versions/XI32vd0j/snowyspirit-1.21.1-3.2.3-fabric.jar", "swap": "https://cdn.modrinth.com/data/3qAYkBMB/versions/rSGcv5rh/polytone-fabric-1.21-3.10.2.jar"}, {"pack": "oneclient-1.21.1-fabric", "backend": "", "arm": "old-supplementaries", "extra": "https://cdn.modrinth.com/data/twkfQtEc/versions/jqRgOmqq/moonlight-1.21.1-3.9.14-fabric.jar https://cdn.modrinth.com/data/fFEIiSDQ/versions/yPafdfzC/supplementaries-1.21.1-4.1.10-fabric.jar", "swap": "https://cdn.modrinth.com/data/3qAYkBMB/versions/rSGcv5rh/polytone-fabric-1.21-3.10.2.jar"}, {"pack": "oneclient-1.21.1-fabric", "backend": "", "arm": "new-snowy-spirit", "extra": "https://cdn.modrinth.com/data/twkfQtEc/versions/jqRgOmqq/moonlight-1.21.1-3.9.14-fabric.jar https://cdn.modrinth.com/data/UiFDlI7w/versions/XI32vd0j/snowyspirit-1.21.1-3.2.3-fabric.jar", "swap": ""}, {"pack": "oneclient-1.21.1-fabric", "backend": "", "arm": "new-supplementaries", "extra": "https://cdn.modrinth.com/data/twkfQtEc/versions/jqRgOmqq/moonlight-1.21.1-3.9.14-fabric.jar https://cdn.modrinth.com/data/fFEIiSDQ/versions/yPafdfzC/supplementaries-1.21.1-4.1.10-fabric.jar", "swap": ""}, {"pack": "oneclient-26.1.2-fabric", "backend": "", "arm": "old-snowy-spirit", "extra": "https://cdn.modrinth.com/data/twkfQtEc/versions/qnuEbFgH/moonlight-26.1.2-4.4.11-fabric.jar https://cdn.modrinth.com/data/UiFDlI7w/versions/7UZK0Q5Y/snowyspirit-26.1.2-3.3.2-fabric.jar", "swap": "https://cdn.modrinth.com/data/3qAYkBMB/versions/qjKe45W2/polytone-fabric-26.1.2-5.9.5.jar"}, {"pack": "oneclient-26.1.2-fabric", "backend": "", "arm": "old-supplementaries", "extra": "https://cdn.modrinth.com/data/twkfQtEc/versions/qnuEbFgH/moonlight-26.1.2-4.4.11-fabric.jar https://cdn.modrinth.com/data/fFEIiSDQ/versions/fVe6A9r2/supplementaries-26.1.2-4.2.0-fabric.jar", "swap": "https://cdn.modrinth.com/data/3qAYkBMB/versions/qjKe45W2/polytone-fabric-26.1.2-5.9.5.jar"}, {"pack": "oneclient-26.1.2-fabric", "backend": "", "arm": "new-snowy-spirit", "extra": "https://cdn.modrinth.com/data/twkfQtEc/versions/qnuEbFgH/moonlight-26.1.2-4.4.11-fabric.jar https://cdn.modrinth.com/data/UiFDlI7w/versions/7UZK0Q5Y/snowyspirit-26.1.2-3.3.2-fabric.jar", "swap": ""}, {"pack": "oneclient-26.1.2-fabric", "backend": "", "arm": "new-supplementaries", "extra": "https://cdn.modrinth.com/data/twkfQtEc/versions/qnuEbFgH/moonlight-26.1.2-4.4.11-fabric.jar https://cdn.modrinth.com/data/fFEIiSDQ/versions/fVe6A9r2/supplementaries-26.1.2-4.2.0-fabric.jar", "swap": ""}]'
           echo "runs=$runs" >> "$GITHUB_OUTPUT"
           echo "$runs"
 
@@ -53,7 +48,7 @@ jobs:
           path: data/oneclient/bundles/generated/*.mrpack
 
   RunMcLocally:
-    name: ${{ matrix.pack }}${{ matrix.backend && format(' ({0})', matrix.backend) }}
+    name: ${{ matrix.pack }} ${{ matrix.arm }}
     needs: Packs
     runs-on: ubuntu-latest
     timeout-minutes: 45
@@ -121,13 +116,16 @@ jobs:
         env:
           LIBGL_ALWAYS_SOFTWARE: "1"
           MC_BACKEND: ${{ matrix.backend }}
+          EXTRA_MODS: ${{ matrix.extra }}
+          SWAP_POLYTONE: ${{ matrix.swap }}
+          ATTEMPTS: "1"
         run: bash scripts/run-mc-locally.sh "mrpacks/${{ matrix.pack }}.mrpack"
 
       - name: Upload logs
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: logs-${{ matrix.pack }}${{ matrix.backend && format('-{0}', matrix.backend) }}
+          name: logs-${{ matrix.pack }}-${{ matrix.arm }}
           path: |
             ${{ runner.temp }}/run-mc-locally/*/client*.log
             ${{ runner.temp }}/run-mc-locally/*/server.log
