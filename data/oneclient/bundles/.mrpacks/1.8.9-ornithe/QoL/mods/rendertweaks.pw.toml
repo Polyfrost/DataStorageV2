@@ -2,7 +2,7 @@ id = "1je3wJFn"
 enabled = true
 hidden = false
 name = "Render Tweaks"
-filename = "rendertweaks-2.2.1+1.8.9-fabric.jar"
+filename = "rendertweaks-2.2.2+1.8.9-fabric.jar"
 side = "client"
 type = "advanced"
 
@@ -13,11 +13,11 @@ authors = ["Microcontrollers"]
 description = "Allows modifying the rendering of some in world things"
 
 [download]
-url = "https://cdn.modrinth.com/data/1je3wJFn/versions/37UZgubg/rendertweaks-2.2.1%2B1.8.9-fabric.jar"
+url = "https://cdn.modrinth.com/data/1je3wJFn/versions/K0Gzd9my/rendertweaks-2.2.2%2B1.8.9-fabric.jar"
 hash-format = "sha512"
-hash = "a5ae12861890e8c983310518c7c2e1a772095a9c2b880196fed2e301805edc2152213306341a9c18dd0a6e3349f82540446fe658713db5e08b0e119548805430"
+hash = "9d3d3ead3516647d12fa4e899e43d025d9bc3fcd0cf1fa3355c4d9f544f01a36607bc108fe27238d08fdf96d6802498eb31930bb202d1ef4d1afa9508a600b6e"
 
 [update]
 [update.modrinth]
 mod-id = "1je3wJFn"
-version = "37UZgubg"
+version = "K0Gzd9my"
