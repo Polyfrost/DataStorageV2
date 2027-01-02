@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Fixed a crash on launch on 1.21.1 and 26.1.2 when Snowy Spirit or Supplementaries is installed, by updating Polytone to 5.3.12 on 1.21.1 and 6.9.7 on 26.1.2.
+
 ## [2.0.788] - 2027-01-01
 
 ### Added
